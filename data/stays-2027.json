@@ -1,98 +1,344 @@
 [
   {
-    "id": "shared-stay-tokyo",
-    "city": "东京",
     "segmentId": "tokyo",
+    "city": "东京",
+    "area": "墨田区钟渊",
+    "name": "东京 Harunoya",
     "checkIn": "2027-01-06",
     "checkOut": "2027-01-11",
     "total": 6800,
     "currency": "CNY",
-    "selected": true,
+    "bedrooms": 3,
+    "beds": 6,
+    "baths": 2,
+    "toilets": 3,
+    "bedLayout": "三间卧室。PDF 概览列 6 床，旧资料的房间床位分布口径不同，具体安排待房东确认。",
+    "parking": "房东说明 1 个免费车位，可停 Alphard 等大型车辆；车位尺寸待确认。",
+    "amenities": [
+      "浴室",
+      "独立淋浴间",
+      "厨房",
+      "洗衣机",
+      "烘干机",
+      "Wi‑Fi",
+      "冷暖空调",
+      "阳台"
+    ],
+    "note": "一楼有卧室和厕所；二楼有客厅、餐厅、厨房、浴室、淋浴间及洗衣区；三楼有两间卧室、厕所和阳台。",
+    "areaSqm": 92,
+    "platformBaths": "平台概览 2.5 个卫生间",
+    "freeParking": true,
     "status": "已选",
+    "selected": true,
     "priceSource": "本次行程用户提供的六人整套金额",
     "bookingStatus": "待确认",
     "paymentStatus": "待确认",
-    "name": "东京住宿",
-    "area": "东京",
-    "cover": "images/stay-768.webp",
-    "gallery": [],
-    "amenities": [],
-    "bedLayout": "同行资料",
-    "parking": "同行资料",
-    "platformBaths": "同行资料",
-    "note": "房源详情可向同行成员获取。",
-    "publicSummary": true
+    "id": "shared-stay-tokyo",
+    "gallery": [
+      {
+        "src": "images/lodging/tokyo-3.webp",
+        "thumb": "images/lodging/tokyo-3-thumb.webp",
+        "label": "客厅"
+      },
+      {
+        "src": "images/lodging/tokyo-2.webp",
+        "thumb": "images/lodging/tokyo-2-thumb.webp",
+        "label": "平面图"
+      },
+      {
+        "src": "images/lodging/tokyo-17.webp",
+        "thumb": "images/lodging/tokyo-17-thumb.webp",
+        "label": "卧室一"
+      },
+      {
+        "src": "images/lodging/tokyo-22.webp",
+        "thumb": "images/lodging/tokyo-22-thumb.webp",
+        "label": "卧室二"
+      },
+      {
+        "src": "images/lodging/tokyo-25.webp",
+        "thumb": "images/lodging/tokyo-25-thumb.webp",
+        "label": "卧室三"
+      },
+      {
+        "src": "images/lodging/tokyo-29.webp",
+        "thumb": "images/lodging/tokyo-29-thumb.webp",
+        "label": "浴室"
+      },
+      {
+        "src": "images/lodging/tokyo-30.webp",
+        "thumb": "images/lodging/tokyo-30-thumb.webp",
+        "label": "洗浴与洗衣区域"
+      },
+      {
+        "src": "images/lodging/tokyo-31.webp",
+        "thumb": "images/lodging/tokyo-31-thumb.webp",
+        "label": "二楼厕所"
+      },
+      {
+        "src": "images/lodging/tokyo-32.webp",
+        "thumb": "images/lodging/tokyo-32-thumb.webp",
+        "label": "一楼厕所"
+      },
+      {
+        "src": "images/lodging/tokyo-34.webp",
+        "thumb": "images/lodging/tokyo-34-thumb.webp",
+        "label": "三楼厕所"
+      },
+      {
+        "src": "images/lodging/tokyo-4.webp",
+        "thumb": "images/lodging/tokyo-4-thumb.webp",
+        "label": "厨房"
+      },
+      {
+        "src": "images/lodging/tokyo-15.webp",
+        "thumb": "images/lodging/tokyo-15-thumb.webp",
+        "label": "用餐区"
+      },
+      {
+        "src": "images/lodging/tokyo-35.webp",
+        "thumb": "images/lodging/tokyo-35-thumb.webp",
+        "label": "房源外观"
+      }
+    ],
+    "cover": "images/lodging/tokyo-3-thumb.webp",
+    "booking": "https://www.airbnb.com/rooms/1379313647185023868"
   },
   {
-    "id": "shared-stay-kamakura",
-    "city": "镰仓／江之岛",
     "segmentId": "kamakura",
+    "city": "镰仓／江之岛",
+    "area": "由比滨／长谷",
+    "name": "Tsukiasa Resort House",
     "checkIn": "2027-01-11",
     "checkOut": "2027-01-12",
     "total": 1360,
     "currency": "CNY",
-    "selected": true,
+    "bedrooms": 3,
+    "beds": 5,
+    "baths": 1,
+    "toilets": 2,
+    "bedLayout": "1张双人床、2张单人床、2张日式床垫",
+    "parking": "1 个免费车位，限普通轿车；15:00 至次日 11:00 可用，大型车能否停入待确认。",
+    "amenities": [
+      "厨房",
+      "洗衣机",
+      "洗碗机",
+      "Wi‑Fi",
+      "冷暖空调",
+      "多层楼梯",
+      "屋顶海景"
+    ],
+    "note": "由比滨海滩步行约 30 秒，江之电长谷站约 3 分钟；各楼层与屋顶可看海。",
+    "platformBaths": "平台概览 1 间卫生间",
+    "freeParking": true,
+    "view": "海景",
     "status": "已选",
+    "selected": true,
     "priceSource": "本次行程用户提供的六人整套金额",
     "bookingStatus": "待确认",
     "paymentStatus": "待确认",
-    "name": "镰仓／江之岛住宿",
-    "area": "镰仓／江之岛",
-    "cover": "images/stay-768.webp",
-    "gallery": [],
-    "amenities": [],
-    "bedLayout": "同行资料",
-    "parking": "同行资料",
-    "platformBaths": "同行资料",
-    "note": "房源详情可向同行成员获取。",
-    "publicSummary": true
+    "id": "shared-stay-kamakura",
+    "gallery": [
+      {
+        "src": "images/lodging/kamakura-2.webp",
+        "thumb": "images/lodging/kamakura-2-thumb.webp",
+        "label": "客厅"
+      },
+      {
+        "src": "images/lodging/kamakura-11.webp",
+        "thumb": "images/lodging/kamakura-11-thumb.webp",
+        "label": "卧室一"
+      },
+      {
+        "src": "images/lodging/kamakura-13.webp",
+        "thumb": "images/lodging/kamakura-13-thumb.webp",
+        "label": "卧室二"
+      },
+      {
+        "src": "images/lodging/kamakura-15.webp",
+        "thumb": "images/lodging/kamakura-15-thumb.webp",
+        "label": "日式卧室"
+      },
+      {
+        "src": "images/lodging/kamakura-16.webp",
+        "thumb": "images/lodging/kamakura-16-thumb.webp",
+        "label": "洗澡空间"
+      },
+      {
+        "src": "images/lodging/kamakura-6.webp",
+        "thumb": "images/lodging/kamakura-6-thumb.webp",
+        "label": "厨房"
+      },
+      {
+        "src": "images/lodging/kamakura-19.webp",
+        "thumb": "images/lodging/kamakura-19-thumb.webp",
+        "label": "观景露台"
+      },
+      {
+        "src": "images/lodging/kamakura-20.webp",
+        "thumb": "images/lodging/kamakura-20-thumb.webp",
+        "label": "房源外观"
+      }
+    ],
+    "cover": "images/lodging/kamakura-19-thumb.webp",
+    "booking": "https://www.airbnb.com/rooms/903938549345074816"
   },
   {
-    "id": "shared-stay-kawaguchi",
-    "city": "河口湖",
     "segmentId": "kawaguchi",
+    "city": "河口湖",
+    "area": "河口湖",
+    "name": "河口湖屋顶观景民宿",
     "checkIn": "2027-01-12",
     "checkOut": "2027-01-14",
     "total": 3056,
     "currency": "CNY",
-    "selected": true,
+    "bedrooms": 4,
+    "beds": 12,
+    "baths": null,
+    "toilets": null,
+    "bedLayout": "卧室 1、2 各有 2 张双人床，卧室 3、4 各有 4 套日式床铺。",
+    "parking": "免费停车；大型车辆应使用坡下车位。房东资料列停车场入口约 3.3 米、侧路约 3.2 米、坡道入口约 2.5 米。",
+    "amenities": [
+      "屋顶花园露台",
+      "厨房",
+      "洗衣机",
+      "Wi‑Fi",
+      "冷暖空调",
+      "电视",
+      "投影仪"
+    ],
+    "note": "厨房提供锅具，食用油与调味料自备。",
+    "platformBaths": "平台标注 2 个卫生间，厕所与独立洗澡空间数量分别待确认",
+    "freeParking": true,
+    "view": "屋顶富士山景",
     "status": "已选",
+    "selected": true,
     "priceSource": "本次行程用户提供的六人整套金额",
     "bookingStatus": "待确认",
     "paymentStatus": "待确认",
-    "name": "河口湖住宿",
-    "area": "河口湖",
-    "cover": "images/stay-768.webp",
-    "gallery": [],
-    "amenities": [],
-    "bedLayout": "同行资料",
-    "parking": "同行资料",
-    "platformBaths": "同行资料",
-    "note": "房源详情可向同行成员获取。",
-    "publicSummary": true
+    "id": "shared-stay-kawaguchi",
+    "gallery": [
+      {
+        "src": "images/lodging/fuji-21.webp",
+        "thumb": "images/lodging/fuji-21-thumb.webp",
+        "label": "屋顶富士山景观"
+      },
+      {
+        "src": "images/lodging/fuji-3.webp",
+        "thumb": "images/lodging/fuji-3-thumb.webp",
+        "label": "日式客厅"
+      },
+      {
+        "src": "images/lodging/fuji-4.webp",
+        "thumb": "images/lodging/fuji-4-thumb.webp",
+        "label": "日式卧室"
+      },
+      {
+        "src": "images/lodging/fuji-5.webp",
+        "thumb": "images/lodging/fuji-5-thumb.webp",
+        "label": "双床卧室"
+      },
+      {
+        "src": "images/lodging/fuji-9.webp",
+        "thumb": "images/lodging/fuji-9-thumb.webp",
+        "label": "卧室"
+      },
+      {
+        "src": "images/lodging/fuji-16.webp",
+        "thumb": "images/lodging/fuji-16-thumb.webp",
+        "label": "浴室"
+      },
+      {
+        "src": "images/lodging/fuji-17.webp",
+        "thumb": "images/lodging/fuji-17-thumb.webp",
+        "label": "淋浴区域"
+      },
+      {
+        "src": "images/lodging/fuji-32.webp",
+        "thumb": "images/lodging/fuji-32-thumb.webp",
+        "label": "厕所"
+      },
+      {
+        "src": "images/lodging/fuji-10.webp",
+        "thumb": "images/lodging/fuji-10-thumb.webp",
+        "label": "厨房"
+      },
+      {
+        "src": "images/lodging/fuji-57.webp",
+        "thumb": "images/lodging/fuji-57-thumb.webp",
+        "label": "房源外观"
+      }
+    ],
+    "cover": "images/lodging/fuji-21-thumb.webp",
+    "booking": "https://www.airbnb.com/rooms/47163316"
   },
   {
-    "id": "shared-stay-osaka",
-    "city": "大阪",
     "segmentId": "osaka",
+    "city": "大阪",
+    "area": "大阪市西成区天下茶屋附近",
+    "name": "WJ HOME 天下茶屋",
     "checkIn": "2027-01-14",
     "checkOut": "2027-01-19",
     "total": 3000,
     "currency": "CNY",
-    "selected": true,
+    "bedrooms": 3,
+    "beds": 6,
+    "baths": null,
+    "toilets": null,
+    "bedLayout": "90㎡整套，三室二厅，最多 6 人。6 张 2.0 × 1.2 米单人床，各卧室分布待确认。",
+    "parking": "设施页列免费停车位；车位尺寸与大型车适配待确认。",
+    "amenities": [
+      "免费停车位",
+      "行李寄存",
+      "Wi‑Fi",
+      "冷暖空调",
+      "暖气",
+      "落地窗",
+      "晾衣架",
+      "可做饭",
+      "热水",
+      "吹风机",
+      "洗浴用品",
+      "牙具",
+      "浴巾",
+      "无电梯",
+      "无前台接待",
+      "不含早餐"
+    ],
+    "note": "标题标注步行约 7 分钟到天下茶屋站，截图地图显示直线约 453 米；房源链接待补。",
+    "areaSqm": 90,
+    "maxGuests": 6,
+    "platformBaths": "标题标注双卫，设施页列独立卫浴及干湿分离",
+    "freeParking": true,
+    "availabilityNote": "截图显示所选日期已满房。实际预订状态请按订单记录核实。",
     "status": "已选",
+    "selected": true,
     "priceSource": "本次行程用户提供的六人整套金额",
     "bookingStatus": "待确认",
     "paymentStatus": "待确认",
-    "name": "大阪住宿",
-    "area": "大阪",
-    "cover": "images/stay-768.webp",
-    "gallery": [],
-    "amenities": [],
-    "bedLayout": "同行资料",
-    "parking": "同行资料",
-    "platformBaths": "同行资料",
-    "note": "房源详情可向同行成员获取。",
-    "publicSummary": true
+    "id": "shared-stay-osaka",
+    "gallery": [
+      {
+        "src": "images/lodging/osaka-bedroom.webp",
+        "thumb": "images/lodging/osaka-bedroom-thumb.webp",
+        "label": "卧室"
+      },
+      {
+        "src": "images/lodging/osaka-living.webp",
+        "thumb": "images/lodging/osaka-living-thumb.webp",
+        "label": "客厅"
+      },
+      {
+        "src": "images/lodging/osaka-kitchen.webp",
+        "thumb": "images/lodging/osaka-kitchen-thumb.webp",
+        "label": "厨房"
+      },
+      {
+        "src": "images/lodging/osaka-bath.webp",
+        "thumb": "images/lodging/osaka-bath-thumb.webp",
+        "label": "卫生间"
+      }
+    ],
+    "cover": "images/lodging/osaka-bedroom-thumb.webp"
   }
 ]
