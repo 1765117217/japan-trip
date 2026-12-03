@@ -1,0 +1,11 @@
+[
+  {"id":"food-default","category":"餐饮","label":"餐饮预算（可修改）","amount":10000,"currency":"JPY","kind":"person","status":"estimate","unit":"每人／每天","days":14,"note":"默认每人每天 ¥10,000；请对到达日与返程日单独调整。"},
+  {"id":"flight","category":"机票","label":"机票","amount":null,"currency":"MYR","kind":"person","status":"unknown","unit":"每人／全程","days":1,"note":"2027年1月航班与金额待确认，未使用旧机票金额。"},
+  {"id":"stay","category":"住宿","label":"住宿","amount":null,"currency":"JPY","kind":"group","status":"unknown","unit":"整套／全程","days":1,"note":"所有房源价格待填写。"},
+  {"id":"tolls","category":"高速","label":"高速费","amount":null,"currency":"JPY","kind":"group","status":"unknown"},
+  {"id":"fuel","category":"油费","label":"油费","amount":null,"currency":"JPY","kind":"group","status":"unknown"},
+  {"id":"parking","category":"停车","label":"停车费","amount":null,"currency":"JPY","kind":"group","status":"unknown"},
+  {"id":"tickets","category":"门票","label":"门票","amount":null,"currency":"JPY","kind":"group","status":"unknown"},
+  {"id":"misc","category":"其他","label":"其他","amount":null,"currency":"JPY","kind":"group","status":"unknown"},
+  {"id":"car","category":"租车","label":"租车","amount":null,"currency":"JPY","kind":"group","status":"unknown","unit":"整辆车／全程","days":1,"note":"请从租车对比选定确认报价后填入。"}
+]
