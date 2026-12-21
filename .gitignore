@@ -1,0 +1,8 @@
+
+/private/
+**/flight-centre.encrypted.json
+**/flight-passengers-private*.json
+**/flight-passengers-*.private.json
+*.pdf
+**/flight-passengers*.json
+**/passengers-private*.json

@@ -1,0 +1,32 @@
+.costs{overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.costs :is(.panel,.cost-grid,.cost-row,.cost-grid>*,fieldset,form){min-width:0}
+.costs .panel{padding:clamp(15px,2.2vw,28px)}
+.costs>.panel,.cost-grid,.costs details,.costs .drive-links{margin-block:1rem}
+.cost-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:1rem;align-items:stretch}
+.cost-grid.cars-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,325px),1fr));align-items:start}
+.cost-grid .button{align-self:end;justify-self:start}
+.costs :is(input:not([type=checkbox]),select){box-sizing:border-box;width:100%;max-width:100%;min-width:0;display:block}
+.cost-full{grid-column:1/-1}
+.costs fieldset{border:1px solid #829c9544;border-radius:12px}
+.costs fieldset label,.costs .drive-links{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem}
+.costs fieldset label{display:inline-flex;margin:.4rem .9rem .4rem 0}
+.costs input[type=checkbox]{width:1.1rem;height:1.1rem;min-height:0}
+.cost-value{display:block;font-size:clamp(1.3rem,2.3vw,2rem);margin-top:.25em}
+.cost-bar,.cost-row{display:flex;align-items:center;justify-content:space-between;gap:.35rem .8rem;flex-wrap:wrap;padding-block:.45rem}
+.cost-bar meter{width:100%;height:13px;appearance:none;background:#c2cec744;border:0;border-radius:8px}
+.cost-bar meter::-webkit-meter-bar{background:transparent;border:0}
+.cost-bar meter::-webkit-meter-optimum-value{background:#21796f;border-radius:8px}
+.cost-bar:nth-of-type(even) meter::-webkit-meter-optimum-value{background:#ad673f}
+.cost-row{padding-block:1rem;border-bottom:1px solid #829c9544}
+.cost-row>div:first-child{flex:1 1 220px}
+.cost-row>div:last-child{text-align:right;margin-left:auto}
+.costs summary{cursor:pointer;font-weight:600}
+.cost-car.chosen{outline:2px solid #21796f}
+.cost-car img{width:100%;aspect-ratio:2/1;object-fit:cover;border-radius:14px}
+.cost-car dl{display:grid;grid-template-columns:2fr 3fr;gap:.45rem}
+.cost-car dd{margin:0;text-align:right}
+.cost-car dt,.costs small{opacity:.82}
+.costs .drive-links a{padding:.55em .8em;background:#5689771a;border-radius:12px}
+.costs .section-head,.cost-car .actions{display:flex;align-items:center;flex-wrap:wrap;gap:.75rem}
+.rental-confirmed{margin:0 0 18px;overflow:hidden;outline:none!important;border-color:#66523b!important}.rental-confirmed-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(150px,230px);gap:24px;align-items:center}.rental-confirmed-head h1{font-size:clamp(1.65rem,4vw,2.7rem);margin:12px 0}.rental-confirmed-status{display:inline-block;background:#25473e;color:#b7e8d4;border:1px solid #3c695b;border-radius:7px;padding:4px 8px;margin-left:10px;font-size:.85rem}.rental-confirmed-head small{color:var(--accent);letter-spacing:.08em}.rental-confirmed-head figure{margin:0;background:#fff;color:#505050;border-radius:11px;padding:14px 12px;text-align:center}.rental-confirmed-head figure img{width:auto;max-width:100%;height:110px;object-fit:contain;aspect-ratio:auto;border-radius:0}.rental-confirmed-head figcaption{font-size:.7rem;line-height:1.45}.rental-price-grid,.rental-location-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0}.rental-price-grid>div,.rental-location-grid>section{min-width:0;padding:15px;border:1px solid var(--line);border-radius:11px;background:#202024}.rental-price-grid strong{display:block;color:var(--accent);font-size:clamp(1.1rem,3vw,1.8rem);margin:3px 0 8px;overflow-wrap:anywhere}.rental-price-grid label{font-size:.85rem;color:var(--muted)}.rental-location-grid h3{margin:8px 0;color:#f5f5f5}.rental-location-grid small{color:var(--accent)}.rental-location-grid a{display:inline-flex;min-height:44px;align-items:center}.rental-included{margin:20px 0}.rental-included>div{display:flex;flex-wrap:wrap;gap:8px}.rental-included span{padding:8px 12px;border-radius:7px;background:#213931;color:#c7e8d8;font-size:.9rem}.rental-confirmed .notice{background:#34291e;border-left:3px solid #d6b67a}.rental-confirmed .notice p{margin-bottom:0}.rental-alternatives>summary{padding:5px 0}
+@media(max-width:640px){.rental-confirmed-head{grid-template-columns:minmax(0,1fr);gap:12px}.rental-confirmed-head figure{max-width:230px;padding:7px 10px}.rental-confirmed-head figure img{height:90px}.rental-location-grid{grid-template-columns:minmax(0,1fr)}.rental-price-grid{gap:8px}.rental-price-grid>div{padding:11px}.rental-confirmed-status{margin-left:5px}.rental-price-grid strong{font-size:1.2rem}}

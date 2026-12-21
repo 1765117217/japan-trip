@@ -3,4 +3,4 @@ export function daysInclusive(start, end) { return Math.round((Date.parse(`${end
 export function nightsBetween(start, end) { return Math.max(0, daysInclusive(start, end) - 1); }
 export function mapsSearchUrl(query) { return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`; }
 export function esc(value = '') { return String(value).replace(/[&<>'"]/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;' }[c])); }
-export function yen(n) { return n == null ? '待填写' : `¥${Number(n).toLocaleString('ja-JP')}`; }
+export function yen(n) { return n == null ? '待填写' : `JPY ${Number(n).toLocaleString('ja-JP')}`; }

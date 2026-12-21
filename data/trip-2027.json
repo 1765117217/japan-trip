@@ -1,5 +1,5 @@
 {
-  "title": "日本六人自由行旅行手册",
+  "title": "日本六人冬季自驾之旅",
   "tripVersion": 2,
   "travellers": 6,
   "startDate": "2027-01-06",
@@ -18,8 +18,10 @@
     "note": "手动参考汇率，非实时，请自行核实与更新。"
   },
   "flight": {
-    "status": "待确认",
-    "note": "2027年1月6日抵达、1月19日返程；机场、航班和时刻均待确认。"
+    "outbound": "Batik Air OD872",
+    "returnRoute": "大阪关西机场 → 吉隆坡",
+    "status": "时刻待确认",
+    "note": "去程 Batik Air Malaysia OD872：1月6日 KUL 00:10 → NRT 08:25。返程 AirAsia X D7531：1月19日 KIX T1 16:45 → KUL T2 23:15。均为当地时间，每人20kg托运行李。去程航站楼待核对。"
   },
   "staySegments": [
     {
@@ -55,13 +57,195 @@
       "mapKey": "tokyo",
       "photoKey": "restaurant",
       "staySegment": "tokyo",
-      "title": "抵达东京、浅草",
-      "stay": "东京（待选择）",
-      "morning": "暂按上午抵达；入境、取行李、取车，实际以新航班为准。",
-      "afternoon": "前往住宿、午餐、寄存行李；体力允许游览雷门、仲见世、浅草寺。",
+      "title": "抵达东京 · 雷门、浅草寺与隅田川",
+      "stay": "东京 Harunoya",
+      "morning": "OD872 00:10 MYT出发、08:25 JST抵达成田。通关、领取行李、联系接驳车；10:30已预约取车，延误保留至11:30。",
+      "afternoon": "完成取车后前往东京、午餐、寄存行李；浅草雷门、浅草寺按实际到达时间调整。",
       "evening": "浅草晚餐、隅田川边看晴空塔夜景，早点休息。",
       "transport": "东京取车，自驾计划",
-      "drive": "寄存行李与提前入住分别确认；航班较晚时删减景点。"
+      "drive": "机场外接驳约15分钟；通关、停车及交通时间均待实际确认。",
+      "weekday": "周三",
+      "weather": null,
+      "driveMinutes": null,
+      "estimatedCost": null,
+      "parking": "车位、限高及费用待核实",
+      "backup": "晚到可直接入住休息",
+      "activities": [
+        {
+          "id": "spot-1-1",
+          "name": "雷门",
+          "nameJP": "雷門 浅草",
+          "type": "spot",
+          "period": "afternoon",
+          "startTime": null,
+          "endTime": null,
+          "duration": 20,
+          "description": "前往住宿、午餐、寄存行李；体力允许游览雷门、仲见世、浅草寺。",
+          "image": "images/restaurant-768.webp",
+          "latitude": 35.71111,
+          "longitude": 139.79639,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%9B%B7%E9%96%80%20%E6%B5%85%E8%8D%89",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "must"
+        },
+        {
+          "id": "spot-1-2",
+          "name": "浅草寺",
+          "nameJP": "浅草寺",
+          "type": "spot",
+          "period": "afternoon",
+          "startTime": null,
+          "endTime": null,
+          "duration": 60,
+          "description": "前往住宿、午餐、寄存行李；体力允许游览雷门、仲见世、浅草寺。",
+          "image": "images/restaurant-768.webp",
+          "latitude": 35.71472,
+          "longitude": 139.79675,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B5%85%E8%8D%89%E5%AF%BA",
+          "officialWebsite": "https://www.senso-ji.jp/",
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "must"
+        },
+        {
+          "id": "spot-1-3",
+          "name": "隅田川沿岸",
+          "nameJP": "隅田公園 浅草",
+          "type": "spot",
+          "period": "evening",
+          "startTime": null,
+          "endTime": null,
+          "duration": 40,
+          "description": "浅草晚餐、隅田川边看晴空塔夜景，早点休息。",
+          "image": "images/restaurant-768.webp",
+          "latitude": 35.71097,
+          "longitude": 139.79868,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%9A%85%E7%94%B0%E5%85%AC%E5%9C%92%20%E6%B5%85%E8%8D%89",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "recommended"
+        },
+        {
+          "id": "spot-1-rental",
+          "name": "成田取车门店",
+          "nameJP": "Travel.Car 成田机场门店，244-6 Oshimizu, Narita, Chiba 286-0122, Japan",
+          "type": "rental",
+          "period": "morning",
+          "priority": "fixed",
+          "latitude": null,
+          "longitude": null,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Travel.Car%20%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E9%97%A8%E5%BA%97%EF%BC%8C244-6%20Oshimizu%2C%20Narita%2C%20Chiba%20286-0122%2C%20Japan",
+          "currency": "JPY",
+          "description": "建议安排，根据当天交通、营业及实际预约调整。"
+        }
+      ],
+      "mealOptions": [],
+      "appointmentIds": [],
+      "timeline": [
+        {
+          "time": "00:10 MYT",
+          "text": "Batik Air OD872 吉隆坡起飞",
+          "kind": "fixed"
+        },
+        {
+          "time": "08:25 JST",
+          "text": "抵达成田，通关、领取行李、联系门店接驳",
+          "kind": "fixed"
+        },
+        {
+          "time": "08:25–10:30",
+          "text": "预留约2小时通关与接驳；若延误立即联系车行",
+          "kind": "buffer"
+        },
+        {
+          "time": "10:30",
+          "text": "Travel.Car 成田取车预约；延误保留至11:30",
+          "kind": "fixed"
+        },
+        {
+          "time": "10:30–12:00",
+          "text": "车辆检查、证明文件、确认雪胎／ETC／行李容量；按实况调整",
+          "kind": "buffer"
+        },
+        {
+          "time": "12:00–14:00",
+          "text": "前往东京、午餐及行李寄存（时间依航班、交通）",
+          "kind": "buffer"
+        },
+        {
+          "time": "14:00–15:00",
+          "text": "雷门、仲见世",
+          "kind": "must"
+        },
+        {
+          "time": "15:00–16:00",
+          "text": "浅草寺",
+          "kind": "must"
+        },
+        {
+          "time": "16:00–17:00",
+          "text": "浅草散步及缓冲",
+          "kind": "recommended"
+        },
+        {
+          "time": "17:00–18:00",
+          "text": "隅田川夜景",
+          "kind": "recommended"
+        },
+        {
+          "time": "18:00–19:30",
+          "text": "晚餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "19:30–20:30",
+          "text": "入住、补给、休息",
+          "kind": "buffer"
+        }
+      ],
+      "mealSuggestions": {
+        "breakfast": [
+          "plan-b1",
+          "plan-b2",
+          "plan-b3"
+        ],
+        "lunch": [
+          "r12",
+          "r11",
+          "r13",
+          "r14"
+        ],
+        "dinner": [
+          "r12",
+          "r13",
+          "r14",
+          "r11"
+        ]
+      }
     },
     {
       "id": "v2-d02",
@@ -71,12 +255,270 @@
       "photoKey": "restaurant",
       "staySegment": "tokyo",
       "title": "上野、秋叶原",
-      "stay": "东京（待选择）",
+      "stay": "东京 Harunoya",
       "morning": "上野公园、阿美横町。",
       "afternoon": "秋叶原动漫、游戏、手办和电器店。",
       "evening": "秋叶原晚餐或返回住宿。",
       "transport": "自驾计划",
-      "drive": "市区停车费用及车位待核实，停车后步行或换乘。"
+      "drive": "市区停车费用及车位待核实，停车后步行或换乘。",
+      "weekday": "周四",
+      "weather": null,
+      "driveMinutes": null,
+      "estimatedCost": null,
+      "parking": "车位、限高及费用待核实",
+      "backup": "下雨改为秋叶原室内购物",
+      "activities": [
+        {
+          "id": "spot-2-1",
+          "name": "上野公园",
+          "nameJP": "上野恩賜公園",
+          "type": "spot",
+          "period": "morning",
+          "startTime": null,
+          "endTime": null,
+          "duration": 90,
+          "description": "上野公园、阿美横町。",
+          "image": "images/restaurant-768.webp",
+          "latitude": 35.71222,
+          "longitude": 139.77111,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8A%E9%87%8E%E6%81%A9%E8%B3%9C%E5%85%AC%E5%9C%92",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "recommended"
+        },
+        {
+          "id": "spot-2-2",
+          "name": "秋叶原站周边",
+          "nameJP": "秋葉原駅",
+          "type": "spot",
+          "period": "afternoon",
+          "startTime": null,
+          "endTime": null,
+          "duration": 180,
+          "description": "秋叶原动漫、游戏、手办和电器店。",
+          "image": "images/restaurant-768.webp",
+          "latitude": 35.69833,
+          "longitude": 139.77306,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A7%8B%E8%91%89%E5%8E%9F%E9%A7%85",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "recommended"
+        }
+      ],
+      "mealOptions": [],
+      "appointmentIds": [
+        "v2-a-disney"
+      ],
+      "planA": {
+        "title": "东京 DisneySea 全天",
+        "morning": "依当天开放时间入园，门票待决定。",
+        "afternoon": "园内午餐，选择演出与游乐设施。",
+        "evening": "根据体力安排夜间活动，返回东京。",
+        "backup": "切换方案 B，改游上野和秋叶原。",
+        "photoKey": "restaurant",
+        "activities": [
+          {
+            "id": "spot-15-1",
+            "name": "东京 DisneySea",
+            "nameJP": "東京ディズニーシー",
+            "type": "spot",
+            "period": "morning",
+            "startTime": null,
+            "endTime": null,
+            "duration": 540,
+            "description": "依当天开放时间入园，门票待决定。",
+            "image": "images/restaurant-768.webp",
+            "latitude": 35.62667,
+            "longitude": 139.88806,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC%E3%82%B7%E3%83%BC",
+            "officialWebsite": "https://www.tokyodisneyresort.jp/tds/",
+            "ticketPrice": null,
+            "currency": "JPY",
+            "bookingStatus": "待决定",
+            "appointmentId": "v2-a-disney",
+            "parking": null,
+            "estimatedCost": null,
+            "notes": "",
+            "optional": true,
+            "completed": false,
+            "priority": "optional"
+          }
+        ],
+        "timeline": [
+          {
+            "time": "06:00–07:00",
+            "text": "早餐、准备出发",
+            "kind": "buffer"
+          },
+          {
+            "time": "07:00–09:00",
+            "text": "前往 DisneySea、停车、安检、入园排队",
+            "kind": "buffer"
+          },
+          {
+            "time": "09:00–10:00",
+            "text": "入园后查看官方App及预约时段",
+            "kind": "must"
+          },
+          {
+            "time": "10:00–12:00",
+            "text": "优先 Fantasy Springs：冰雪奇缘、小飞侠（依实际资格）",
+            "kind": "must"
+          },
+          {
+            "time": "12:00–13:00",
+            "text": "园区午餐与排队缓冲",
+            "kind": "buffer"
+          },
+          {
+            "time": "13:00–15:00",
+            "text": "优先翱翔、玩具总动员；按预约和等待时间调整",
+            "kind": "recommended"
+          },
+          {
+            "time": "15:00–17:00",
+            "text": "惊魂古塔、地心探险，视实际等待取舍",
+            "kind": "optional"
+          },
+          {
+            "time": "17:00–18:00",
+            "text": "港湾散步、缓冲",
+            "kind": "buffer"
+          },
+          {
+            "time": "18:00–19:00",
+            "text": "园区晚餐",
+            "kind": "buffer"
+          },
+          {
+            "time": "19:00–21:00",
+            "text": "夜间表演、纪念品或余下优先项目",
+            "kind": "optional"
+          },
+          {
+            "time": "21:00以后",
+            "text": "离园返程，按当日营业及交通调整",
+            "kind": "buffer"
+          }
+        ],
+        "mealSuggestions": {
+          "breakfast": [
+            "plan-b1",
+            "plan-b2",
+            "plan-b3"
+          ],
+          "lunch": [
+            "plan-p1",
+            "plan-p2",
+            "plan-p3",
+            "plan-p4"
+          ],
+          "dinner": [
+            "plan-p5",
+            "plan-p6",
+            "plan-p7",
+            "plan-p1"
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "time": "08:00–09:00",
+          "text": "早餐、上野",
+          "kind": "buffer"
+        },
+        {
+          "time": "09:00–10:00",
+          "text": "上野公园",
+          "kind": "must"
+        },
+        {
+          "time": "10:00–11:00",
+          "text": "不忍池",
+          "kind": "recommended"
+        },
+        {
+          "time": "11:00–12:00",
+          "text": "阿美横町",
+          "kind": "recommended"
+        },
+        {
+          "time": "12:00–13:00",
+          "text": "午餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "13:00–14:00",
+          "text": "前往秋叶原、交通缓冲",
+          "kind": "buffer"
+        },
+        {
+          "time": "14:00–15:00",
+          "text": "Radio Kaikan、手办",
+          "kind": "must"
+        },
+        {
+          "time": "15:00–16:00",
+          "text": "Animate 动漫周边",
+          "kind": "recommended"
+        },
+        {
+          "time": "16:00–17:00",
+          "text": "中古游戏与模型",
+          "kind": "recommended"
+        },
+        {
+          "time": "17:00–18:00",
+          "text": "扭蛋、电器、自由购物",
+          "kind": "optional"
+        },
+        {
+          "time": "18:00–19:00",
+          "text": "晚餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "19:00–20:00",
+          "text": "游戏厅或返程",
+          "kind": "optional"
+        }
+      ],
+      "mealSuggestions": {
+        "breakfast": [
+          "plan-b1",
+          "plan-b2",
+          "plan-b3"
+        ],
+        "lunch": [
+          "r1",
+          "r2",
+          "r3",
+          "r5",
+          "r9"
+        ],
+        "dinner": [
+          "r16",
+          "r17",
+          "r3",
+          "r10"
+        ]
+      }
     },
     {
       "id": "v2-d03",
@@ -86,12 +528,179 @@
       "photoKey": "restaurant",
       "staySegment": "tokyo",
       "title": "新宿、涩谷",
-      "stay": "东京（待选择）",
+      "stay": "东京 Harunoya",
       "morning": "新宿御苑或东京都厅展望室，二选一。",
-      "afternoon": "新宿午餐购物，约15:00前往涩谷（计划）。",
-      "evening": "SHIBUYA SKY日落至夜景，随后涩谷晚餐、十字路口。",
+      "afternoon": "新宿午餐后前往涩谷，建议 15:20 登上 SHIBUYA SKY。",
+      "evening": "涩谷十字路口、晚餐。",
       "transport": "自驾计划",
-      "drive": "SHIBUYA SKY待预约，目标时段不是已订票；市区停车待核实。"
+      "drive": "SHIBUYA SKY待预约，目标时段不是已订票；市区停车待核实。",
+      "weekday": "周五",
+      "weather": null,
+      "driveMinutes": null,
+      "estimatedCost": null,
+      "parking": "车位、限高及费用待核实",
+      "backup": "东京都厅展望室或涩谷购物",
+      "activities": [
+        {
+          "id": "spot-3-1",
+          "name": "新宿御苑",
+          "nameJP": "新宿御苑",
+          "type": "spot",
+          "period": "morning",
+          "startTime": null,
+          "endTime": null,
+          "duration": 90,
+          "description": "新宿御苑或东京都厅展望室，二选一。",
+          "image": "images/restaurant-768.webp",
+          "latitude": 35.685,
+          "longitude": 139.71,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%AE%BF%E5%BE%A1%E8%8B%91",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "recommended"
+        },
+        {
+          "id": "spot-3-2",
+          "name": "SHIBUYA SKY",
+          "nameJP": "渋谷スカイ",
+          "type": "spot",
+          "period": "afternoon",
+          "startTime": "15:20",
+          "endTime": null,
+          "duration": 90,
+          "description": "新宿午餐后前往涩谷，建议 15:20 登上 SHIBUYA SKY。",
+          "image": "images/restaurant-768.webp",
+          "latitude": 35.65806,
+          "longitude": 139.70139,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B8%8B%E8%B0%B7%E3%82%B9%E3%82%AB%E3%82%A4",
+          "officialWebsite": "https://www.shibuya-scramble-square.com/sky/",
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": "待预约",
+          "appointmentId": "v2-a-sky",
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "recommended"
+        },
+        {
+          "id": "spot-3-3",
+          "name": "涩谷十字路口",
+          "nameJP": "渋谷スクランブル交差点",
+          "type": "spot",
+          "period": "evening",
+          "startTime": null,
+          "endTime": null,
+          "duration": 30,
+          "description": "涩谷十字路口、晚餐。",
+          "image": "images/restaurant-768.webp",
+          "latitude": 35.6595,
+          "longitude": 139.70056,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B8%8B%E8%B0%B7%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB%E4%BA%A4%E5%B7%AE%E7%82%B9",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "must"
+        }
+      ],
+      "mealOptions": [],
+      "appointmentIds": [
+        "v2-a-sky"
+      ],
+      "timeline": [
+        {
+          "time": "08:00–09:00",
+          "text": "早餐、前往新宿",
+          "kind": "buffer"
+        },
+        {
+          "time": "09:00–10:00",
+          "text": "新宿御苑或都厅（二选一）",
+          "kind": "recommended"
+        },
+        {
+          "time": "10:00–12:00",
+          "text": "新宿购物、拍照",
+          "kind": "recommended"
+        },
+        {
+          "time": "12:00–13:00",
+          "text": "午餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "13:00–14:00",
+          "text": "自由购物",
+          "kind": "optional"
+        },
+        {
+          "time": "14:00–15:00",
+          "text": "前往涩谷、停车或换乘",
+          "kind": "buffer"
+        },
+        {
+          "time": "15:20",
+          "text": "SHIBUYA SKY 建议预约（待购票）",
+          "kind": "recommended"
+        },
+        {
+          "time": "15:20–17:30",
+          "text": "观景、日落与缓冲，按实际票时",
+          "kind": "recommended"
+        },
+        {
+          "time": "17:30–18:00",
+          "text": "八公、涩谷路口",
+          "kind": "must"
+        },
+        {
+          "time": "18:00–19:00",
+          "text": "晚餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "19:00–20:00",
+          "text": "PARCO及自由购物",
+          "kind": "optional"
+        }
+      ],
+      "mealSuggestions": {
+        "breakfast": [
+          "plan-b4",
+          "plan-b1",
+          "plan-b3"
+        ],
+        "lunch": [
+          "r18",
+          "r19",
+          "r20",
+          "r21",
+          "r22"
+        ],
+        "dinner": [
+          "r33",
+          "r34",
+          "r35",
+          "r36"
+        ]
+      }
     },
     {
       "id": "v2-d04",
@@ -101,12 +710,177 @@
       "photoKey": "restaurant",
       "staySegment": "tokyo",
       "title": "东京站、银座、东京塔",
-      "stay": "东京（待选择）",
+      "stay": "东京 Harunoya",
       "morning": "东京站、丸之内。",
       "afternoon": "银座午餐与购物。",
       "evening": "增上寺、芝公园、东京塔夜景；登塔可选。",
       "transport": "自驾计划",
-      "drive": "市区停车费待确认。"
+      "drive": "市区停车费待确认。",
+      "weekday": "周六",
+      "weather": null,
+      "driveMinutes": null,
+      "estimatedCost": null,
+      "parking": "车位、限高及费用待核实",
+      "backup": "减少户外步行，保留银座",
+      "activities": [
+        {
+          "id": "spot-4-1",
+          "name": "东京站",
+          "nameJP": "東京駅",
+          "type": "spot",
+          "period": "morning",
+          "startTime": null,
+          "endTime": null,
+          "duration": 60,
+          "description": "东京站、丸之内。",
+          "image": "images/restaurant-768.webp",
+          "latitude": 35.68083,
+          "longitude": 139.76694,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%A7%85",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "recommended"
+        },
+        {
+          "id": "spot-4-2",
+          "name": "银座站周边",
+          "nameJP": "銀座駅",
+          "type": "spot",
+          "period": "afternoon",
+          "startTime": null,
+          "endTime": null,
+          "duration": 150,
+          "description": "银座午餐与购物。",
+          "image": "images/restaurant-768.webp",
+          "latitude": 35.67123,
+          "longitude": 139.765,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%8A%80%E5%BA%A7%E9%A7%85",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "recommended"
+        },
+        {
+          "id": "spot-4-3",
+          "name": "东京塔",
+          "nameJP": "東京タワー",
+          "type": "spot",
+          "period": "evening",
+          "startTime": null,
+          "endTime": null,
+          "duration": 60,
+          "description": "增上寺、芝公园、东京塔夜景；登塔可选。",
+          "image": "images/restaurant-768.webp",
+          "latitude": 35.65861,
+          "longitude": 139.74556,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E3%82%BF%E3%83%AF%E3%83%BC",
+          "officialWebsite": "https://www.tokyotower.co.jp/",
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "must"
+        }
+      ],
+      "mealOptions": [],
+      "appointmentIds": [],
+      "timeline": [
+        {
+          "time": "08:00–09:00",
+          "text": "早餐出发",
+          "kind": "buffer"
+        },
+        {
+          "time": "09:00–10:00",
+          "text": "东京站丸之内",
+          "kind": "must"
+        },
+        {
+          "time": "10:00–11:00",
+          "text": "皇居外苑",
+          "kind": "recommended"
+        },
+        {
+          "time": "11:00–12:00",
+          "text": "东京站一番街",
+          "kind": "optional"
+        },
+        {
+          "time": "12:00–13:00",
+          "text": "午餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "13:00–15:00",
+          "text": "银座购物、休息",
+          "kind": "recommended"
+        },
+        {
+          "time": "15:00–16:00",
+          "text": "前往增上寺与芝公园",
+          "kind": "buffer"
+        },
+        {
+          "time": "16:00–17:00",
+          "text": "增上寺、芝公园",
+          "kind": "recommended"
+        },
+        {
+          "time": "17:00–18:00",
+          "text": "东京塔夜景",
+          "kind": "must"
+        },
+        {
+          "time": "18:00–19:00",
+          "text": "登塔可选、停车缓冲",
+          "kind": "optional"
+        },
+        {
+          "time": "19:00–20:00",
+          "text": "晚餐",
+          "kind": "buffer"
+        }
+      ],
+      "mealSuggestions": {
+        "breakfast": [
+          "plan-b2",
+          "plan-b4",
+          "plan-b1"
+        ],
+        "lunch": [
+          "r30",
+          "r26",
+          "r29",
+          "r24",
+          "r32"
+        ],
+        "dinner": [
+          "r37",
+          "r38",
+          "r28",
+          "r25"
+        ]
+      }
     },
     {
       "id": "v2-d05",
@@ -116,12 +890,293 @@
       "photoKey": "restaurant",
       "staySegment": "tokyo",
       "title": "东京弹性日",
-      "stay": "东京（待选择）",
+      "stay": "东京 Harunoya",
       "morning": "明治神宫。",
       "afternoon": "原宿、表参道，或补前几天没去的地方。",
       "evening": "晚餐、整理行李。",
       "transport": "自驾计划",
-      "drive": "停车安排待确认。"
+      "drive": "停车安排待确认。",
+      "weekday": "周日",
+      "weather": null,
+      "driveMinutes": null,
+      "estimatedCost": null,
+      "parking": "车位、限高及费用待核实",
+      "backup": "自由补逛东京",
+      "activities": [
+        {
+          "id": "spot-5-1",
+          "name": "明治神宫",
+          "nameJP": "明治神宮",
+          "type": "spot",
+          "period": "morning",
+          "startTime": null,
+          "endTime": null,
+          "duration": 60,
+          "description": "明治神宫。",
+          "image": "images/restaurant-768.webp",
+          "latitude": 35.67611,
+          "longitude": 139.69917,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": true,
+          "completed": false,
+          "priority": "optional"
+        },
+        {
+          "id": "spot-5-2",
+          "name": "原宿站周边",
+          "nameJP": "原宿駅",
+          "type": "spot",
+          "period": "afternoon",
+          "startTime": null,
+          "endTime": null,
+          "duration": 90,
+          "description": "原宿、表参道，或补前几天没去的地方。",
+          "image": "images/restaurant-768.webp",
+          "latitude": 35.67016,
+          "longitude": 139.70269,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8E%9F%E5%AE%BF%E9%A7%85",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": true,
+          "completed": false,
+          "priority": "optional"
+        }
+      ],
+      "mealOptions": [],
+      "appointmentIds": [],
+      "planA": {
+        "title": "上野、秋叶原",
+        "morning": "上野公园、阿美横町。",
+        "afternoon": "秋叶原动漫、游戏、手办和电器店。",
+        "evening": "秋叶原晚餐或返回住宿。",
+        "backup": "下雨改为秋叶原室内购物",
+        "activities": [
+          {
+            "id": "spot-2-1",
+            "name": "上野公园",
+            "nameJP": "上野恩賜公園",
+            "type": "spot",
+            "period": "morning",
+            "startTime": null,
+            "endTime": null,
+            "duration": 90,
+            "description": "上野公园、阿美横町。",
+            "image": "images/restaurant-768.webp",
+            "latitude": 35.71222,
+            "longitude": 139.77111,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8A%E9%87%8E%E6%81%A9%E8%B3%9C%E5%85%AC%E5%9C%92",
+            "officialWebsite": null,
+            "ticketPrice": null,
+            "currency": "JPY",
+            "bookingStatus": null,
+            "appointmentId": null,
+            "parking": null,
+            "estimatedCost": null,
+            "notes": "",
+            "optional": false,
+            "completed": false,
+            "priority": "recommended"
+          },
+          {
+            "id": "spot-2-2",
+            "name": "秋叶原站周边",
+            "nameJP": "秋葉原駅",
+            "type": "spot",
+            "period": "afternoon",
+            "startTime": null,
+            "endTime": null,
+            "duration": 180,
+            "description": "秋叶原动漫、游戏、手办和电器店。",
+            "image": "images/restaurant-768.webp",
+            "latitude": 35.69833,
+            "longitude": 139.77306,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A7%8B%E8%91%89%E5%8E%9F%E9%A7%85",
+            "officialWebsite": null,
+            "ticketPrice": null,
+            "currency": "JPY",
+            "bookingStatus": null,
+            "appointmentId": null,
+            "parking": null,
+            "estimatedCost": null,
+            "notes": "",
+            "optional": false,
+            "completed": false,
+            "priority": "recommended"
+          }
+        ],
+        "timeline": [
+          {
+            "time": "08:00–09:00",
+            "text": "早餐、上野",
+            "kind": "buffer"
+          },
+          {
+            "time": "09:00–10:00",
+            "text": "上野公园",
+            "kind": "must"
+          },
+          {
+            "time": "10:00–11:00",
+            "text": "不忍池",
+            "kind": "recommended"
+          },
+          {
+            "time": "11:00–12:00",
+            "text": "阿美横町",
+            "kind": "recommended"
+          },
+          {
+            "time": "12:00–13:00",
+            "text": "午餐",
+            "kind": "buffer"
+          },
+          {
+            "time": "13:00–14:00",
+            "text": "前往秋叶原、交通缓冲",
+            "kind": "buffer"
+          },
+          {
+            "time": "14:00–15:00",
+            "text": "Radio Kaikan、手办",
+            "kind": "must"
+          },
+          {
+            "time": "15:00–16:00",
+            "text": "Animate 动漫周边",
+            "kind": "recommended"
+          },
+          {
+            "time": "16:00–17:00",
+            "text": "中古游戏与模型",
+            "kind": "recommended"
+          },
+          {
+            "time": "17:00–18:00",
+            "text": "扭蛋、电器、自由购物",
+            "kind": "optional"
+          },
+          {
+            "time": "18:00–19:00",
+            "text": "晚餐",
+            "kind": "buffer"
+          },
+          {
+            "time": "19:00–20:00",
+            "text": "游戏厅或返程",
+            "kind": "optional"
+          }
+        ],
+        "mealSuggestions": {
+          "breakfast": [
+            "plan-b4",
+            "plan-b1",
+            "plan-b3"
+          ],
+          "lunch": [
+            "r1",
+            "r2",
+            "r3",
+            "r5",
+            "r9"
+          ],
+          "dinner": [
+            "r16",
+            "r17",
+            "r3",
+            "r10"
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "time": "08:30–09:00",
+          "text": "早餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "09:00–10:00",
+          "text": "前往明治神宫",
+          "kind": "buffer"
+        },
+        {
+          "time": "10:00–11:00",
+          "text": "明治神宫",
+          "kind": "recommended"
+        },
+        {
+          "time": "11:00–12:00",
+          "text": "原宿竹下通",
+          "kind": "recommended"
+        },
+        {
+          "time": "12:00–13:00",
+          "text": "午餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "13:00–14:00",
+          "text": "表参道购物",
+          "kind": "optional"
+        },
+        {
+          "time": "14:00–15:00",
+          "text": "咖啡及缓冲",
+          "kind": "buffer"
+        },
+        {
+          "time": "15:00–17:00",
+          "text": "补景点、动漫圣地或JDM体验（需确认）",
+          "kind": "optional"
+        },
+        {
+          "time": "17:00–18:00",
+          "text": "前往餐厅",
+          "kind": "buffer"
+        },
+        {
+          "time": "18:00–19:30",
+          "text": "东京聚餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "19:30以后",
+          "text": "采购、整理行李",
+          "kind": "buffer"
+        }
+      ],
+      "mealSuggestions": {
+        "breakfast": [
+          "plan-b4",
+          "plan-b3",
+          "plan-b1"
+        ],
+        "lunch": [
+          "r36",
+          "r33",
+          "r34",
+          "r35"
+        ],
+        "dinner": [
+          "r9",
+          "r18",
+          "r3",
+          "r7"
+        ]
+      }
     },
     {
       "id": "v2-d06",
@@ -131,12 +1186,197 @@
       "photoKey": "kamakura",
       "staySegment": "kamakura",
       "title": "东京→镰仓→江之岛",
-      "stay": "片濑江之岛／腰越／藤泽（待订）",
+      "stay": "Tsukiasa Resort House",
       "morning": "约08:00退房出发；镰仓停车后游览鹤冈八幡宫、小町通。",
-      "afternoon": "午餐、长谷寺；镰仓大佛按时间加选，随后入住片濑／腰越。",
+      "afternoon": "午餐后游长谷寺，镰仓大佛按时间加选，随后入住。",
       "evening": "江之岛、晚餐；灯光活动是否举办待核实。",
       "transport": "自驾计划",
-      "drive": "日本假日，交通停车多留缓冲；灯光活动当日开放、门票及天气待复核。"
+      "drive": "日本假日，交通停车多留缓冲；灯光活动当日开放、门票及天气待复核。",
+      "weekday": "周一",
+      "weather": null,
+      "driveMinutes": null,
+      "estimatedCost": null,
+      "parking": "车位、限高及费用待核实",
+      "backup": "取消灯光活动，提前回民宿",
+      "activities": [
+        {
+          "id": "spot-6-1",
+          "name": "鹤冈八幡宫",
+          "nameJP": "鶴岡八幡宮",
+          "type": "spot",
+          "period": "morning",
+          "startTime": null,
+          "endTime": null,
+          "duration": 60,
+          "description": "约08:00退房出发；镰仓停车后游览鹤冈八幡宫、小町通。",
+          "image": "images/kamakura-768.webp",
+          "latitude": 35.32472,
+          "longitude": 139.55583,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%B6%B4%E5%B2%A1%E5%85%AB%E5%B9%A1%E5%AE%AE",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "recommended"
+        },
+        {
+          "id": "spot-6-2",
+          "name": "长谷寺",
+          "nameJP": "鎌倉 長谷寺",
+          "type": "spot",
+          "period": "afternoon",
+          "startTime": null,
+          "endTime": null,
+          "duration": 60,
+          "description": "午餐后游长谷寺，镰仓大佛按时间加选，随后入住。",
+          "image": "images/kamakura-768.webp",
+          "latitude": 35.3125,
+          "longitude": 139.53306,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%8E%8C%E5%80%89%20%E9%95%B7%E8%B0%B7%E5%AF%BA",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "recommended"
+        },
+        {
+          "id": "spot-6-3",
+          "name": "江之岛",
+          "nameJP": "江の島",
+          "type": "spot",
+          "period": "evening",
+          "startTime": null,
+          "endTime": null,
+          "duration": 120,
+          "description": "江之岛、晚餐；灯光活动是否举办待核实。",
+          "image": "images/kamakura-768.webp",
+          "latitude": 35.29972,
+          "longitude": 139.48028,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B1%9F%E3%81%AE%E5%B3%B6",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": "待核实",
+          "appointmentId": "v2-a-light",
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "must"
+        },
+        {
+          "id": "spot-6-4",
+          "name": "江之电乘坐体验",
+          "nameJP": "江ノ電 長谷駅",
+          "type": "spot",
+          "period": "afternoon",
+          "priority": "recommended",
+          "latitude": null,
+          "longitude": null,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B1%9F%E3%83%8E%E9%9B%BB%20%E9%95%B7%E8%B0%B7%E9%A7%85",
+          "currency": "JPY",
+          "description": "建议安排，根据当天交通、营业及实际预约调整。"
+        }
+      ],
+      "mealOptions": [],
+      "appointmentIds": [
+        "v2-a-light"
+      ],
+      "timeline": [
+        {
+          "time": "07:00–08:00",
+          "text": "早餐、退房",
+          "kind": "buffer"
+        },
+        {
+          "time": "08:00–10:00",
+          "text": "自驾及停车缓冲（节假日）",
+          "kind": "buffer"
+        },
+        {
+          "time": "10:00–11:00",
+          "text": "鹤冈八幡宫",
+          "kind": "must"
+        },
+        {
+          "time": "11:00–12:00",
+          "text": "小町通",
+          "kind": "recommended"
+        },
+        {
+          "time": "12:00–13:00",
+          "text": "午餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "13:00–14:00",
+          "text": "长谷寺",
+          "kind": "recommended"
+        },
+        {
+          "time": "14:00–15:00",
+          "text": "江之电乘坐体验或镰仓大佛，视进度",
+          "kind": "recommended"
+        },
+        {
+          "time": "15:00–16:00",
+          "text": "入住并确认停车",
+          "kind": "buffer"
+        },
+        {
+          "time": "16:00–17:00",
+          "text": "江之岛及海边日落",
+          "kind": "must"
+        },
+        {
+          "time": "17:00–18:00",
+          "text": "灯光活动或先晚餐（按营业时间）",
+          "kind": "recommended"
+        },
+        {
+          "time": "18:00–19:30",
+          "text": "晚餐／灯光节，留出步行时间",
+          "kind": "buffer"
+        },
+        {
+          "time": "19:30以后",
+          "text": "返回住宿",
+          "kind": "buffer"
+        }
+      ],
+      "mealSuggestions": {
+        "breakfast": [
+          "plan-b1",
+          "plan-b2",
+          "plan-b3"
+        ],
+        "lunch": [
+          "r47",
+          "r42",
+          "r43",
+          "r44",
+          "r45"
+        ],
+        "dinner": [
+          "r48",
+          "r49",
+          "r42",
+          "r45"
+        ]
+      }
     },
     {
       "id": "v2-d07",
@@ -146,12 +1386,174 @@
       "photoKey": "fuji",
       "staySegment": "kawaguchi",
       "title": "镰仓海边→河口湖",
-      "stay": "河口湖（待选择）",
+      "stay": "河口湖屋顶观景民宿",
       "morning": "七里滨、镰仓高校前拍照，早餐后取行李。",
-      "afternoon": "约12:00出发去河口湖，预留3—4小时含休息和交通缓冲，以入住为主。",
+      "afternoon": "建议中午出发，抵达河口湖后以入住为主。",
       "evening": "ほうとう乡土料理、休息。",
       "transport": "自驾计划",
-      "drive": "车程为估算，不安排抵达后赶多个景点；雪况和轮胎待核实。"
+      "drive": "出发前查看路况、雪况与轮胎配置。",
+      "weekday": "周二",
+      "weather": null,
+      "driveMinutes": null,
+      "estimatedCost": null,
+      "parking": "车位、限高及费用待核实",
+      "backup": "海边风大则直接前往河口湖",
+      "activities": [
+        {
+          "id": "spot-7-1",
+          "name": "七里滨",
+          "nameJP": "七里ヶ浜",
+          "type": "spot",
+          "period": "morning",
+          "startTime": null,
+          "endTime": null,
+          "duration": 30,
+          "description": "七里滨、镰仓高校前拍照，早餐后取行李。",
+          "image": "images/fuji-768.webp",
+          "latitude": 35.30512,
+          "longitude": 139.51074,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%83%E9%87%8C%E3%83%B6%E6%B5%9C",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "recommended"
+        },
+        {
+          "id": "spot-7-2",
+          "name": "镰仓高校前站",
+          "nameJP": "鎌倉高校前駅",
+          "type": "spot",
+          "period": "morning",
+          "startTime": null,
+          "endTime": null,
+          "duration": 20,
+          "description": "七里滨、镰仓高校前拍照，早餐后取行李。",
+          "image": "images/fuji-768.webp",
+          "latitude": 35.30667,
+          "longitude": 139.50056,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%8E%8C%E5%80%89%E9%AB%98%E6%A0%A1%E5%89%8D%E9%A7%85",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "must"
+        },
+        {
+          "id": "spot-7-3",
+          "name": "河口湖站周边",
+          "nameJP": "河口湖駅",
+          "type": "spot",
+          "period": "afternoon",
+          "startTime": null,
+          "endTime": null,
+          "duration": 30,
+          "description": "建议中午出发，抵达河口湖后以入住为主。",
+          "image": "images/fuji-768.webp",
+          "latitude": 35.49833,
+          "longitude": 138.76861,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B2%B3%E5%8F%A3%E6%B9%96%E9%A7%85",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "recommended"
+        }
+      ],
+      "mealOptions": [],
+      "appointmentIds": [
+        "v2-a-winter"
+      ],
+      "timeline": [
+        {
+          "time": "07:00–08:00",
+          "text": "早餐、屋顶看海",
+          "kind": "buffer"
+        },
+        {
+          "time": "08:00–09:00",
+          "text": "七里滨海岸",
+          "kind": "must"
+        },
+        {
+          "time": "09:00–10:00",
+          "text": "镰仓高校前圣地打卡",
+          "kind": "must"
+        },
+        {
+          "time": "10:00–11:00",
+          "text": "退房及取行李",
+          "kind": "buffer"
+        },
+        {
+          "time": "11:00–12:00",
+          "text": "午餐、补给",
+          "kind": "buffer"
+        },
+        {
+          "time": "12:00–16:00",
+          "text": "自驾前往河口湖、服务区休息及交通缓冲；非导航实测",
+          "kind": "buffer"
+        },
+        {
+          "time": "16:00–17:00",
+          "text": "入住、富士山景（视天气）",
+          "kind": "recommended"
+        },
+        {
+          "time": "17:00–18:00",
+          "text": "湖边散步或休息",
+          "kind": "optional"
+        },
+        {
+          "time": "18:00–19:00",
+          "text": "馎饦晚餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "19:00以后",
+          "text": "超市、休息",
+          "kind": "buffer"
+        }
+      ],
+      "mealSuggestions": {
+        "breakfast": [
+          "plan-b5",
+          "plan-b6",
+          "plan-b7"
+        ],
+        "lunch": [
+          "r42",
+          "r44",
+          "r43",
+          "r47"
+        ],
+        "dinner": [
+          "r52",
+          "r53",
+          "r54",
+          "r60",
+          "r58"
+        ]
+      }
     },
     {
       "id": "v2-d08",
@@ -161,12 +1563,173 @@
       "photoKey": "fuji",
       "staySegment": "kawaguchi",
       "title": "富士山完整一天",
-      "stay": "河口湖（待选择）",
+      "stay": "河口湖屋顶观景民宿",
       "morning": "约08:00出发，晴天优先河口湖北岸、大石公园。",
       "afternoon": "新仓山浅间公园；视体力选择本町通，或替换为忍野八海。",
       "evening": "温泉或回民宿休息。",
       "transport": "自驾计划",
-      "drive": "根据云量调整顺序；忍野八海作为替换项，不强行全部安排。"
+      "drive": "根据云量调整顺序；忍野八海作为替换项，不强行全部安排。",
+      "weekday": "周三",
+      "weather": null,
+      "driveMinutes": null,
+      "estimatedCost": null,
+      "parking": "车位、限高及费用待核实",
+      "backup": "按云量调整顺序，或改温泉休息",
+      "activities": [
+        {
+          "id": "spot-8-1",
+          "name": "大石公园",
+          "nameJP": "大石公園 河口湖",
+          "type": "spot",
+          "period": "morning",
+          "startTime": null,
+          "endTime": null,
+          "duration": 60,
+          "description": "约08:00出发，晴天优先河口湖北岸、大石公园。",
+          "image": "images/fuji-768.webp",
+          "latitude": 35.52329,
+          "longitude": 138.74654,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E7%9F%B3%E5%85%AC%E5%9C%92%20%E6%B2%B3%E5%8F%A3%E6%B9%96",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "must"
+        },
+        {
+          "id": "spot-8-2",
+          "name": "新仓山浅间公园",
+          "nameJP": "新倉山浅間公園",
+          "type": "spot",
+          "period": "afternoon",
+          "startTime": null,
+          "endTime": null,
+          "duration": 90,
+          "description": "新仓山浅间公园；视体力选择本町通，或替换为忍野八海。",
+          "image": "images/fuji-768.webp",
+          "latitude": 35.50119,
+          "longitude": 138.80139,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%80%89%E5%B1%B1%E6%B5%85%E9%96%93%E5%85%AC%E5%9C%92",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "must"
+        },
+        {
+          "id": "spot-8-3",
+          "name": "本町通",
+          "nameJP": "富士吉田 本町通り",
+          "type": "spot",
+          "period": "afternoon",
+          "priority": "optional",
+          "latitude": null,
+          "longitude": null,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%AF%8C%E5%A3%AB%E5%90%89%E7%94%B0%20%E6%9C%AC%E7%94%BA%E9%80%9A%E3%82%8A",
+          "currency": "JPY",
+          "description": "建议安排，根据当天交通、营业及实际预约调整。"
+        },
+        {
+          "id": "spot-8-4",
+          "name": "忍野八海",
+          "nameJP": "忍野八海",
+          "type": "spot",
+          "period": "afternoon",
+          "priority": "optional",
+          "latitude": null,
+          "longitude": null,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%BF%8D%E9%87%8E%E5%85%AB%E6%B5%B7",
+          "currency": "JPY",
+          "description": "建议安排，根据当天交通、营业及实际预约调整。"
+        }
+      ],
+      "mealOptions": [],
+      "appointmentIds": [],
+      "timeline": [
+        {
+          "time": "07:00–08:00",
+          "text": "早餐、查看云量与能见度",
+          "kind": "buffer"
+        },
+        {
+          "time": "08:00–10:00",
+          "text": "河口湖北岸、大石公园（晴天优先）",
+          "kind": "must"
+        },
+        {
+          "time": "10:00–11:00",
+          "text": "湖边拍照、停车缓冲",
+          "kind": "buffer"
+        },
+        {
+          "time": "11:00–12:00",
+          "text": "前往富士吉田",
+          "kind": "buffer"
+        },
+        {
+          "time": "12:00–13:00",
+          "text": "午餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "13:00–15:00",
+          "text": "新仓山浅间公园、忠灵塔",
+          "kind": "must"
+        },
+        {
+          "time": "15:00–16:00",
+          "text": "本町通或忍野八海（二选一）",
+          "kind": "optional"
+        },
+        {
+          "time": "16:00–18:00",
+          "text": "返回河口湖、休息及调整",
+          "kind": "buffer"
+        },
+        {
+          "time": "18:00–19:00",
+          "text": "晚餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "19:00–20:30",
+          "text": "温泉（可选）",
+          "kind": "optional"
+        }
+      ],
+      "weatherMode": true,
+      "mealSuggestions": {
+        "breakfast": [
+          "plan-b8",
+          "plan-b9",
+          "plan-b10"
+        ],
+        "lunch": [
+          "r104",
+          "r55",
+          "r52",
+          "r58",
+          "r56"
+        ],
+        "dinner": [
+          "r106",
+          "r59",
+          "r53",
+          "r58"
+        ]
+      }
     },
     {
       "id": "v2-d09",
@@ -176,58 +1739,629 @@
       "photoKey": "car",
       "staySegment": "osaka",
       "title": "河口湖→大阪",
-      "stay": "大阪（待选择）",
+      "stay": "WJ HOME 天下茶屋",
       "morning": "天气好可短暂再看富士山，争取09:00前出发。",
-      "afternoon": "长途开车，服务区午餐和休息；整体预留6—8小时（估算）。",
+      "afternoon": "长途自驾，安排服务区午餐和轮流休息。",
       "evening": "大阪入住、附近晚餐、补给。",
       "transport": "自驾计划",
-      "drive": "当天以转场为主，不安排正式景点；车程、路况及休息点待核实。"
+      "drive": "预留6–8小时以上含休息和路况缓冲（规划窗口，非导航结果）；约每2小时休息、换司机，雪况不佳时增加缓冲。可按导航选择NEOPASA浜松下行等服务区。",
+      "weekday": "周四",
+      "weather": null,
+      "driveMinutes": null,
+      "estimatedCost": null,
+      "parking": "车位、限高及费用待核实",
+      "backup": "天气不佳取消晨间观景",
+      "activities": [
+        {
+          "id": "spot-9-1",
+          "name": "河口湖出发",
+          "nameJP": "河口湖駅",
+          "type": "spot",
+          "period": "morning",
+          "startTime": null,
+          "endTime": null,
+          "duration": null,
+          "description": "天气好可短暂再看富士山，争取09:00前出发。",
+          "image": "images/car-768.webp",
+          "latitude": 35.49833,
+          "longitude": 138.76861,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B2%B3%E5%8F%A3%E6%B9%96%E9%A7%85",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "recommended"
+        },
+        {
+          "id": "spot-9-2",
+          "name": "大阪天下茶屋站周边",
+          "nameJP": "天下茶屋駅",
+          "type": "spot",
+          "period": "evening",
+          "startTime": null,
+          "endTime": null,
+          "duration": null,
+          "description": "大阪入住、附近晚餐、补给。",
+          "image": "images/car-768.webp",
+          "latitude": 34.63719,
+          "longitude": 135.49674,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E4%B8%8B%E8%8C%B6%E5%B1%8B%E9%A7%85",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "recommended"
+        },
+        {
+          "id": "spot-9-3",
+          "name": "NEOPASA 浜松下行（路线备选）",
+          "nameJP": "NEOPASA 浜松 下り",
+          "type": "parking",
+          "period": "afternoon",
+          "priority": "optional",
+          "latitude": null,
+          "longitude": null,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=NEOPASA%20%E6%B5%9C%E6%9D%BE%20%E4%B8%8B%E3%82%8A",
+          "currency": "JPY",
+          "description": "建议安排，根据当天交通、营业及实际预约调整。"
+        }
+      ],
+      "mealOptions": [],
+      "appointmentIds": [],
+      "timeline": [
+        {
+          "time": "07:00–08:00",
+          "text": "早餐、最后观景（晴天且不耽误出发）",
+          "kind": "optional"
+        },
+        {
+          "time": "08:00–09:00",
+          "text": "退房、装车",
+          "kind": "buffer"
+        },
+        {
+          "time": "09:00–11:00",
+          "text": "长途自驾第一段",
+          "kind": "buffer"
+        },
+        {
+          "time": "11:00–12:00",
+          "text": "服务区休息、换司机",
+          "kind": "buffer"
+        },
+        {
+          "time": "12:00–13:00",
+          "text": "服务区午餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "13:00–15:00",
+          "text": "长途自驾第二段",
+          "kind": "buffer"
+        },
+        {
+          "time": "15:00–16:00",
+          "text": "服务区休息、补给",
+          "kind": "buffer"
+        },
+        {
+          "time": "16:00–18:00",
+          "text": "继续前往大阪、交通缓冲；抵达时间待实际路况",
+          "kind": "buffer"
+        },
+        {
+          "time": "18:00以后",
+          "text": "抵达后入住、附近晚餐",
+          "kind": "buffer"
+        }
+      ],
+      "mealSuggestions": {
+        "breakfast": [
+          "plan-b9",
+          "plan-b8",
+          "plan-b10"
+        ],
+        "lunch": [
+          "plan-h1",
+          "plan-h2",
+          "plan-h3"
+        ],
+        "dinner": [
+          "r69",
+          "r70",
+          "r71",
+          "plan-b16"
+        ]
+      }
     },
     {
       "id": "v2-d10",
       "date": "2027-01-15",
-      "city": "京都",
-      "mapKey": "kyoto",
-      "photoKey": "kyoto",
+      "city": "大阪",
+      "mapKey": "osaka",
+      "photoKey": "osaka",
       "staySegment": "osaka",
-      "title": "京都一日游",
-      "stay": "大阪（待选择）",
-      "morning": "京都清水寺。",
-      "afternoon": "二年坂、三年坂、八坂神社、祇园。",
-      "evening": "晚餐后回大阪，或按体力提前返程。",
+      "title": "日本环球影城 USJ",
+      "stay": "WJ HOME 天下茶屋",
+      "morning": "按当日开放时间前往园区，入园后确认各区域入场安排。",
+      "afternoon": "按等候时间选择游乐设施和演出，园内午餐。",
+      "evening": "按闭园时间离园，返回大阪民宿。",
       "transport": "自驾计划",
-      "drive": "停车后集中步行；岚山不塞进同一天；伏见稻荷可替换部分行程。"
+      "drive": "出发前复核园区车位、限高与停车费。",
+      "weekday": "周五",
+      "weather": null,
+      "driveMinutes": null,
+      "estimatedCost": null,
+      "parking": "车位、限高及费用待核实",
+      "backup": "按开放情况改看室内演出",
+      "activities": [
+        {
+          "id": "spot-10-1",
+          "name": "日本环球影城 USJ",
+          "nameJP": "ユニバーサル・スタジオ・ジャパン",
+          "type": "spot",
+          "period": "morning",
+          "startTime": null,
+          "endTime": null,
+          "duration": 540,
+          "description": "按当日开放时间前往园区，入园后确认各区域入场安排。",
+          "image": "images/osaka-768.webp",
+          "latitude": 34.66472,
+          "longitude": 135.43306,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB%E3%83%BB%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA%E3%83%BB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+          "officialWebsite": "https://www.usj.co.jp/web/ja/jp",
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": "已购买",
+          "appointmentId": "v2-a-usj",
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "must"
+        }
+      ],
+      "mealOptions": [],
+      "appointmentIds": [
+        "v2-a-usj"
+      ],
+      "timeline": [
+        {
+          "time": "06:00–07:00",
+          "text": "早餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "07:00–09:00",
+          "text": "赴USJ、安检和排队（按当天营业时间）",
+          "kind": "buffer"
+        },
+        {
+          "time": "入园后",
+          "text": "查看实际入场／Express Pass／区域资格",
+          "kind": "buffer"
+        },
+        {
+          "time": "09:00–12:00",
+          "text": "第一优先：超级任天堂世界、马力欧、大金刚（按实际预约）",
+          "kind": "must"
+        },
+        {
+          "time": "12:00–13:00",
+          "text": "园区午餐、排队缓冲",
+          "kind": "buffer"
+        },
+        {
+          "time": "13:00–15:00",
+          "text": "第二优先：哈利波特、禁忌之旅",
+          "kind": "must"
+        },
+        {
+          "time": "15:00–17:00",
+          "text": "第三优先：飞天翼龙、侏罗纪、小黄人，按队列取舍",
+          "kind": "recommended"
+        },
+        {
+          "time": "17:00–18:00",
+          "text": "好莱坞美梦或剩余项目",
+          "kind": "optional"
+        },
+        {
+          "time": "18:00–19:00",
+          "text": "园区／CityWalk晚餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "19:00以后",
+          "text": "购物及离园，按实际营业",
+          "kind": "buffer"
+        }
+      ],
+      "mealSuggestions": {
+        "breakfast": [
+          "plan-b11",
+          "plan-b12",
+          "plan-b13"
+        ],
+        "lunch": [
+          "plan-p8",
+          "plan-p9",
+          "plan-p10",
+          "plan-p11"
+        ],
+        "dinner": [
+          "plan-p12",
+          "plan-p13",
+          "plan-p14",
+          "plan-p15",
+          "plan-p16"
+        ]
+      }
     },
     {
       "id": "v2-d11",
       "date": "2027-01-16",
       "city": "奈良",
       "mapKey": "nara",
-      "photoKey": "kyoto",
+      "photoKey": "restaurant",
       "staySegment": "osaka",
       "title": "奈良一日游",
-      "stay": "大阪（待选择）",
+      "stay": "WJ HOME 天下茶屋",
       "morning": "奈良公园、东大寺。",
       "afternoon": "春日大社或奈良町，按体力取舍。",
       "evening": "返回大阪，天王寺／阿倍野晚餐，夜景可选。",
       "transport": "自驾计划",
-      "drive": "停车场及费用待确认。"
+      "drive": "停车场及费用待确认。",
+      "weekday": "周六",
+      "weather": null,
+      "driveMinutes": null,
+      "estimatedCost": null,
+      "parking": "车位、限高及费用待核实",
+      "backup": "奈良町代替春日大社",
+      "activities": [
+        {
+          "id": "spot-11-1",
+          "name": "奈良公园",
+          "nameJP": "奈良公園",
+          "type": "spot",
+          "period": "morning",
+          "startTime": null,
+          "endTime": null,
+          "duration": 60,
+          "description": "奈良公园、东大寺。",
+          "image": "images/restaurant-768.webp",
+          "latitude": 34.685,
+          "longitude": 135.85,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A5%88%E8%89%AF%E5%85%AC%E5%9C%92",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "must"
+        },
+        {
+          "id": "spot-11-2",
+          "name": "东大寺",
+          "nameJP": "東大寺",
+          "type": "spot",
+          "period": "morning",
+          "startTime": null,
+          "endTime": null,
+          "duration": 60,
+          "description": "奈良公园、东大寺。",
+          "image": "images/restaurant-768.webp",
+          "latitude": 34.68917,
+          "longitude": 135.83972,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E5%A4%A7%E5%AF%BA",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "must"
+        },
+        {
+          "id": "spot-11-3",
+          "name": "春日大社",
+          "nameJP": "春日大社",
+          "type": "spot",
+          "period": "afternoon",
+          "startTime": null,
+          "endTime": null,
+          "duration": 60,
+          "description": "春日大社或奈良町，按体力取舍。",
+          "image": "images/restaurant-768.webp",
+          "latitude": 34.68139,
+          "longitude": 135.84833,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%98%A5%E6%97%A5%E5%A4%A7%E7%A4%BE",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "recommended"
+        }
+      ],
+      "mealOptions": [],
+      "appointmentIds": [],
+      "timeline": [
+        {
+          "time": "07:30–08:30",
+          "text": "早餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "08:30–10:00",
+          "text": "前往奈良、停车",
+          "kind": "buffer"
+        },
+        {
+          "time": "10:00–11:00",
+          "text": "奈良公园",
+          "kind": "must"
+        },
+        {
+          "time": "11:00–12:00",
+          "text": "东大寺",
+          "kind": "must"
+        },
+        {
+          "time": "12:00–13:00",
+          "text": "午餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "13:00–14:00",
+          "text": "春日大社",
+          "kind": "recommended"
+        },
+        {
+          "time": "14:00–15:00",
+          "text": "森林外围或休息",
+          "kind": "optional"
+        },
+        {
+          "time": "15:00–16:00",
+          "text": "奈良町",
+          "kind": "recommended"
+        },
+        {
+          "time": "16:00–17:00",
+          "text": "咖啡、伴手礼",
+          "kind": "buffer"
+        },
+        {
+          "time": "17:00–18:00",
+          "text": "返回大阪",
+          "kind": "buffer"
+        },
+        {
+          "time": "18:00–19:30",
+          "text": "晚餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "19:30以后",
+          "text": "阿倍野夜景或休息",
+          "kind": "optional"
+        }
+      ],
+      "mealSuggestions": {
+        "breakfast": [
+          "plan-b14",
+          "plan-b11",
+          "plan-b15",
+          "plan-b13"
+        ],
+        "lunch": [
+          "r92",
+          "r93",
+          "r94",
+          "r96",
+          "r97"
+        ],
+        "dinner": [
+          "r70",
+          "r69",
+          "r71",
+          "r63"
+        ]
+      }
     },
     {
       "id": "v2-d12",
       "date": "2027-01-17",
-      "city": "神户（可选）",
-      "mapKey": "kobe",
-      "photoKey": "kobe",
+      "city": "京都",
+      "mapKey": "kyoto",
+      "photoKey": "kyoto",
       "staySegment": "osaka",
-      "optional": true,
-      "title": "神户可选日",
-      "stay": "大阪（待选择）",
-      "morning": "神户北野街区。",
-      "afternoon": "神户牛午餐、南京町、旧居留地。",
-      "evening": "美利坚公园、港边夜景后回大阪。",
+      "title": "京都一日游 · 建议安排",
+      "stay": "WJ HOME 天下茶屋",
+      "morning": "京都清水寺。",
+      "afternoon": "二年坂、三年坂、八坂神社、祇园。",
+      "evening": "晚餐后回大阪，或按体力提前返程。",
       "transport": "自驾计划",
-      "drive": "不去神户可改大阪市区；环球影城需整天替换，不能叠加。"
+      "drive": "停车后集中步行；岚山不塞进同一天；伏见稻荷可替换部分行程。",
+      "optional": true,
+      "weekday": "周日",
+      "weather": null,
+      "driveMinutes": null,
+      "estimatedCost": null,
+      "parking": "车位、限高及费用待核实",
+      "backup": "伏见稻荷替换部分行程",
+      "activities": [
+        {
+          "id": "spot-12-1",
+          "name": "清水寺",
+          "nameJP": "清水寺 京都",
+          "type": "spot",
+          "period": "morning",
+          "startTime": null,
+          "endTime": null,
+          "duration": 90,
+          "description": "京都清水寺。",
+          "image": "images/kyoto-768.webp",
+          "latitude": 34.995,
+          "longitude": 135.785,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B8%85%E6%B0%B4%E5%AF%BA%20%E4%BA%AC%E9%83%BD",
+          "officialWebsite": "https://www.kiyomizudera.or.jp/en/location/",
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": true,
+          "completed": false,
+          "priority": "optional"
+        },
+        {
+          "id": "spot-12-2",
+          "name": "八坂神社",
+          "nameJP": "八坂神社 京都",
+          "type": "spot",
+          "period": "afternoon",
+          "startTime": null,
+          "endTime": null,
+          "duration": 45,
+          "description": "二年坂、三年坂、八坂神社、祇园。",
+          "image": "images/kyoto-768.webp",
+          "latitude": 35.00361,
+          "longitude": 135.77861,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%85%AB%E5%9D%82%E7%A5%9E%E7%A4%BE%20%E4%BA%AC%E9%83%BD",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": true,
+          "completed": false,
+          "priority": "optional"
+        },
+        {
+          "id": "spot-12-3",
+          "name": "伏见稻荷大社",
+          "nameJP": "伏見稲荷大社",
+          "type": "spot",
+          "period": "afternoon",
+          "priority": "recommended",
+          "latitude": 34.9671,
+          "longitude": 135.7732,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%BC%8F%E8%A6%8B%E7%A8%B2%E8%8D%B7%E5%A4%A7%E7%A4%BE",
+          "currency": "JPY",
+          "description": "建议安排，根据当天交通、营业及实际预约调整。"
+        }
+      ],
+      "mealOptions": [],
+      "appointmentIds": [],
+      "timeline": [
+        {
+          "time": "07:00–08:00",
+          "text": "早餐及出发",
+          "kind": "buffer"
+        },
+        {
+          "time": "08:00–09:00",
+          "text": "前往京都，停车缓冲",
+          "kind": "buffer"
+        },
+        {
+          "time": "09:00–10:00",
+          "text": "清水寺",
+          "kind": "must"
+        },
+        {
+          "time": "10:00–11:00",
+          "text": "二年坂、三年坂",
+          "kind": "must"
+        },
+        {
+          "time": "11:00–12:00",
+          "text": "八坂塔、街巷",
+          "kind": "recommended"
+        },
+        {
+          "time": "12:00–13:00",
+          "text": "午餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "13:00–15:00",
+          "text": "八坂神社、祇园；或伏见稻荷大社（推荐替换）",
+          "kind": "recommended"
+        },
+        {
+          "time": "15:00–16:00",
+          "text": "抹茶、休息",
+          "kind": "buffer"
+        },
+        {
+          "time": "16:00–18:00",
+          "text": "鸭川、河原町，或伏见稻荷返回",
+          "kind": "optional"
+        },
+        {
+          "time": "18:00–19:00",
+          "text": "晚餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "19:00以后",
+          "text": "返回大阪",
+          "kind": "buffer"
+        }
+      ],
+      "mealSuggestions": {
+        "breakfast": [
+          "plan-b11",
+          "plan-b12",
+          "plan-b15"
+        ],
+        "lunch": [
+          "r84",
+          "r81",
+          "r82"
+        ],
+        "dinner": [
+          "r88",
+          "r89",
+          "r81",
+          "r82"
+        ]
+      }
     },
     {
       "id": "v2-d13",
@@ -237,32 +2371,478 @@
       "photoKey": "osaka",
       "staySegment": "osaka",
       "title": "大阪市区",
-      "stay": "大阪（待选择）",
+      "stay": "WJ HOME 天下茶屋",
       "morning": "大阪城公园，天守阁可选。",
       "afternoon": "黑门市场午餐、难波、心斋桥购物。",
       "evening": "道顿堀晚餐和夜景，整理行李。",
       "transport": "自驾计划",
-      "drive": "停车后步行或换乘，停车费用待核实。"
+      "drive": "停车后步行或换乘，停车费用待核实。",
+      "weekday": "周一",
+      "weather": null,
+      "driveMinutes": null,
+      "estimatedCost": null,
+      "parking": "车位、限高及费用待核实",
+      "backup": "神户北野街区、南京町、旧居留地、美利坚公园港边夜景",
+      "activities": [
+        {
+          "id": "spot-13-1",
+          "name": "大阪城",
+          "nameJP": "大阪城",
+          "type": "spot",
+          "period": "morning",
+          "startTime": null,
+          "endTime": null,
+          "duration": 90,
+          "description": "大阪城公园，天守阁可选。",
+          "image": "images/osaka-768.webp",
+          "latitude": 34.68737,
+          "longitude": 135.526,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%98%AA%E5%9F%8E",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "must"
+        },
+        {
+          "id": "spot-13-2",
+          "name": "黑门市场",
+          "nameJP": "黒門市場",
+          "type": "spot",
+          "period": "afternoon",
+          "startTime": null,
+          "endTime": null,
+          "duration": 60,
+          "description": "黑门市场午餐、难波、心斋桥购物。",
+          "image": "images/osaka-768.webp",
+          "latitude": 34.66631,
+          "longitude": 135.50702,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%BB%92%E9%96%80%E5%B8%82%E5%A0%B4",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "recommended"
+        },
+        {
+          "id": "spot-13-3",
+          "name": "道顿堀",
+          "nameJP": "道頓堀",
+          "type": "spot",
+          "period": "evening",
+          "startTime": null,
+          "endTime": null,
+          "duration": 90,
+          "description": "道顿堀晚餐和夜景，整理行李。",
+          "image": "images/osaka-768.webp",
+          "latitude": 34.66871,
+          "longitude": 135.50131,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%81%93%E9%A0%93%E5%A0%80",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "must"
+        }
+      ],
+      "mealOptions": [],
+      "appointmentIds": [],
+      "timeline": [
+        {
+          "time": "08:00–09:00",
+          "text": "早餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "09:00–11:00",
+          "text": "大阪城公园，天守阁可选",
+          "kind": "must"
+        },
+        {
+          "time": "11:00–12:00",
+          "text": "前往黑门市场",
+          "kind": "buffer"
+        },
+        {
+          "time": "12:00–13:00",
+          "text": "午餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "13:00–14:00",
+          "text": "日本桥动漫购物",
+          "kind": "recommended"
+        },
+        {
+          "time": "14:00–15:00",
+          "text": "难波",
+          "kind": "recommended"
+        },
+        {
+          "time": "15:00–16:00",
+          "text": "心斋桥",
+          "kind": "must"
+        },
+        {
+          "time": "16:00–17:00",
+          "text": "药妆、伴手礼",
+          "kind": "recommended"
+        },
+        {
+          "time": "17:00–18:00",
+          "text": "道顿堀、固力果",
+          "kind": "must"
+        },
+        {
+          "time": "18:00–19:30",
+          "text": "全团聚餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "19:30–20:30",
+          "text": "夜景、整理行李",
+          "kind": "buffer"
+        }
+      ],
+      "planKobe": {
+        "id": "v2-d13",
+        "date": "2027-01-18",
+        "city": "神户",
+        "mapKey": "kobe",
+        "photoKey": "kobe",
+        "staySegment": "osaka",
+        "title": "神户一日游（备选）",
+        "stay": "WJ HOME 天下茶屋",
+        "morning": "神户北野异人馆、三宫。",
+        "afternoon": "神户牛、南京町、旧居留地、美利坚公园。",
+        "evening": "港口夜景、晚餐后返回大阪。",
+        "transport": "自驾计划",
+        "drive": "停车后步行或换乘，停车费用待核实。",
+        "weekday": "周一",
+        "weather": null,
+        "driveMinutes": null,
+        "estimatedCost": null,
+        "parking": "车位、限高及费用待核实",
+        "backup": "神户北野街区、南京町、旧居留地、美利坚公园港边夜景",
+        "activities": [
+          {
+            "id": "spot-kobe-0",
+            "name": "北野异人馆",
+            "nameJP": "北野異人館街",
+            "type": "spot",
+            "period": "morning",
+            "priority": "recommended",
+            "latitude": 34.701,
+            "longitude": 135.189,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E9%87%8E%E7%95%B0%E4%BA%BA%E9%A4%A8%E8%A1%97",
+            "currency": "JPY",
+            "description": "建议安排，根据当天交通、营业及实际预约调整。"
+          },
+          {
+            "id": "spot-kobe-1",
+            "name": "南京町",
+            "nameJP": "南京町 神戸",
+            "type": "spot",
+            "period": "afternoon",
+            "priority": "recommended",
+            "latitude": 34.688,
+            "longitude": 135.188,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E4%BA%AC%E7%94%BA%20%E7%A5%9E%E6%88%B8",
+            "currency": "JPY",
+            "description": "建议安排，根据当天交通、营业及实际预约调整。"
+          },
+          {
+            "id": "spot-kobe-2",
+            "name": "美利坚公园",
+            "nameJP": "メリケンパーク",
+            "type": "spot",
+            "period": "afternoon",
+            "priority": "recommended",
+            "latitude": 34.6826,
+            "longitude": 135.1894,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%A1%E3%83%AA%E3%82%B1%E3%83%B3%E3%83%91%E3%83%BC%E3%82%AF",
+            "currency": "JPY",
+            "description": "建议安排，根据当天交通、营业及实际预约调整。"
+          }
+        ],
+        "mealOptions": [],
+        "appointmentIds": [],
+        "timeline": [
+          {
+            "time": "08:00–09:00",
+            "text": "早餐",
+            "kind": "buffer"
+          },
+          {
+            "time": "09:00–10:00",
+            "text": "驾车前往神户、停车",
+            "kind": "buffer"
+          },
+          {
+            "time": "10:00–12:00",
+            "text": "北野异人馆及三宫",
+            "kind": "recommended"
+          },
+          {
+            "time": "12:00–13:00",
+            "text": "神户牛午餐",
+            "kind": "buffer"
+          },
+          {
+            "time": "13:00–14:00",
+            "text": "南京町",
+            "kind": "must"
+          },
+          {
+            "time": "14:00–15:00",
+            "text": "旧居留地",
+            "kind": "recommended"
+          },
+          {
+            "time": "15:00–17:00",
+            "text": "美利坚公园、港口",
+            "kind": "must"
+          },
+          {
+            "time": "17:00–18:00",
+            "text": "港区购物或缓冲",
+            "kind": "optional"
+          },
+          {
+            "time": "18:00–19:00",
+            "text": "晚餐",
+            "kind": "buffer"
+          },
+          {
+            "time": "19:00以后",
+            "text": "回大阪、整理行李",
+            "kind": "buffer"
+          }
+        ],
+        "mealSuggestions": {
+          "breakfast": [
+            "plan-b13",
+            "plan-b11",
+            "plan-b15",
+            "plan-b14"
+          ],
+          "lunch": [
+            "r98",
+            "r99",
+            "r102",
+            "r101"
+          ],
+          "dinner": [
+            "r102",
+            "r98",
+            "r99"
+          ]
+        }
+      },
+      "mealSuggestions": {
+        "breakfast": [
+          "plan-b13",
+          "plan-b11",
+          "plan-b15",
+          "plan-b14"
+        ],
+        "lunch": [
+          "r62",
+          "r72",
+          "r73",
+          "r41",
+          "r63"
+        ],
+        "dinner": [
+          "r40",
+          "r66",
+          "r65",
+          "r74"
+        ]
+      }
     },
     {
       "id": "v2-d14",
       "date": "2027-01-19",
-      "city": "大阪／机场",
+      "city": "大阪",
       "mapKey": "osaka",
       "photoKey": "car",
       "staySegment": null,
-      "title": "返程",
+      "title": "还车 · 关西机场返程",
       "stay": "无",
-      "morning": "退房，按待确认航班安排加油与还车。",
-      "afternoon": "机场手续／返程，具体时间待航班确认。",
-      "evening": "待航班确认。",
+      "morning": "06:30–07:30早餐、整理行李退房；07:30–09:00前往泉佐野（规划窗口，按实时导航调整）；加油、验车，10:30关西机场门店还车。",
+      "afternoon": "还车后接驳至KIX T1，建议最迟13:45前到航站楼，优先值机、托运行李及安检。16:45 D7531起飞。",
+      "evening": "23:15 MYT抵达吉隆坡KUL T2。",
       "transport": "自驾还车计划",
-      "drive": "机场、还车、接驳及手续时间需按实际航班和门店规则倒推。"
+      "drive": "10:30 门店还车，09:00开始正常营业；若航班需提前还车，先联系门店确认收费及安排。",
+      "weekday": "周二",
+      "weather": null,
+      "driveMinutes": null,
+      "estimatedCost": null,
+      "parking": "车位、限高及费用待核实",
+      "backup": "按航班调整退房与还车顺序",
+      "activities": [
+        {
+          "id": "spot-14-1",
+          "name": "关西国际机场",
+          "nameJP": "関西国際空港",
+          "type": "airport",
+          "period": "afternoon",
+          "startTime": null,
+          "endTime": null,
+          "duration": null,
+          "description": "大阪关西机场办理手续，返回吉隆坡，起飞时间待确认。",
+          "image": "images/car-768.webp",
+          "latitude": 34.43056,
+          "longitude": 135.23028,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%96%A2%E8%A5%BF%E5%9B%BD%E9%9A%9B%E7%A9%BA%E6%B8%AF",
+          "officialWebsite": "https://www.kansai-airport.or.jp/",
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": false,
+          "completed": false,
+          "priority": "recommended"
+        },
+        {
+          "id": "spot-14-rental",
+          "name": "关西还车门店",
+          "nameJP": "Travel.Car 关西机场门店，4-chōme-1-15 Shimokawaraya, Izumisano, Osaka 598-0062, Japan",
+          "type": "rental",
+          "period": "morning",
+          "priority": "fixed",
+          "latitude": null,
+          "longitude": null,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Travel.Car%20%E5%85%B3%E8%A5%BF%E6%9C%BA%E5%9C%BA%E9%97%A8%E5%BA%97%EF%BC%8C4-ch%C5%8Dme-1-15%20Shimokawaraya%2C%20Izumisano%2C%20Osaka%20598-0062%2C%20Japan",
+          "currency": "JPY",
+          "description": "建议安排，根据当天交通、营业及实际预约调整。"
+        }
+      ],
+      "mealOptions": [],
+      "appointmentIds": [
+        "v2-a-return"
+      ],
+      "timeline": [
+        {
+          "time": "06:30–07:30",
+          "text": "早餐、整理行李、民宿退房",
+          "kind": "buffer"
+        },
+        {
+          "time": "07:30–09:00",
+          "text": "自驾前往泉佐野，按实际道路情况提前出发",
+          "kind": "buffer"
+        },
+        {
+          "time": "09:00–10:00",
+          "text": "加满油、车况检查、准备验车",
+          "kind": "buffer"
+        },
+        {
+          "time": "10:30 JST",
+          "text": "关西机场门店还车（已预约）",
+          "kind": "fixed"
+        },
+        {
+          "time": "10:30–12:30",
+          "text": "验车、结算、接驳至KIX T1；按实际进度提前",
+          "kind": "buffer"
+        },
+        {
+          "time": "12:30–13:45",
+          "text": "机场午餐（时间许可）及值机托运；目标最迟13:45到航站楼",
+          "kind": "buffer"
+        },
+        {
+          "time": "13:45–15:45",
+          "text": "托运行李、安检、出境及前往登机口；实际以航司为准",
+          "kind": "buffer"
+        },
+        {
+          "time": "16:45 JST",
+          "text": "AirAsia X D7531 从KIX T1起飞",
+          "kind": "fixed"
+        },
+        {
+          "time": "23:15 MYT",
+          "text": "抵达吉隆坡KUL T2",
+          "kind": "fixed"
+        }
+      ],
+      "mealSuggestions": {
+        "breakfast": [
+          "plan-b11",
+          "plan-b14",
+          "plan-b15"
+        ],
+        "lunch": [
+          "plan-a1",
+          "plan-a2",
+          "plan-a3",
+          "plan-a4"
+        ],
+        "dinner": [
+          "plan-a5",
+          "plan-a6",
+          "plan-a7"
+        ]
+      }
     }
   ],
   "historicalAppointments": [],
   "appointments": [
     {
+      "date": "2027-01-15",
+      "suggestedTime": "",
+      "people": 6,
+      "unitPrice": null,
+      "totalPrice": null,
+      "currency": "JPY",
+      "platform": "",
+      "saleTime": "",
+      "cancellation": "",
+      "id": "v2-a-usj",
+      "item": "日本环球影城 USJ",
+      "status": "已购买",
+      "related": "v2-d10",
+      "link": "https://www.usj.co.jp/web/ja/jp",
+      "note": "",
+      "datetime": "",
+      "timezone": "日本时间 JST",
+      "deadline": ""
+    },
+    {
+      "date": "2027-01-08",
+      "suggestedTime": "15:20",
+      "people": 6,
+      "unitPrice": null,
+      "totalPrice": null,
+      "currency": "JPY",
+      "platform": "",
+      "saleTime": "",
+      "cancellation": "",
       "id": "v2-a-sky",
       "item": "SHIBUYA SKY",
       "datetime": "",
@@ -274,6 +2854,35 @@
       "note": "1月8日计划；时段待确认，未订票。"
     },
     {
+      "date": "2027-01-07",
+      "suggestedTime": "",
+      "people": 6,
+      "unitPrice": null,
+      "totalPrice": null,
+      "currency": "JPY",
+      "platform": "",
+      "saleTime": "",
+      "cancellation": "",
+      "id": "v2-a-disney",
+      "item": "DisneySea",
+      "status": "待决定",
+      "related": "v2-d02",
+      "link": "https://www.tokyodisneyresort.jp/tds/",
+      "note": "",
+      "datetime": "",
+      "timezone": "日本时间 JST",
+      "deadline": ""
+    },
+    {
+      "date": "2027-01-11",
+      "suggestedTime": "",
+      "people": 6,
+      "unitPrice": null,
+      "totalPrice": null,
+      "currency": "JPY",
+      "platform": "",
+      "saleTime": "",
+      "cancellation": "",
       "id": "v2-a-light",
       "item": "江之岛湘南之宝石灯光活动",
       "datetime": "",
@@ -285,6 +2894,35 @@
       "note": "1月11日当日开放、门票及天气待核实。"
     },
     {
+      "date": "",
+      "suggestedTime": "",
+      "people": 6,
+      "unitPrice": null,
+      "totalPrice": null,
+      "currency": "JPY",
+      "platform": "",
+      "saleTime": "",
+      "cancellation": "",
+      "id": "v2-a-jdm",
+      "item": "东京 JDM 汽车体验",
+      "status": "可选",
+      "related": "",
+      "link": "",
+      "note": "",
+      "datetime": "",
+      "timezone": "日本时间 JST",
+      "deadline": ""
+    },
+    {
+      "date": "",
+      "suggestedTime": "",
+      "people": 6,
+      "unitPrice": null,
+      "totalPrice": null,
+      "currency": "JPY",
+      "platform": "",
+      "saleTime": "",
+      "cancellation": "",
       "id": "v2-a-parking",
       "item": "四段住宿停车与MPV尺寸",
       "datetime": "",
@@ -296,6 +2934,15 @@
       "note": "分别确认东京、镰仓、河口湖、大阪。"
     },
     {
+      "date": "",
+      "suggestedTime": "",
+      "people": 6,
+      "unitPrice": null,
+      "totalPrice": null,
+      "currency": "JPY",
+      "platform": "",
+      "saleTime": "",
+      "cancellation": "",
       "id": "v2-a-oneway",
       "item": "租车异地还车费",
       "datetime": "",
@@ -307,6 +2954,15 @@
       "note": "东京取车、大阪还车。"
     },
     {
+      "date": "2027-01-12",
+      "suggestedTime": "",
+      "people": 6,
+      "unitPrice": null,
+      "totalPrice": null,
+      "currency": "JPY",
+      "platform": "",
+      "saleTime": "",
+      "cancellation": "",
       "id": "v2-a-winter",
       "item": "冬季轮胎与防滑链",
       "datetime": "",
@@ -318,6 +2974,15 @@
       "note": ""
     },
     {
+      "date": "",
+      "suggestedTime": "",
+      "people": 6,
+      "unitPrice": null,
+      "totalPrice": null,
+      "currency": "JPY",
+      "platform": "",
+      "saleTime": "",
+      "cancellation": "",
       "id": "v2-a-luggage",
       "item": "六人车型及行李容量",
       "datetime": "",
@@ -329,6 +2994,15 @@
       "note": ""
     },
     {
+      "date": "",
+      "suggestedTime": "",
+      "people": 6,
+      "unitPrice": null,
+      "totalPrice": null,
+      "currency": "JPY",
+      "platform": "",
+      "saleTime": "",
+      "cancellation": "",
       "id": "v2-a-license",
       "item": "驾驶员资格与驾照要求",
       "datetime": "",
@@ -340,6 +3014,15 @@
       "note": ""
     },
     {
+      "date": "",
+      "suggestedTime": "",
+      "people": 6,
+      "unitPrice": null,
+      "totalPrice": null,
+      "currency": "JPY",
+      "platform": "",
+      "saleTime": "",
+      "cancellation": "",
       "id": "v2-a-etc",
       "item": "ETC 设备、卡及高速费",
       "datetime": "",
@@ -351,6 +3034,15 @@
       "note": ""
     },
     {
+      "date": "2027-01-19",
+      "suggestedTime": "",
+      "people": 6,
+      "unitPrice": null,
+      "totalPrice": null,
+      "currency": "JPY",
+      "platform": "",
+      "saleTime": "",
+      "cancellation": "",
       "id": "v2-a-return",
       "item": "返程加油、还车与机场接驳",
       "datetime": "",
@@ -360,6 +3052,78 @@
       "link": "",
       "related": "v2-d14",
       "note": "1月19日时间以真实航班及门店规则倒推。"
+    },
+    {
+      "id": "v2-a-pickup",
+      "item": "Travel.Car 成田取车",
+      "date": "2027-01-06",
+      "datetime": "2027-01-06T10:30",
+      "timezone": "日本时间 JST",
+      "status": "已预约",
+      "related": "v2-d01",
+      "note": "门店预约时间已确认；机场航班时刻待核实。",
+      "currency": "JPY",
+      "people": 6
+    },
+    {
+      "id": "v2-a-dropoff",
+      "item": "Travel.Car 关西还车",
+      "date": "2027-01-19",
+      "datetime": "2027-01-19T10:30",
+      "timezone": "日本时间 JST",
+      "status": "已预约",
+      "related": "v2-d14",
+      "note": "门店预约时间已确认；机场航班时刻待核实。",
+      "currency": "JPY",
+      "people": 6
     }
-  ]
+  ],
+  "group": "六名成人 · 两对情侣与两名单独男性",
+  "transport": "东京取车，大阪还车，全程自驾，优先 Toyota Alphard 或同级 MPV",
+  "flights": {
+    "outbound": {
+      "airline": "Batik Air Malaysia",
+      "number": "OD872",
+      "date": "2027-01-06",
+      "from": "KUL",
+      "to": "NRT",
+      "departure": "00:10",
+      "arrival": "08:25",
+      "departureISO": "2027-01-06T00:10:00+08:00",
+      "arrivalISO": "2027-01-06T08:25:00+09:00",
+      "fromTerminal": "航站楼待核对",
+      "toTerminal": "航站楼待核对",
+      "duration": "7小时15分钟",
+      "people": 6,
+      "baggage": 20,
+      "manageUrl": "https://mb.batikair.com.my/",
+      "checkInUrl": "https://www.batikair.com.my/",
+      "checkInOpen": null,
+      "checkInClose": null,
+      "checkInNote": "Batik Air Malaysia (OD) 本航班的网上值机开放时段仍待航司确认。使用航空公司网站或管理预订入口核对，不套用 Batik Air Indonesia 时段。",
+      "ruleSource": "https://mb.batikair.com.my/"
+    },
+    "return": {
+      "airline": "AirAsia X",
+      "number": "D7531",
+      "date": "2027-01-19",
+      "from": "KIX",
+      "to": "KUL",
+      "departure": "16:45",
+      "arrival": "23:15",
+      "departureISO": "2027-01-19T16:45:00+09:00",
+      "arrivalISO": "2027-01-19T23:15:00+08:00",
+      "fromTerminal": "T1",
+      "toTerminal": "T2",
+      "duration": "7小时30分钟",
+      "people": 6,
+      "baggage": 20,
+      "manageUrl": "https://www.airasia.com/",
+      "checkInUrl": "https://www.airasia.com/check-in/en/gb",
+      "checkInOpen": "2027-01-05T16:45:00+09:00",
+      "checkInClose": "2027-01-19T12:45:00+09:00",
+      "checkInNote": "AirAsia X 官方 MOVE 规则通常提前14天开放、出发前4小时截止。预计1月5日16:45 JST／15:45 MYT开放，1月19日12:45 JST／11:45 MYT截止。实际资格及航班变化以航司为准；国际旅行可能需要柜台查验证件。",
+      "ruleSource": "https://www.airasia.com/aa/mobile-check-in/index.html"
+    }
+  }
 }

@@ -1,0 +1,10 @@
+{
+  "format": "japan-flight-v1",
+  "kind": "gate",
+  "kdf": "PBKDF2-SHA256",
+  "cipher": "AES-256-GCM",
+  "iterations": 600000,
+  "salt": "mhGRFckeCyLJuLsrd+p83w==",
+  "iv": "8rn8/W7ITsLAfu98",
+  "ciphertext": "dycUdPczVUWqlqbhGMPBNlURZLNkZ9pRBIW3TCU/HD03"
+}

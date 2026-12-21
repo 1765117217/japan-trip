@@ -4,7 +4,7 @@ export function applyStayPlan(rows, defaults) {
   const approved = defaults.filter(stay => stay.priceSource && stay.selected);
   const ids = new Set(approved.map(stay => stay.id));
   const current = approved.map(stay => {
-    const previous = rows.find(row => row.id === stay.id);
+    const previous = rows.find(row => row.id === stay.id) || rows.find(row => row.id === "shared-stay-"+stay.segmentId);
     return {
       ...previous, ...stay,
       booking:stay.booking||'',
