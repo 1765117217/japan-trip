@@ -50,3 +50,39 @@ dialog .section-head{margin-top:0}dialog .sheet{display:grid;gap:6px}dialog .she
 @media(prefers-reduced-motion:reduce),(pointer:coarse){#glow{display:none}.cover picture{transform:none}.destination img{transition:none}}
 .food-banner{position:relative;isolation:isolate;border-radius:14px;overflow:hidden;height:clamp(160px,25vw,300px);display:flex;align-items:flex-end;padding:24px;background:#282325;margin-bottom:18px}.food-banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}.food-banner:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#070707c9,transparent);z-index:-1}
 .trip-pin{display:grid;place-items:center;background:#e54b3d;color:white;border:2px solid white;border-radius:50%;font-weight:bold}.trip-popup img{width:100%;max-height:120px;object-fit:cover}
+
+/* Winter road book */
+:root{--background:#0b1015;--surface:#131b23;--line:#2a3641;--text-secondary:#b0bec9;--accent:#f3ce90}
+#mast{background:#0b1015f5;border-bottom:1px solid var(--line)}
+main>.cover{min-height:clamp(380px,52vh,580px);padding:clamp(24px,4vw,56px);margin-bottom:0}
+.cover:before{background:linear-gradient(90deg,#05101bb3,transparent 75%),linear-gradient(0deg,#07101bf5,transparent 88%)}
+.cover h1{font-size:clamp(46px,6.2vw,90px);letter-spacing:.025em;font-weight:700;line-height:1.15}
+.cover .eyebrow{color:var(--accent);letter-spacing:.18em;font-weight:bold}
+.cover .route-line{font-size:clamp(14px,1.5vw,20px);color:white;letter-spacing:.03em}
+.cover aside{padding:14px 20px;border-radius:14px;background:#091725aa;backdrop-filter:blur(12px);border:1px solid #ffffff33;color:white}
+.cover aside small{color:#eee}
+.cover .actions{gap:10px;margin-bottom:0}
+.cover .button{background:#f6ce8e;color:#191919;border:none;font-weight:700}
+.cover .button.secondary{background:#ffffff14;border:1px solid #ffffff55;color:white}
+.roadbook{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:9px}
+.roadbook a{display:grid;gap:4px;color:white;background:var(--surface);padding:10px 12px;border:1px solid var(--line);border-radius:12px;transition:background .2s}
+.roadbook small{color:#bccbd6;display:flex;justify-content:space-between;align-items:center;font-variant-numeric:tabular-nums}
+.roadbook small:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--station);margin-right:6px}
+.roadbook small span{margin-left:auto}
+.roadbook a:hover,.roadbook a[aria-current]{background:#243543;border-color:var(--station);text-decoration:none}
+.roadbook strong{font-size:15px}
+.day-tools{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.day-tools a{background:var(--surface);border-radius:12px;border:1px solid var(--line);padding:10px 14px;font-size:14px}
+.trip-dates{position:sticky;top:72px;background:var(--background);z-index:5}
+.trip-dates a{padding:6px 11px;font-variant-numeric:tabular-nums}
+.trip-dates a[aria-current=true]{background:var(--accent);color:#111;border-color:transparent}
+.trip-dates a small{color:inherit}
+.hour-timeline{gap:0;padding:0 0 0 10px}
+.hour-timeline>div{position:relative;border:0;border-left:2px solid var(--line);border-radius:0;background:transparent;padding:8px 0 16px 20px;grid-template-columns:125px 1fr}
+.hour-timeline>div:before{content:"";position:absolute;top:16px;left:-5px;width:8px;height:8px;background:var(--accent);border-radius:50%}
+.hour-timeline>div:has(.priority-fixed):before{background:#ff8879;box-shadow:0 0 0 4px #ff887922}
+.hour-timeline p{color:#dbe3ea}
+.trip-columns>*{min-width:0}
+@media(max-width:1020px){.roadbook{grid-template-columns:repeat(4,minmax(0,1fr))}.cover{flex-wrap:wrap}}
+@media(max-width:780px){.trip-dates{top:62px}.roadbook{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.roadbook a{padding:9px 7px}.roadbook strong{font-size:13px}.roadbook small{font-size:11px}.roadbook small:before{margin-right:3px;width:5px;height:5px}main>.cover{min-height:415px;padding:20px 16px;gap:14px}.cover h1{font-size:clamp(32px,9vw,54px)}.cover aside{padding:8px 12px;width:fit-content}.cover .clock b{font-size:20px}.cover .button{padding:10px 13px}.cover:before{background:linear-gradient(0deg,#07101bfa,#07101ba6 56%,transparent)}.trip-cover{min-height:175px}.trip-switch{margin:12px 0}.trip-switch h1{font-size:24px}.trip-dates a{font-size:14px}}
+@media(max-width:370px){.roadbook{grid-template-columns:repeat(2,minmax(0,1fr))}}
