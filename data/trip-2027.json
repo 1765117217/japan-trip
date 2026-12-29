@@ -61,7 +61,7 @@
       "stay": "东京 Harunoya",
       "morning": "08:25 成田机场T2抵达；09:00起可领 NINJA WiFi（T2 1F Jwifi），随后联系车行，到3F中央出口外指定接驳区，10:30预约取车。",
       "afternoon": "完成取车后前往东京午餐，视行李寄存与抵达时间先游雷门、仲见世、浅草寺，16:00后入住。",
-      "evening": "浅草寺、雷门外观、隅田川晴空塔夜景，晚餐后早点休息。",
+      "evening": "浅草寺、雷门外观、隅田川晴空塔夜景，晚餐后可选择观看成人脱衣舞秀；场地与场次待确认，疲劳者可先回民宿。",
       "transport": "东京取车，自驾计划",
       "drive": "机场取 WiFi 后上 T2 3F Central Exit，过马路至接驳等候区。接驳约15分钟；10:30取车预约，延误保留至11:30，延迟立即电话联系。",
       "weekday": "周三",
@@ -69,7 +69,7 @@
       "driveMinutes": null,
       "estimatedCost": null,
       "parking": "车位、限高及费用待核实",
-      "backup": "晚到可直接入住休息",
+      "backup": "晚到或疲劳可直接入住休息；成人脱衣舞秀为可选项目，不强制全团参加。",
       "activities": [
         {
           "id": "spot-1-wifi",
@@ -219,7 +219,9 @@
         }
       ],
       "mealOptions": [],
-      "appointmentIds": [],
+      "appointmentIds": [
+        "v2-a-show"
+      ],
       "timeline": [
         {
           "time": "00:10 MYT",
@@ -292,8 +294,18 @@
           "kind": "buffer"
         },
         {
-          "time": "21:00",
-          "text": "返回民宿休息",
+          "time": "20:30–21:00",
+          "text": "不观看演出的成员可直接返回民宿；有兴趣的成员前往演出场地（待确认）",
+          "kind": "optional"
+        },
+        {
+          "time": "21:00–22:30",
+          "text": "成人脱衣舞秀（可选；暂留时间，实际场次、地点、门票待确认）",
+          "kind": "optional"
+        },
+        {
+          "time": "22:30以后",
+          "text": "演出结束后返回民宿休息（以实际场次为准）",
           "kind": "buffer"
         }
       ],
@@ -2919,6 +2931,26 @@
       "note": "门店预约时间已确认；机场航班时刻待核实。",
       "currency": "JPY",
       "people": 6
+    },
+    {
+      "id": "v2-a-show",
+      "item": "成人脱衣舞秀（可选）",
+      "date": "2027-01-06",
+      "suggestedTime": "21:00",
+      "people": null,
+      "unitPrice": null,
+      "totalPrice": null,
+      "currency": "JPY",
+      "platform": "",
+      "saleTime": "",
+      "cancellation": "",
+      "status": "待核实",
+      "related": "v2-d01",
+      "link": "",
+      "note": "暂安排晚餐后，场地、场次、参与人数及购票均待确认。首日疲劳可取消；不强制全团参加。",
+      "datetime": "",
+      "timezone": "日本时间 JST",
+      "deadline": ""
     }
   ],
   "group": "六名成人 · 两对情侣与两名单独男性",
