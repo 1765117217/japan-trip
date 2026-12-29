@@ -6,7 +6,7 @@ import {dailyFoodAmount} from './costs.js';
 const periods={morning:'早上',afternoon:'下午',evening:'晚上'};
 const editFields={title:'当日主题',...periods,drive:'自驾提示',parking:'停车',backup:'备选方案'};
 const editKey=(day,state)=>day.id+(day.planA&&state.plan!=='B'?'-A':day.planKobe&&state.osakaPlan==='kobe'?'-kobe':'');
-const kinds={fixed:'固定预约',must:'必去景点',recommended:'推荐景点',optional:'可选活动',buffer:'交通／用餐／缓冲'};
+const kinds={fixed:'固定预约',must:'必去景点',recommended:'推荐景点',optional:'可选活动',buffer:'交通与休整'};
 export function planDays(days,state={}){
   return days.map(day=>{
     const plan=day.planA&&state.plan!=='B'?day.planA:day.planKobe&&state.osakaPlan==='kobe'?day.planKobe:null;
@@ -17,6 +17,8 @@ export function planDays(days,state={}){
       const first=rows.find(x=>x.text.includes('大石公园')),later=rows.find(x=>x.text.includes('忠灵塔'));
       if(first&&later)result.timeline=rows.map(row=>row===first?{...first,text:later.text}:row===later?{...later,text:first.text}:row===rows.find(x=>x.text.includes('前往富士吉田'))?{...row,text:'前往午餐区与河口湖北岸，停车缓冲'}:row);
       result.activities=[...result.activities].sort((a,b)=>Number(b.id==='spot-8-2')-Number(a.id==='spot-8-2')).map(a=>a.id==='spot-8-2'?{...a,period:'morning',description:'上午优先新仓山浅间公园，按能见度调整。'}:a.id==='spot-8-1'?{...a,period:'afternoon',description:'下午前往河口湖北岸、大石公园。'}:a);
+      if(day.reverseLinks)result.routeLinks=day.reverseLinks;
+      result.timeline=result.timeline.map(row=>row.time==='10:00–11:00'?{...row,text:'下山、取车，顺路可看本町通'}:row.time==='15:00–16:00'?{...row,text:'湖边散步、咖啡休息，不折返富士吉田'}:row);
       result.morning='先看新仓山浅间公园、忠灵塔；以能见度决定。';
       result.afternoon='转往河口湖北岸和大石公园，其他景点按时间取舍。';
     }
@@ -48,7 +50,7 @@ function mealOptions(day,ctx){
   return Object.entries(labels).map(([meal,label])=>{
     const choices=(day.mealSuggestions?.[meal]||[]).map(id=>restaurants.find(r=>r.id===id)).filter(Boolean);
     const active=state.mealPicks?.[editKey(day,state)]?.[meal]||'';
-    return `<details class="meal-options" open><summary>${label} · ${choices.length} 家备选</summary>
+    return `<details class="meal-options" ${active?'open':''}><summary>${label} · ${choices.length} 家备选</summary>
       ${choices.map((r,i)=>{
         const range=r[meal];
         const price=range?range.map(n=>n==null?'':money(n,r.currency||'JPY')).join('–').replace(/^–/,'≤'):'待报价';
@@ -120,15 +122,16 @@ export function renderItinerary(ctx){
       <div>${number(day)}　${esc(day.date)} · ${esc(day.weekday)}<h2>${esc(day.title)}</h2>${ctx.weather(day)}</div></div>
     ${day.planKobe?`<div class="trip-options"><button data-osaka="osaka" aria-pressed="${state.osakaPlan!=='kobe'}">大阪市区</button><button data-osaka="kobe" aria-pressed="${state.osakaPlan==='kobe'}">神户一日游</button></div>`:''}
     ${day.weatherMode?`<div class="trip-options"><button data-fuji="lake" aria-pressed="${state.fujiOrder!=='pagoda'}">湖边优先</button><button data-fuji="pagoda" aria-pressed="${state.fujiOrder==='pagoda'}">忠灵塔优先</button></div><p>依出发当天云量及能见度手动调整。</p>`:''}
+    <nav class="day-tools" aria-label="当天导航"><a href="#/map?day=${encodeURIComponent(day.id)}">当日地图 →</a>${(day.routeLinks||[]).map(r=>external(r.url,r.label+' ↗')).join('')}<a href="#/restaurants">找餐厅 →</a></nav>
     <div class="trip-columns"><div>
-      <div class="trip-switch"><h3>建议时间轴 · JST</h3><button data-revise>编辑当天</button></div>
-      <div class="hour-timeline">${(day.timeline||[]).map(row=>`<div><time>${esc(row.time)}</time><span class="priority priority-${esc(row.kind)}">${kinds[row.kind]||'建议'}</span><p>${esc(row.text)}</p></div>`).join('')}</div>
+      <div class="trip-switch"><h3>当天时间表</h3><button data-revise>编辑当天</button></div>
+      <p class="muted">日本时间 JST · MYT 表示马来西亚时间</p><div class="hour-timeline">${(day.timeline||[]).map(row=>`<div><time>${esc(row.time)}</time><span class="priority priority-${esc(row.kind)}">${kinds[row.kind]||'建议'}</span><p>${esc(row.text)}</p></div>`).join('')}</div>
       <p class="muted">固定预约以确认单为准，其余为规划窗口。交通、排队、停车按实际情况调整。</p>
       ${Object.entries(periods).map(([k,label])=>`<section class="trip-period"><strong>${label}</strong><p>${esc(day[k])}</p>
       ${day.activities.filter(a=>a.period===k).map(a=>stop(a,ctx)).join('')}</section>`).join('')}
       <details class="trip-inline" ${matchMedia('(min-width:900px)').matches?'open':''}><summary>当日路线地图</summary>
       <a href="#/map?day=${encodeURIComponent(day.id)}">查看大图与补充地点 →</a><div data-map></div></details>
-    </div>${side(day,ctx)}</div>`}
+    <div class="trip-switch">${adjacent(filtered[index-1],"← 上一天")}<a href="#/itinerary?all=1">14 天总览</a>${adjacent(filtered[index+1],"下一天 →")}</div></div>${side(day,ctx)}</div>`}
   </div>`;
   for(const active of app.querySelectorAll('.trip-scroll [aria-current=true]')){
     const box=active.parentElement;
