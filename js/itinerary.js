@@ -118,8 +118,6 @@ export function renderItinerary(ctx){
     `<div class="trip-switch">${adjacent(filtered[index-1],'← 上一天')}<strong>${esc(day.city)}</strong>${adjacent(filtered[index+1],'下一天 →')}</div>
     <div class="trip-cover"><img src="images/${esc(day.photoKey)}-768.webp" alt="旅行氛围图">
       <div>${number(day)}　${esc(day.date)} · ${esc(day.weekday)}<h2>${esc(day.title)}</h2>${ctx.weather(day)}</div></div>
-    ${day.planA?`<div class="trip-options"><button data-plan="A" aria-pressed="${state.plan!=='B'}">方案 A　01.07 DisneySea ／ 01.10 上野与秋叶原</button>
-      <button data-plan="B" aria-pressed="${state.plan==='B'}">方案 B　01.07 上野与秋叶原 ／ 01.10 弹性</button></div>`:''}
     ${day.planKobe?`<div class="trip-options"><button data-osaka="osaka" aria-pressed="${state.osakaPlan!=='kobe'}">大阪市区</button><button data-osaka="kobe" aria-pressed="${state.osakaPlan==='kobe'}">神户一日游</button></div>`:''}
     ${day.weatherMode?`<div class="trip-options"><button data-fuji="lake" aria-pressed="${state.fujiOrder!=='pagoda'}">湖边优先</button><button data-fuji="pagoda" aria-pressed="${state.fujiOrder==='pagoda'}">忠灵塔优先</button></div><p>依出发当天云量及能见度手动调整。</p>`:''}
     <div class="trip-columns"><div>
