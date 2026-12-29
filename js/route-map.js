@@ -91,6 +91,7 @@ export function renderMap(ctx){
     ${embedded?'':`<header>${compact?'':'<h1>旅行地图</h1>'}<a href="#/map" aria-current="${!day}">全程地图</a><a href="${dailyUrl(day||first)}" aria-current="${!!day}">每日地图</a>
     ${day?`<select aria-label="选择地图日期">${days.map(d=>`<option value="${dailyUrl(d)}" ${day===d?'selected':''}>${esc(d.date.slice(5)+' '+d.title)}</option>`).join('')}</select>`:''}</header>`}
     <p>示意路线 · 连线仅表示行程关系，实际自驾路线请查导航。住宿仅标城市范围。数字组合标记可点开。</p>
+    ${day?.routeLinks?.length?`<div class="trip-actions">${day.routeLinks.map(r=>external(r.url,r.label)).join(" · ")}</div>`:""}
     <div class="journey-tiles" role="region" aria-label="行程地图"></div>
     <p role="status">正在加载地图，也可直接使用地点列表。</p>
     <div class="journey-sites">${[...points,...unresolved].map(p=>info(p)).join('')}</div>
