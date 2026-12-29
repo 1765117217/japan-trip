@@ -60,7 +60,7 @@
       "title": "抵达东京 · NINJA WiFi、取车、浅草寺与晴空塔",
       "stay": "东京 Harunoya",
       "morning": "08:25 成田机场T2抵达；09:00起可领 NINJA WiFi（T2 1F Jwifi），随后联系车行，到3F中央出口外指定接驳区，10:30预约取车。",
-      "afternoon": "完成车辆检查，前往东京午餐、采购，16:00入住。若已到浅草，可先参观浅草寺以避开本堂关门。",
+      "afternoon": "完成取车后前往东京午餐，视行李寄存与抵达时间先游雷门、仲见世、浅草寺，16:00后入住。",
       "evening": "浅草寺、雷门外观、隅田川晴空塔夜景，晚餐后早点休息。",
       "transport": "东京取车，自驾计划",
       "drive": "机场取 WiFi 后上 T2 3F Central Exit，过马路至接驳等候区。接驳约15分钟；10:30取车预约，延误保留至11:30，延迟立即电话联系。",
@@ -118,10 +118,10 @@
           "name": "雷门",
           "nameJP": "雷門 浅草",
           "type": "spot",
-          "period": "evening",
-          "startTime": "17:00",
-          "endTime": "17:20",
-          "duration": 20,
+          "period": "afternoon",
+          "startTime": "14:00",
+          "endTime": "15:00",
+          "duration": 60,
           "description": "雷门拍照，尽量日间先逛。",
           "image": "images/restaurant-768.webp",
           "latitude": 35.71111,
@@ -144,11 +144,11 @@
           "name": "浅草寺",
           "nameJP": "浅草寺",
           "type": "spot",
-          "period": "evening",
-          "startTime": "17:20",
-          "endTime": "18:00",
+          "period": "afternoon",
+          "startTime": "15:00",
+          "endTime": "16:00",
           "duration": 60,
-          "description": "浅草寺外观；本堂关门后不保证进入。",
+          "description": "优先日间参拜；如航班或取车延误，晚间只看外观。",
           "image": "images/restaurant-768.webp",
           "latitude": 35.71472,
           "longitude": 139.79675,
@@ -262,9 +262,14 @@
           "kind": "buffer"
         },
         {
-          "time": "14:00–16:00",
-          "text": "采购、休息、寄存行李；若顺路先逛浅草寺",
-          "kind": "buffer"
+          "time": "14:00–15:00",
+          "text": "雷门、仲见世（若行李可寄存）",
+          "kind": "must"
+        },
+        {
+          "time": "15:00–16:00",
+          "text": "浅草寺本堂及周边（若来不及，入住后看外观）",
+          "kind": "must"
         },
         {
           "time": "16:00–17:00",
@@ -273,8 +278,8 @@
         },
         {
           "time": "17:00–18:00",
-          "text": "浅草寺与雷门外观（本堂可能已结束参拜）",
-          "kind": "must"
+          "text": "浅草散步、雷门外观（如之前未游览）",
+          "kind": "recommended"
         },
         {
           "time": "18:00–19:00",
@@ -329,134 +334,30 @@
       "mapKey": "tokyo",
       "photoKey": "restaurant",
       "staySegment": "tokyo",
-      "title": "蜡笔小新故乡春日部 · 上野、阿美横丁",
+      "title": "上野、秋叶原",
       "stay": "东京 Harunoya",
-      "morning": "自驾春日部，春日部站、游客中心及小新主题井盖。",
-      "afternoon": "LaLa Garden 三楼电影主题设施，返回东京上野公园。",
-      "evening": "阿美横丁购物、晚餐，21:00返回住宿。",
-      "transport": "春日部自驾；上野停车后步行",
-      "drive": "从墨田住宿到春日部约41公里、导航估约57分钟；春日部至上野约40公里，导航约75分钟；均不含停车及堵车。",
+      "morning": "上野公园、阿美横町。",
+      "afternoon": "秋叶原动漫、游戏、手办和电器店。",
+      "evening": "秋叶原晚餐或返回住宿。",
+      "transport": "东京市区：自驾停车或公共交通＋步行",
+      "drive": "市区停车费用及车位待核实，停车后步行或换乘。",
       "weekday": "周四",
       "weather": null,
-      "driveMinutes": 138,
+      "driveMinutes": null,
       "estimatedCost": null,
-      "parking": "春日部游客中心无停车场；使用附近付费停车或LaLa Garden停车场。上野停车确认埃尔法限高。",
-      "backup": "春日部室内主题馆；如交通延误，缩短上野公园行程。",
+      "parking": "车位、限高及费用待核实",
+      "backup": "下雨改为秋叶原室内购物",
       "activities": [
-        {
-          "id": "anime-shin-station",
-          "name": "春日部站",
-          "nameJP": "春日部駅",
-          "type": "spot",
-          "period": "morning",
-          "startTime": "10:00",
-          "endTime": "11:00",
-          "duration": 60,
-          "description": "寻找站内小新主题装饰；实际装饰以现场为准。",
-          "image": "images/restaurant-768.webp",
-          "latitude": 35.9801,
-          "longitude": 139.7525,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%98%A5%E6%97%A5%E9%83%A8%E9%A7%85%20Japan",
-          "officialWebsite": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/shokou_kanko/gyomuannai/1/19453.html",
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "must"
-        },
-        {
-          "id": "anime-shin-info",
-          "name": "春日部游客中心",
-          "nameJP": "ぷらっとかすかべ",
-          "type": "spot",
-          "period": "morning",
-          "startTime": "11:00",
-          "endTime": "11:40",
-          "duration": 40,
-          "description": "小新展品、限定周边；通常9:00－16:30，周一休馆。",
-          "image": "images/restaurant-768.webp",
-          "latitude": 35.9813056,
-          "longitude": 139.7536889,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%81%B7%E3%82%89%E3%81%A3%E3%81%A8%E3%81%8B%E3%81%99%E3%81%8B%E3%81%B9%20Japan",
-          "officialWebsite": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/shokou_kanko/gyomuannai/1/19453.html",
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "must"
-        },
-        {
-          "id": "anime-shin-manhole",
-          "name": "小新主题井盖",
-          "nameJP": "春日部 クレヨンしんちゃん マンホール ぷらっとかすかべ",
-          "type": "spot",
-          "period": "morning",
-          "startTime": "11:40",
-          "endTime": "12:00",
-          "duration": 20,
-          "description": "游客中心附近寻找主题井盖；具体位置现场确认。",
-          "image": "images/restaurant-768.webp",
-          "latitude": null,
-          "longitude": null,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%98%A5%E6%97%A5%E9%83%A8%20%E3%82%AF%E3%83%AC%E3%83%A8%E3%83%B3%E3%81%97%E3%82%93%E3%81%A1%E3%82%83%E3%82%93%20%E3%83%9E%E3%83%B3%E3%83%9B%E3%83%BC%E3%83%AB%20%E3%81%B7%E3%82%89%E3%81%A3%E3%81%A8%E3%81%8B%E3%81%99%E3%81%8B%E3%81%B9%20Japan",
-          "officialWebsite": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/shokou_kanko/gyomuannai/1/19453.html",
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "must"
-        },
-        {
-          "id": "anime-shin-lala",
-          "name": "小新电影主题馆",
-          "nameJP": "ララガーデン春日部 クレヨンしんちゃん 嵐を呼ぶ ブリブリシネマスタジオ",
-          "type": "spot",
-          "period": "afternoon",
-          "startTime": "13:00",
-          "endTime": "14:00",
-          "duration": 60,
-          "description": "三楼主题游戏、周边，通常10:00–20:00。",
-          "image": "images/restaurant-768.webp",
-          "latitude": 35.9771722,
-          "longitude": 139.7554083,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%A9%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E6%98%A5%E6%97%A5%E9%83%A8%20%E3%82%AF%E3%83%AC%E3%83%A8%E3%83%B3%E3%81%97%E3%82%93%E3%81%A1%E3%82%83%E3%82%93%20%E5%B5%90%E3%82%92%E5%91%BC%E3%81%B6%20%E3%83%96%E3%83%AA%E3%83%96%E3%83%AA%E3%82%B7%E3%83%8D%E3%83%9E%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA%20Japan",
-          "officialWebsite": "https://mitsui-shopping-park.com/lalag-kasukabe/shopguide/506005.html",
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "must"
-        },
         {
           "id": "spot-2-1",
           "name": "上野公园",
           "nameJP": "上野恩賜公園",
           "type": "spot",
-          "period": "afternoon",
-          "startTime": "15:30",
-          "endTime": "17:00",
+          "period": "morning",
+          "startTime": null,
+          "endTime": null,
           "duration": 90,
-          "description": "返回东京后游上野公园。",
+          "description": "上野公园、阿美横町。",
           "image": "images/restaurant-768.webp",
           "latitude": 35.71222,
           "longitude": 139.77111,
@@ -474,19 +375,19 @@
           "priority": "recommended"
         },
         {
-          "id": "spot-2-ame",
-          "name": "阿美横丁",
-          "nameJP": "アメ横 上野",
+          "id": "spot-2-2",
+          "name": "秋叶原站周边",
+          "nameJP": "秋葉原駅",
           "type": "spot",
-          "period": "evening",
-          "startTime": "17:00",
-          "endTime": "19:00",
-          "duration": 120,
-          "description": "自由购物、小吃。",
+          "period": "afternoon",
+          "startTime": null,
+          "endTime": null,
+          "duration": 180,
+          "description": "秋叶原动漫、游戏、手办和电器店。",
           "image": "images/restaurant-768.webp",
-          "latitude": null,
-          "longitude": null,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%A1%E6%A8%AA%20%E4%B8%8A%E9%87%8E%20Japan",
+          "latitude": 35.69833,
+          "longitude": 139.77306,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A7%8B%E8%91%89%E5%8E%9F%E9%A7%85",
           "officialWebsite": null,
           "ticketPrice": null,
           "currency": "JPY",
@@ -494,7 +395,7 @@
           "appointmentId": null,
           "parking": null,
           "estimatedCost": null,
-          "notes": "",
+          "notes": "【顺路动漫】Radio Kaikan、Animate等店内有多种动漫周边；《链锯人》神保町场景不纳入行程，不专程前往。",
           "optional": false,
           "completed": false,
           "priority": "recommended"
@@ -505,58 +406,63 @@
       "timeline": [
         {
           "time": "08:00–09:00",
-          "text": "早餐、出发",
+          "text": "早餐、上野",
           "kind": "buffer"
         },
         {
           "time": "09:00–10:00",
-          "text": "抵达春日部、停车",
-          "kind": "buffer"
+          "text": "上野公园",
+          "kind": "must"
         },
         {
           "time": "10:00–11:00",
-          "text": "春日部站小新主题装饰",
-          "kind": "must"
+          "text": "不忍池",
+          "kind": "recommended"
         },
         {
           "time": "11:00–12:00",
-          "text": "春日部游客中心、小新主题井盖",
-          "kind": "must"
+          "text": "阿美横町",
+          "kind": "recommended"
         },
         {
           "time": "12:00–13:00",
-          "text": "春日部午餐（LaLa Garden餐厅任选）",
+          "text": "午餐",
           "kind": "buffer"
         },
         {
           "time": "13:00–14:00",
-          "text": "LaLa Garden 3F 小新电影主题馆",
-          "kind": "must"
-        },
-        {
-          "time": "14:00–15:30",
-          "text": "自驾返回上野，停车缓冲",
+          "text": "前往秋叶原、交通缓冲",
           "kind": "buffer"
         },
         {
-          "time": "15:30–17:00",
-          "text": "上野公园",
+          "time": "14:00–15:00",
+          "text": "Radio Kaikan、手办",
+          "kind": "must"
+        },
+        {
+          "time": "15:00–16:00",
+          "text": "Animate 动漫周边（可寻找《链锯人》《咒术回战》等周边，非必逛专店）",
           "kind": "recommended"
         },
         {
-          "time": "17:00–19:00",
-          "text": "阿美横丁",
+          "time": "16:00–17:00",
+          "text": "中古游戏与模型",
           "kind": "recommended"
         },
         {
-          "time": "19:00–20:30",
+          "time": "17:00–18:00",
+          "text": "扭蛋、电器、自由购物",
+          "kind": "optional"
+        },
+        {
+          "time": "18:00–19:00",
           "text": "晚餐",
           "kind": "buffer"
         },
         {
-          "time": "21:00",
-          "text": "返回民宿",
-          "kind": "buffer"
+          "time": "19:00–20:00",
+          "text": "游戏厅或返程",
+          "kind": "optional"
         }
       ],
       "mealSuggestions": {
@@ -565,19 +471,24 @@
           "plan-b2",
           "plan-b3"
         ],
-        "lunch": [],
-        "dinner": [
+        "lunch": [
           "r1",
           "r2",
           "r3",
-          "r9",
+          "r5",
+          "r9"
+        ],
+        "dinner": [
+          "r16",
+          "r17",
+          "r3",
           "r10"
         ]
       },
       "routeLinks": [
         {
-          "label": "墨田区 → 春日部 → 上野（自驾）",
-          "url": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Sumida%20Tokyo%20Japan&destination=Ueno%20Park%20Tokyo%20Japan&waypoints=%E3%81%B7%E3%82%89%E3%81%A3%E3%81%A8%E3%81%8B%E3%81%99%E3%81%8B%E3%81%B9%7C%E3%83%A9%E3%83%A9%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E6%98%A5%E6%97%A5%E9%83%A8"
+          "label": "上野公园 → 秋叶原（公共交通）",
+          "url": "https://www.google.com/maps/dir/?api=1&travelmode=transit&origin=%E4%B8%8A%E9%87%8E%E6%81%A9%E8%B3%9C%E5%85%AC%E5%9C%92&destination=%E7%A7%8B%E8%91%89%E5%8E%9F%E9%A7%85"
         }
       ]
     },
@@ -588,34 +499,34 @@
       "mapKey": "tokyo",
       "photoKey": "restaurant",
       "staySegment": "tokyo",
-      "title": "你的名字 · 哥斯拉 · 咒术回战 · 涩谷 SKY",
+      "title": "新宿、涩谷",
       "stay": "东京 Harunoya",
-      "morning": "四谷须贺神社经典台阶；新宿哥斯拉官方商店。",
-      "afternoon": "歌舞伎町哥斯拉头、井盖；涩谷事变圣地；16:00–16:19为SHIBUYA SKY目标时段，未确认购票。",
-      "evening": "涩谷PARCO周边购物、晚餐。",
-      "transport": "建议地铁＋步行；车辆留民宿",
-      "drive": "四谷到新宿步行段约3.2公里；新宿到涩谷建议轨道交通。涩谷市中心停车昂贵、埃尔法车位需核实。",
+      "morning": "新宿御苑或东京都厅展望室二选一；若走都厅／西新宿路线且经过新宿警察署后方交叉口，可顺路看《你的名字》场景。",
+      "afternoon": "新宿午餐后前往涩谷，SHIBUYA SKY目标16:00–16:19入场，实际以门票为准。动漫地点只在经过时打卡，不改变主线。",
+      "evening": "涩谷十字路口、八公、晚餐；经过Hikarie、道玄坂或涩谷马克城可顺路对照《咒术回战》地图，不额外绕行。",
+      "transport": "新宿、涩谷：公共交通＋步行优先",
+      "drive": "市区埃尔法停车费用及车位待核实；建议停车后步行或乘电车。不因动漫打卡改变路线。",
       "weekday": "周五",
       "weather": null,
       "driveMinutes": null,
       "estimatedCost": null,
-      "parking": "建议车留民宿；如自驾，使用有MPV限高的付费停车场。",
-      "backup": "SKY未购票或因天气关闭，可改涩谷购物或东京都厅（营业待核实）。",
+      "parking": "车位、限高及费用待核实",
+      "backup": "东京都厅展望室或涩谷购物",
       "activities": [
         {
-          "id": "anime-name-suga",
-          "name": "《你的名字》须贺神社台阶",
-          "nameJP": "須賀神社 男坂 四谷",
+          "id": "spot-3-1",
+          "name": "新宿御苑",
+          "nameJP": "新宿御苑",
           "type": "spot",
           "period": "morning",
-          "startTime": "09:00",
-          "endTime": "10:00",
-          "duration": 60,
-          "description": "电影结尾经典台阶；住宅区保持安静、不阻挡通行。",
+          "startTime": null,
+          "endTime": null,
+          "duration": 90,
+          "description": "新宿御苑或东京都厅展望室，二选一。",
           "image": "images/restaurant-768.webp",
-          "latitude": 35.6853194,
-          "longitude": 139.7225194,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%A0%88%E8%B3%80%E7%A5%9E%E7%A4%BE%20%E7%94%B7%E5%9D%82%20%E5%9B%9B%E8%B0%B7%20Japan",
+          "latitude": 35.685,
+          "longitude": 139.71,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%AE%BF%E5%BE%A1%E8%8B%91",
           "officialWebsite": null,
           "ticketPrice": null,
           "currency": "JPY",
@@ -623,218 +534,10 @@
           "appointmentId": null,
           "parking": null,
           "estimatedCost": null,
-          "notes": "",
+          "notes": "【顺路动漫】如果选择东京都厅而非新宿御苑，西新宿警察署后方交叉口是《你的名字》实景；歌舞伎町哥斯拉头仅在经过时打卡。不专程前往四谷须贺神社。",
           "optional": false,
           "completed": false,
-          "priority": "must"
-        },
-        {
-          "id": "anime-godzilla-store",
-          "name": "哥斯拉官方商店",
-          "nameJP": "ゴジラ・ストア Tokyo 新宿マルイアネックス",
-          "type": "spot",
-          "period": "morning",
-          "startTime": "11:00",
-          "endTime": "12:00",
-          "duration": 60,
-          "description": "官方旗舰商店，通常11:00开门。",
-          "image": "images/restaurant-768.webp",
-          "latitude": 35.6901111,
-          "longitude": 139.7059111,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%B4%E3%82%B8%E3%83%A9%E3%83%BB%E3%82%B9%E3%83%88%E3%82%A2%20Tokyo%20%E6%96%B0%E5%AE%BF%E3%83%9E%E3%83%AB%E3%82%A4%E3%82%A2%E3%83%8D%E3%83%83%E3%82%AF%E3%82%B9%20Japan",
-          "officialWebsite": "https://www.gotokyo.org/en/spot/1863/index.html",
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "must"
-        },
-        {
-          "id": "anime-godzilla-head",
-          "name": "新宿哥斯拉头",
-          "nameJP": "ゴジラヘッド 新宿東宝ビル",
-          "type": "spot",
-          "period": "afternoon",
-          "startTime": "12:00",
-          "endTime": "12:35",
-          "duration": 35,
-          "description": "官方称12:00–20:00整点表演；露台目前关闭，街头拍摄。",
-          "image": "images/restaurant-768.webp",
-          "latitude": 35.6954389,
-          "longitude": 139.7018444,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%B4%E3%82%B8%E3%83%A9%E3%83%98%E3%83%83%E3%83%89%20%E6%96%B0%E5%AE%BF%E6%9D%B1%E5%AE%9D%E3%83%93%E3%83%AB%20Japan",
-          "officialWebsite": "https://shinjuku-toho-bldg.toho.co.jp/gim/en.html",
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "must"
-        },
-        {
-          "id": "anime-godzilla-manhole",
-          "name": "哥斯拉主题井盖",
-          "nameJP": "新宿東宝ビル ゴジラ マンホール",
-          "type": "spot",
-          "period": "afternoon",
-          "startTime": "12:35",
-          "endTime": "13:00",
-          "duration": 25,
-          "description": "东宝大楼中央道路侧附近寻找井盖。",
-          "image": "images/restaurant-768.webp",
-          "latitude": null,
-          "longitude": null,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%AE%BF%E6%9D%B1%E5%AE%9D%E3%83%93%E3%83%AB%20%E3%82%B4%E3%82%B8%E3%83%A9%20%E3%83%9E%E3%83%B3%E3%83%9B%E3%83%BC%E3%83%AB%20Japan",
-          "officialWebsite": "https://www.gotokyo.org/en/spot/1796/index.html",
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "must"
-        },
-        {
-          "id": "anime-jjk-hikarie",
-          "name": "咒术回战：涩谷Hikarie",
-          "nameJP": "渋谷ヒカリエ",
-          "type": "spot",
-          "period": "afternoon",
-          "startTime": "14:00",
-          "endTime": "14:20",
-          "duration": 20,
-          "description": "参考官方涩谷事变地图，公共区域打卡。",
-          "image": "images/restaurant-768.webp",
-          "latitude": 35.6590361,
-          "longitude": 139.7034694,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B8%8B%E8%B0%B7%E3%83%92%E3%82%AB%E3%83%AA%E3%82%A8%20Japan",
-          "officialWebsite": "https://jujutsukaisen.jp/shibuyaincidentnow/timetable.php",
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "must"
-        },
-        {
-          "id": "anime-jjk-markcity",
-          "name": "咒术回战：涩谷马克城",
-          "nameJP": "渋谷マークシティ",
-          "type": "spot",
-          "period": "afternoon",
-          "startTime": "14:20",
-          "endTime": "14:40",
-          "duration": 20,
-          "description": "官方地图对应地点；边走边拍。",
-          "image": "images/restaurant-768.webp",
-          "latitude": null,
-          "longitude": null,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B8%8B%E8%B0%B7%E3%83%9E%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%86%E3%82%A3%20Japan",
-          "officialWebsite": "https://jujutsukaisen.jp/shibuyaincidentnow/timetable.php",
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "must"
-        },
-        {
-          "id": "anime-jjk-dogenzaka",
-          "name": "咒术回战：道玄坂",
-          "nameJP": "道玄坂 渋谷",
-          "type": "spot",
-          "period": "afternoon",
-          "startTime": "14:40",
-          "endTime": "15:00",
-          "duration": 20,
-          "description": "沿道玄坂步行，注意交通。",
-          "image": "images/restaurant-768.webp",
-          "latitude": null,
-          "longitude": null,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%81%93%E7%8E%84%E5%9D%82%20%E6%B8%8B%E8%B0%B7%20Japan",
-          "officialWebsite": "https://jujutsukaisen.jp/shibuyaincidentnow/timetable.php",
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "must"
-        },
-        {
-          "id": "spot-3-3",
-          "name": "涩谷十字路口",
-          "nameJP": "渋谷スクランブル交差点",
-          "type": "spot",
-          "period": "afternoon",
-          "startTime": "15:00",
-          "endTime": "15:20",
-          "duration": 30,
-          "description": "涩谷十字路口与八公像。",
-          "image": "images/restaurant-768.webp",
-          "latitude": 35.6595,
-          "longitude": 139.70056,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B8%8B%E8%B0%B7%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB%E4%BA%A4%E5%B7%AE%E7%82%B9",
-          "officialWebsite": null,
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "must"
-        },
-        {
-          "id": "anime-jjk-109",
-          "name": "涩谷109",
-          "nameJP": "SHIBUYA109",
-          "type": "spot",
-          "period": "afternoon",
-          "startTime": "15:20",
-          "endTime": "15:40",
-          "duration": 20,
-          "description": "街景打卡。",
-          "image": "images/restaurant-768.webp",
-          "latitude": 35.6595722,
-          "longitude": 139.6986806,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=SHIBUYA109%20Japan",
-          "officialWebsite": null,
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "must"
+          "priority": "recommended"
         },
         {
           "id": "spot-3-2",
@@ -845,7 +548,7 @@
           "startTime": "16:00",
           "endTime": "17:30",
           "duration": 90,
-          "description": "目标16:00–16:19入场，尚未确认购票；按实际票时安排。",
+          "description": "目标16:00–16:19入场，尚未确认购票，按实际门票调整。",
           "image": "images/restaurant-768.webp",
           "latitude": 35.65806,
           "longitude": 139.70139,
@@ -863,19 +566,19 @@
           "priority": "recommended"
         },
         {
-          "id": "spot-3-parco",
-          "name": "涩谷PARCO",
-          "nameJP": "渋谷PARCO",
+          "id": "spot-3-3",
+          "name": "涩谷十字路口",
+          "nameJP": "渋谷スクランブル交差点",
           "type": "spot",
           "period": "evening",
-          "startTime": "17:30",
-          "endTime": "19:00",
-          "duration": 90,
-          "description": "动漫周边、自由购物。",
+          "startTime": null,
+          "endTime": null,
+          "duration": 30,
+          "description": "涩谷十字路口、晚餐。",
           "image": "images/restaurant-768.webp",
-          "latitude": null,
-          "longitude": null,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B8%8B%E8%B0%B7PARCO%20Japan",
+          "latitude": 35.6595,
+          "longitude": 139.70056,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B8%8B%E8%B0%B7%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB%E4%BA%A4%E5%B7%AE%E7%82%B9",
           "officialWebsite": null,
           "ticketPrice": null,
           "currency": "JPY",
@@ -883,10 +586,10 @@
           "appointmentId": null,
           "parking": null,
           "estimatedCost": null,
-          "notes": "",
+          "notes": "【顺路动漫】涩谷事变相关：Hikarie、马克城、道玄坂等，经过才拍照，不增加路线。官方地图：https://jujutsukaisen.jp/shibuyaincidentnow/timetable.php",
           "optional": false,
           "completed": false,
-          "priority": "recommended"
+          "priority": "must"
         }
       ],
       "mealOptions": [],
@@ -896,68 +599,63 @@
       "timeline": [
         {
           "time": "08:00–09:00",
-          "text": "早餐、前往四谷",
+          "text": "早餐、前往新宿",
           "kind": "buffer"
         },
         {
           "time": "09:00–10:00",
-          "text": "须贺神社《你的名字》经典台阶",
-          "kind": "must"
+          "text": "新宿御苑或都厅（二选一）",
+          "kind": "recommended"
         },
         {
-          "time": "10:00–11:00",
-          "text": "前往新宿，等待店铺营业",
-          "kind": "buffer"
-        },
-        {
-          "time": "11:00–12:00",
-          "text": "哥斯拉官方商店",
-          "kind": "must"
+          "time": "10:00–12:00",
+          "text": "新宿购物、拍照（如经过歌舞伎町，可顺拍哥斯拉头；若走都厅路线，西新宿警察署后方交叉口是《你的名字》场景）",
+          "kind": "recommended"
         },
         {
           "time": "12:00–13:00",
-          "text": "歌舞伎町哥斯拉头、主题井盖（整点表演按现场）",
-          "kind": "must"
+          "text": "午餐",
+          "kind": "buffer"
         },
         {
           "time": "13:00–14:00",
-          "text": "午餐、地铁前往涩谷",
-          "kind": "buffer"
+          "text": "自由购物",
+          "kind": "optional"
         },
         {
           "time": "14:00–15:00",
-          "text": "Hikarie、马克城、道玄坂等涩谷事变打卡",
-          "kind": "must"
-        },
-        {
-          "time": "15:00–15:40",
-          "text": "十字路口、八公、109",
-          "kind": "must"
-        },
-        {
-          "time": "15:40–16:00",
-          "text": "前往SHIBUYA SKY入口",
+          "text": "前往涩谷、停车或换乘",
           "kind": "buffer"
         },
         {
+          "time": "15:00–16:00",
+          "text": "涩谷自由逛街及SKY入口缓冲（经过Hikarie、道玄坂或马克城才顺路看咒术回战实景）",
+          "kind": "buffer"
+        },
+        {
+          "time": "16:00",
+          "text": "SHIBUYA SKY目标入场16:00–16:19（待确认购票）",
+          "kind": "recommended"
+        },
+        {
           "time": "16:00–17:30",
-          "text": "SKY目标16:00–16:19入场；实际以门票为准",
+          "text": "观景、日落与缓冲，按实际票时",
           "kind": "recommended"
         },
         {
-          "time": "17:30–19:00",
-          "text": "涩谷PARCO及动漫周边",
-          "kind": "recommended"
+          "time": "17:30–18:00",
+          "text": "八公、涩谷路口",
+          "kind": "must"
         },
         {
-          "time": "19:00–20:30",
+          "time": "18:00–19:00",
           "text": "晚餐",
           "kind": "buffer"
         },
         {
-          "time": "21:00",
-          "text": "返回民宿",
-          "kind": "buffer"
+          "time": "19:00–20:00",
+          "text": "PARCO及自由购物",
+          "kind": "optional"
         }
       ],
       "mealSuggestions": {
@@ -982,16 +680,8 @@
       },
       "routeLinks": [
         {
-          "label": "须贺神社 → 新宿哥斯拉步行",
-          "url": "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=%E9%A0%88%E8%B3%80%E7%A5%9E%E7%A4%BE%20%E5%9B%9B%E8%B0%B7&destination=%E3%82%B4%E3%82%B8%E3%83%A9%E3%83%98%E3%83%83%E3%83%89%20%E6%96%B0%E5%AE%BF&waypoints=%E3%82%B4%E3%82%B8%E3%83%A9%E3%83%BB%E3%82%B9%E3%83%88%E3%82%A2%20Tokyo"
-        },
-        {
           "label": "新宿 → 涩谷（公共交通）",
           "url": "https://www.google.com/maps/dir/?api=1&travelmode=transit&origin=%E6%96%B0%E5%AE%BF%E9%A7%85&destination=%E6%B8%8B%E8%B0%B7%E9%A7%85"
-        },
-        {
-          "label": "涩谷圣地 → SKY（步行）",
-          "url": "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=%E6%B8%8B%E8%B0%B7%E3%83%92%E3%82%AB%E3%83%AA%E3%82%A8&destination=SHIBUYA%20SKY&waypoints=%E6%B8%8B%E8%B0%B7%E3%83%9E%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%86%E3%82%A3%7CSHIBUYA109"
         }
       ]
     },
@@ -1002,238 +692,30 @@
       "mapKey": "tokyo",
       "photoKey": "restaurant",
       "staySegment": "tokyo",
-      "title": "链锯人蕾塞篇 · 神保町、秋叶原、东京站",
+      "title": "东京站、银座、东京塔",
       "stay": "东京 Harunoya",
-      "morning": "神保町电话亭参考地点、女坂与神田猿乐町，咖啡馆参考地点（粉丝推测，非全部官方确认）。",
-      "afternoon": "神田明神、Radio Kaikan、Animate和秋叶原手办店。",
-      "evening": "东京站一番街、蜡笔小新官方店、丸之内夜景及晚餐。",
-      "transport": "地铁＋步行；车辆留民宿",
-      "drive": "神保町到女坂约0.9公里步行；之后前往秋叶原及东京站，适时乘电车减少步行。",
+      "morning": "东京站、丸之内。",
+      "afternoon": "银座午餐与购物。",
+      "evening": "增上寺、芝公园、东京塔夜景；登塔可选。",
+      "transport": "市区自驾停车或公共交通＋步行",
+      "drive": "市区停车费待确认。",
       "weekday": "周六",
       "weather": null,
       "driveMinutes": null,
       "estimatedCost": null,
-      "parking": "建议车辆留民宿；市区停车待核实。",
-      "backup": "咖啡馆未营业或排队则外观打卡；电话亭为正常公共设施，勿占用或留下花朵。",
+      "parking": "车位、限高及费用待核实",
+      "backup": "减少户外步行，保留银座",
       "activities": [
-        {
-          "id": "anime-reze-phone",
-          "name": "蕾塞篇：神保町电话亭（参考）",
-          "nameJP": "神保町 白山通り 公衆電話 チェンソーマン レゼ",
-          "type": "spot",
-          "period": "morning",
-          "startTime": "09:00",
-          "endTime": "10:00",
-          "duration": 60,
-          "description": "粉丝辨认的电话亭参考地点不止一处，具体位置以现场为准，不占用公用设施。",
-          "image": "images/restaurant-768.webp",
-          "latitude": null,
-          "longitude": null,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E4%BF%9D%E7%94%BA%20%E7%99%BD%E5%B1%B1%E9%80%9A%E3%82%8A%20%E5%85%AC%E8%A1%86%E9%9B%BB%E8%A9%B1%20%E3%83%81%E3%82%A7%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%9E%E3%83%B3%20%E3%83%AC%E3%82%BC%20Japan",
-          "officialWebsite": null,
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "非官方确认的唯一原型。",
-          "optional": false,
-          "completed": false,
-          "priority": "must"
-        },
-        {
-          "id": "anime-reze-stairs",
-          "name": "蕾塞篇：女坂",
-          "nameJP": "女坂 神田猿楽町",
-          "type": "spot",
-          "period": "morning",
-          "startTime": "10:00",
-          "endTime": "10:30",
-          "duration": 30,
-          "description": "电影阶梯参考地点，保持通行。",
-          "image": "images/restaurant-768.webp",
-          "latitude": 35.70036039,
-          "longitude": 139.75867322,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A5%B3%E5%9D%82%20%E7%A5%9E%E7%94%B0%E7%8C%BF%E6%A5%BD%E7%94%BA%20Japan",
-          "officialWebsite": null,
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "must"
-        },
-        {
-          "id": "anime-reze-street",
-          "name": "蕾塞篇：神田猿乐町",
-          "nameJP": "神田猿楽町 千代田区",
-          "type": "spot",
-          "period": "morning",
-          "startTime": "10:30",
-          "endTime": "11:00",
-          "duration": 30,
-          "description": "寻找动画参考街景，勿进入私人区域。",
-          "image": "images/restaurant-768.webp",
-          "latitude": null,
-          "longitude": null,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E7%94%B0%E7%8C%BF%E6%A5%BD%E7%94%BA%20%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%20Japan",
-          "officialWebsite": null,
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "must"
-        },
-        {
-          "id": "anime-reze-cafe",
-          "name": "蕾塞篇：咖啡馆参考地点",
-          "nameJP": "トロワバグヴェール 神田猿楽町",
-          "type": "spot",
-          "period": "morning",
-          "startTime": "11:00",
-          "endTime": "12:00",
-          "duration": 60,
-          "description": "粉丝推测的参考地点，非官方确定；营业待核实。",
-          "image": "images/restaurant-768.webp",
-          "latitude": null,
-          "longitude": null,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%88%E3%83%AD%E3%83%AF%E3%83%90%E3%82%B0%E3%83%B4%E3%82%A7%E3%83%BC%E3%83%AB%20%E7%A5%9E%E7%94%B0%E7%8C%BF%E6%A5%BD%E7%94%BA%20Japan",
-          "officialWebsite": null,
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "recommended"
-        },
-        {
-          "id": "spot-4-kanda",
-          "name": "神田明神",
-          "nameJP": "神田明神",
-          "type": "spot",
-          "period": "afternoon",
-          "startTime": "13:00",
-          "endTime": "14:00",
-          "duration": 60,
-          "description": "动漫文化及神社参观。",
-          "image": "images/restaurant-768.webp",
-          "latitude": null,
-          "longitude": null,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E7%94%B0%E6%98%8E%E7%A5%9E%20Japan",
-          "officialWebsite": "https://www.kandamyoujin.or.jp/",
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "recommended"
-        },
-        {
-          "id": "spot-4-radio",
-          "name": "秋叶原Radio Kaikan",
-          "nameJP": "秋葉原ラジオ会館",
-          "type": "spot",
-          "period": "afternoon",
-          "startTime": "14:00",
-          "endTime": "15:00",
-          "duration": 60,
-          "description": "手办、模型、二次元周边。",
-          "image": "images/restaurant-768.webp",
-          "latitude": null,
-          "longitude": null,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A7%8B%E8%91%89%E5%8E%9F%E3%83%A9%E3%82%B8%E3%82%AA%E4%BC%9A%E9%A4%A8%20Japan",
-          "officialWebsite": null,
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "must"
-        },
-        {
-          "id": "spot-2-2",
-          "name": "秋叶原站周边",
-          "nameJP": "秋葉原駅",
-          "type": "spot",
-          "period": "afternoon",
-          "startTime": "15:00",
-          "endTime": "17:00",
-          "duration": 180,
-          "description": "Animate及秋叶原购物。",
-          "image": "images/restaurant-768.webp",
-          "latitude": 35.69833,
-          "longitude": 139.77306,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A7%8B%E8%91%89%E5%8E%9F%E9%A7%85",
-          "officialWebsite": null,
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "recommended"
-        },
-        {
-          "id": "anime-shin-tokyostation",
-          "name": "东京站蜡笔小新官方店",
-          "nameJP": "クレヨンしんちゃん アクションデパート 東京駅店",
-          "type": "spot",
-          "period": "evening",
-          "startTime": "18:00",
-          "endTime": "19:00",
-          "duration": 60,
-          "description": "东京站角色街，官方通常10:00–20:30。",
-          "image": "images/restaurant-768.webp",
-          "latitude": null,
-          "longitude": null,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%AF%E3%83%AC%E3%83%A8%E3%83%B3%E3%81%97%E3%82%93%E3%81%A1%E3%82%83%E3%82%93%20%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%87%E3%83%91%E3%83%BC%E3%83%88%20%E6%9D%B1%E4%BA%AC%E9%A7%85%E5%BA%97%20Japan",
-          "officialWebsite": "https://www.shinchan-app.jp/official-shop/",
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "must"
-        },
         {
           "id": "spot-4-1",
           "name": "东京站",
           "nameJP": "東京駅",
           "type": "spot",
-          "period": "evening",
-          "startTime": "19:00",
-          "endTime": "19:30",
+          "period": "morning",
+          "startTime": null,
+          "endTime": null,
           "duration": 60,
-          "description": "丸之内红砖车站夜景。",
+          "description": "东京站、丸之内。",
           "image": "images/restaurant-768.webp",
           "latitude": 35.68083,
           "longitude": 139.76694,
@@ -1245,228 +727,10 @@
           "appointmentId": null,
           "parking": null,
           "estimatedCost": null,
-          "notes": "",
+          "notes": "【顺路动漫】东京站一番街角色街的小新官方店仅是可选购物点。",
           "optional": false,
           "completed": false,
           "priority": "recommended"
-        }
-      ],
-      "mealOptions": [],
-      "appointmentIds": [],
-      "timeline": [
-        {
-          "time": "08:00–09:00",
-          "text": "早餐、前往神保町",
-          "kind": "buffer"
-        },
-        {
-          "time": "09:00–10:00",
-          "text": "神保町白山通电话亭参考地点",
-          "kind": "must"
-        },
-        {
-          "time": "10:00–11:00",
-          "text": "女坂、猿乐町",
-          "kind": "must"
-        },
-        {
-          "time": "11:00–12:00",
-          "text": "咖啡馆参考地点，视营业情况",
-          "kind": "recommended"
-        },
-        {
-          "time": "12:00–13:00",
-          "text": "午餐",
-          "kind": "buffer"
-        },
-        {
-          "time": "13:00–14:00",
-          "text": "神田明神",
-          "kind": "recommended"
-        },
-        {
-          "time": "14:00–15:00",
-          "text": "秋叶原 Radio Kaikan",
-          "kind": "must"
-        },
-        {
-          "time": "15:00–17:00",
-          "text": "Animate、手办、游戏购物",
-          "kind": "recommended"
-        },
-        {
-          "time": "17:00–18:00",
-          "text": "前往东京站",
-          "kind": "buffer"
-        },
-        {
-          "time": "18:00–19:00",
-          "text": "东京角色街、小新官方店",
-          "kind": "must"
-        },
-        {
-          "time": "19:00–20:00",
-          "text": "东京站丸之内夜景、晚餐",
-          "kind": "recommended"
-        },
-        {
-          "time": "21:00",
-          "text": "返回民宿",
-          "kind": "buffer"
-        }
-      ],
-      "mealSuggestions": {
-        "breakfast": [
-          "plan-b2",
-          "plan-b4",
-          "plan-b1"
-        ],
-        "lunch": [
-          "r16",
-          "r17"
-        ],
-        "dinner": [
-          "r29",
-          "r30",
-          "r31",
-          "r32"
-        ]
-      },
-      "routeLinks": [
-        {
-          "label": "神保町 → 女坂 → 秋叶原（步行）",
-          "url": "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=%E7%A5%9E%E4%BF%9D%E7%94%BA%E9%A7%85&destination=%E7%A7%8B%E8%91%89%E5%8E%9F%E9%A7%85&waypoints=%E5%A5%B3%E5%9D%82%20%E7%A5%9E%E7%94%B0%E7%8C%BF%E6%A5%BD%E7%94%BA%7C%E7%A5%9E%E7%94%B0%E6%98%8E%E7%A5%9E"
-        },
-        {
-          "label": "秋叶原 → 东京站（公共交通）",
-          "url": "https://www.google.com/maps/dir/?api=1&travelmode=transit&origin=%E7%A7%8B%E8%91%89%E5%8E%9F%E9%A7%85&destination=%E6%9D%B1%E4%BA%AC%E9%A7%85"
-        }
-      ]
-    },
-    {
-      "id": "v2-d05",
-      "date": "2027-01-10",
-      "city": "东京",
-      "mapKey": "tokyo",
-      "photoKey": "restaurant",
-      "staySegment": "tokyo",
-      "title": "明治神宫 · 原宿表参道 · 日比谷哥斯拉 · 银座东京塔",
-      "stay": "东京 Harunoya",
-      "morning": "明治神宫、原宿竹下通。",
-      "afternoon": "表参道、日比谷哥斯拉广场、银座购物。",
-      "evening": "增上寺、芝公园、东京塔夜景与最后一晚聚餐。",
-      "transport": "地铁＋步行；车辆留民宿",
-      "drive": "原宿→日比谷建议地铁；日比谷广场至银座及东京塔步行段约3.4公里（不含游览），累了可乘电车。",
-      "weekday": "周日",
-      "weather": null,
-      "driveMinutes": null,
-      "estimatedCost": null,
-      "parking": "车辆留民宿；如自驾请确认MPV限高。",
-      "backup": "下雨以银座室内购物为主，东京塔可视天气调整。JDM另需预约，本日不强行加入。",
-      "activities": [
-        {
-          "id": "spot-5-1",
-          "name": "明治神宫",
-          "nameJP": "明治神宮",
-          "type": "spot",
-          "period": "morning",
-          "startTime": "09:00",
-          "endTime": "10:30",
-          "duration": 60,
-          "description": "明治神宫参观。",
-          "image": "images/restaurant-768.webp",
-          "latitude": 35.67611,
-          "longitude": 139.69917,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE",
-          "officialWebsite": null,
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": true,
-          "completed": false,
-          "priority": "optional"
-        },
-        {
-          "id": "spot-5-2",
-          "name": "原宿站周边",
-          "nameJP": "原宿駅",
-          "type": "spot",
-          "period": "morning",
-          "startTime": "10:30",
-          "endTime": "12:00",
-          "duration": 90,
-          "description": "原宿竹下通。",
-          "image": "images/restaurant-768.webp",
-          "latitude": 35.67016,
-          "longitude": 139.70269,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8E%9F%E5%AE%BF%E9%A7%85",
-          "officialWebsite": null,
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": true,
-          "completed": false,
-          "priority": "optional"
-        },
-        {
-          "id": "spot-5-omote",
-          "name": "表参道",
-          "nameJP": "表参道 東京",
-          "type": "spot",
-          "period": "afternoon",
-          "startTime": "13:00",
-          "endTime": "14:00",
-          "duration": 60,
-          "description": "街区购物。",
-          "image": "images/restaurant-768.webp",
-          "latitude": null,
-          "longitude": null,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%A1%A8%E5%8F%82%E9%81%93%20%E6%9D%B1%E4%BA%AC%20Japan",
-          "officialWebsite": null,
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "recommended"
-        },
-        {
-          "id": "anime-godzilla-hibiya",
-          "name": "日比谷哥斯拉广场",
-          "nameJP": "日比谷ゴジラスクエア",
-          "type": "spot",
-          "period": "afternoon",
-          "startTime": "14:30",
-          "endTime": "15:00",
-          "duration": 30,
-          "description": "新哥斯拉全身雕像。",
-          "image": "images/restaurant-768.webp",
-          "latitude": 35.67367,
-          "longitude": 139.76039,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E6%AF%94%E8%B0%B7%E3%82%B4%E3%82%B8%E3%83%A9%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2%20Japan",
-          "officialWebsite": "https://www.gotokyo.org/en/spot/1772/",
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "must"
         },
         {
           "id": "spot-4-2",
@@ -1474,10 +738,10 @@
           "nameJP": "銀座駅",
           "type": "spot",
           "period": "afternoon",
-          "startTime": "15:00",
-          "endTime": "17:00",
+          "startTime": null,
+          "endTime": null,
           "duration": 150,
-          "description": "银座购物。",
+          "description": "银座午餐与购物。",
           "image": "images/restaurant-768.webp",
           "latitude": 35.67123,
           "longitude": 139.765,
@@ -1489,33 +753,7 @@
           "appointmentId": null,
           "parking": null,
           "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "recommended"
-        },
-        {
-          "id": "spot-5-zojo",
-          "name": "增上寺、芝公园",
-          "nameJP": "増上寺 芝公園 東京",
-          "type": "spot",
-          "period": "evening",
-          "startTime": "17:00",
-          "endTime": "18:00",
-          "duration": 60,
-          "description": "傍晚寺院外观及公园取景，本堂开放待核实。",
-          "image": "images/restaurant-768.webp",
-          "latitude": null,
-          "longitude": null,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A2%97%E4%B8%8A%E5%AF%BA%20%E8%8A%9D%E5%85%AC%E5%9C%92%20%E6%9D%B1%E4%BA%AC%20Japan",
-          "officialWebsite": null,
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
+          "notes": "【顺路动漫】日比谷哥斯拉广场在银座附近，如经过再拍照，不影响银座购物。",
           "optional": false,
           "completed": false,
           "priority": "recommended"
@@ -1526,10 +764,10 @@
           "nameJP": "東京タワー",
           "type": "spot",
           "period": "evening",
-          "startTime": "18:00",
-          "endTime": "19:00",
+          "startTime": null,
+          "endTime": null,
           "duration": 60,
-          "description": "东京塔夜景，登塔可选。",
+          "description": "增上寺、芝公园、东京塔夜景；登塔可选。",
           "image": "images/restaurant-768.webp",
           "latitude": 35.65861,
           "longitude": 139.74556,
@@ -1552,16 +790,181 @@
       "timeline": [
         {
           "time": "08:00–09:00",
-          "text": "早餐、出发",
+          "text": "早餐出发",
           "kind": "buffer"
         },
         {
-          "time": "09:00–10:30",
+          "time": "09:00–10:00",
+          "text": "东京站丸之内",
+          "kind": "must"
+        },
+        {
+          "time": "10:00–11:00",
+          "text": "皇居外苑",
+          "kind": "recommended"
+        },
+        {
+          "time": "11:00–12:00",
+          "text": "东京站一番街（可顺路看蜡笔小新官方店，不必专程去春日部）",
+          "kind": "optional"
+        },
+        {
+          "time": "12:00–13:00",
+          "text": "午餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "13:00–15:00",
+          "text": "银座购物、休息；若经过日比谷，可顺拍哥斯拉广场全身雕像",
+          "kind": "recommended"
+        },
+        {
+          "time": "15:00–16:00",
+          "text": "前往增上寺与芝公园",
+          "kind": "buffer"
+        },
+        {
+          "time": "16:00–17:00",
+          "text": "增上寺、芝公园",
+          "kind": "recommended"
+        },
+        {
+          "time": "17:00–18:00",
+          "text": "东京塔夜景",
+          "kind": "must"
+        },
+        {
+          "time": "18:00–19:00",
+          "text": "登塔可选、停车缓冲",
+          "kind": "optional"
+        },
+        {
+          "time": "19:00–20:00",
+          "text": "晚餐",
+          "kind": "buffer"
+        }
+      ],
+      "mealSuggestions": {
+        "breakfast": [
+          "plan-b2",
+          "plan-b4",
+          "plan-b1"
+        ],
+        "lunch": [
+          "r30",
+          "r26",
+          "r29",
+          "r24",
+          "r32"
+        ],
+        "dinner": [
+          "r37",
+          "r38",
+          "r28",
+          "r25"
+        ]
+      },
+      "routeLinks": [
+        {
+          "label": "东京站 → 银座 → 东京塔（步行）",
+          "url": "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=%E6%9D%B1%E4%BA%AC%E9%A7%85&destination=%E6%9D%B1%E4%BA%AC%E3%82%BF%E3%83%AF%E3%83%BC&waypoints=%E9%8A%80%E5%BA%A7%E5%9B%9B%E4%B8%81%E7%9B%AE%E4%BA%A4%E5%B7%AE%E7%82%B9%7C%E5%A2%97%E4%B8%8A%E5%AF%BA"
+        }
+      ]
+    },
+    {
+      "id": "v2-d05",
+      "date": "2027-01-10",
+      "city": "东京",
+      "mapKey": "tokyo",
+      "photoKey": "restaurant",
+      "staySegment": "tokyo",
+      "title": "东京弹性日",
+      "stay": "东京 Harunoya",
+      "morning": "明治神宫。",
+      "afternoon": "原宿、表参道，或补前几天没去的地方。",
+      "evening": "晚餐、整理行李。",
+      "transport": "东京市区：公共交通＋步行优先",
+      "drive": "停车安排待确认。",
+      "weekday": "周日",
+      "weather": null,
+      "driveMinutes": null,
+      "estimatedCost": null,
+      "parking": "车位、限高及费用待核实",
+      "backup": "自由补逛东京",
+      "activities": [
+        {
+          "id": "spot-5-1",
+          "name": "明治神宫",
+          "nameJP": "明治神宮",
+          "type": "spot",
+          "period": "morning",
+          "startTime": null,
+          "endTime": null,
+          "duration": 60,
+          "description": "明治神宫。",
+          "image": "images/restaurant-768.webp",
+          "latitude": 35.67611,
+          "longitude": 139.69917,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": true,
+          "completed": false,
+          "priority": "optional"
+        },
+        {
+          "id": "spot-5-2",
+          "name": "原宿站周边",
+          "nameJP": "原宿駅",
+          "type": "spot",
+          "period": "afternoon",
+          "startTime": null,
+          "endTime": null,
+          "duration": 90,
+          "description": "原宿、表参道，或补前几天没去的地方。",
+          "image": "images/restaurant-768.webp",
+          "latitude": 35.67016,
+          "longitude": 139.70269,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8E%9F%E5%AE%BF%E9%A7%85",
+          "officialWebsite": null,
+          "ticketPrice": null,
+          "currency": "JPY",
+          "bookingStatus": null,
+          "appointmentId": null,
+          "parking": null,
+          "estimatedCost": null,
+          "notes": "",
+          "optional": true,
+          "completed": false,
+          "priority": "optional"
+        }
+      ],
+      "mealOptions": [],
+      "appointmentIds": [],
+      "timeline": [
+        {
+          "time": "08:30–09:00",
+          "text": "早餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "09:00–10:00",
+          "text": "前往明治神宫",
+          "kind": "buffer"
+        },
+        {
+          "time": "10:00–11:00",
           "text": "明治神宫",
           "kind": "recommended"
         },
         {
-          "time": "10:30–12:00",
+          "time": "11:00–12:00",
           "text": "原宿竹下通",
           "kind": "recommended"
         },
@@ -1572,37 +975,32 @@
         },
         {
           "time": "13:00–14:00",
-          "text": "表参道",
-          "kind": "recommended"
+          "text": "表参道购物",
+          "kind": "optional"
         },
         {
           "time": "14:00–15:00",
-          "text": "前往日比谷哥斯拉广场",
-          "kind": "must"
-        },
-        {
-          "time": "15:00–17:00",
-          "text": "银座购物",
-          "kind": "recommended"
-        },
-        {
-          "time": "17:00–18:00",
-          "text": "增上寺外围、芝公园、东京塔拍照",
-          "kind": "must"
-        },
-        {
-          "time": "18:00–19:00",
-          "text": "东京塔夜景、登塔可选",
-          "kind": "recommended"
-        },
-        {
-          "time": "19:00–20:30",
-          "text": "东京最后一晚聚餐",
+          "text": "咖啡及缓冲",
           "kind": "buffer"
         },
         {
-          "time": "21:00",
-          "text": "回民宿整理行李",
+          "time": "15:00–17:00",
+          "text": "补前几天未去的原有景点、自由购物或JDM体验（需确认，不专程安排动漫打卡）",
+          "kind": "optional"
+        },
+        {
+          "time": "17:00–18:00",
+          "text": "前往餐厅",
+          "kind": "buffer"
+        },
+        {
+          "time": "18:00–19:30",
+          "text": "东京聚餐",
+          "kind": "buffer"
+        },
+        {
+          "time": "19:30以后",
+          "text": "采购、整理行李",
           "kind": "buffer"
         }
       ],
@@ -1619,20 +1017,16 @@
           "r35"
         ],
         "dinner": [
-          "r37",
-          "r38",
-          "r28",
-          "r25"
+          "r9",
+          "r18",
+          "r3",
+          "r7"
         ]
       },
       "routeLinks": [
         {
-          "label": "原宿 → 日比谷（公共交通）",
-          "url": "https://www.google.com/maps/dir/?api=1&travelmode=transit&origin=%E5%8E%9F%E5%AE%BF%E9%A7%85&destination=%E6%97%A5%E6%AF%94%E8%B0%B7%E9%A7%85"
-        },
-        {
-          "label": "日比谷 → 银座 → 东京塔（步行）",
-          "url": "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=%E6%97%A5%E6%AF%94%E8%B0%B7%E3%82%B4%E3%82%B8%E3%83%A9%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2&destination=%E6%9D%B1%E4%BA%AC%E3%82%BF%E3%83%AF%E3%83%BC&waypoints=%E9%8A%80%E5%BA%A7%E5%9B%9B%E4%B8%81%E7%9B%AE%E4%BA%A4%E5%B7%AE%E7%82%B9%7C%E5%A2%97%E4%B8%8A%E5%AF%BA"
+          "label": "明治神宫 → 原宿 → 表参道（步行）",
+          "url": "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE&destination=%E8%A1%A8%E5%8F%82%E9%81%93&waypoints=%E5%8E%9F%E5%AE%BF%E9%A7%85"
         }
       ]
     },
@@ -1643,60 +1037,34 @@
       "mapKey": "kamakura",
       "photoKey": "kamakura",
       "staySegment": "kamakura",
-      "title": "镰仓大佛 · 灌篮高手 · 江之岛灯光",
+      "title": "东京→镰仓→江之岛",
       "stay": "Tsukiasa Resort House",
-      "morning": "08:00–10:00早餐、整理行李、东京退房，随后前往镰仓。",
-      "afternoon": "镰仓大佛、湘南海岸、15:00民宿入住，镰仓高校前灌篮高手打卡。",
-      "evening": "江之岛、湘南之宝石灯光活动待核实，晚餐后返回住宿。",
-      "transport": "自驾至镰仓，沿海段建议停车换乘江之电",
-      "drive": "1月11日为日本成人之日假期，交通可能拥堵；镰仓高校前不要路边停车，请在合法停车场停车或乘江之电。",
+      "morning": "约08:00退房出发；镰仓停车后游览鹤冈八幡宫、小町通。",
+      "afternoon": "午餐后游长谷寺，镰仓大佛按时间加选，随后入住。",
+      "evening": "江之岛、晚餐；灯光活动是否举办待核实。",
+      "transport": "自驾计划",
+      "drive": "日本假日，交通停车多留缓冲；灯光活动当日开放、门票及天气待复核。",
       "weekday": "周一",
       "weather": null,
       "driveMinutes": null,
       "estimatedCost": null,
-      "parking": "民宿停车及MPV限高待核实；镰仓高校前避免停车，使用沿线合法停车场。",
-      "backup": "如假日拥堵，优先民宿入住、镰仓高校前及江之岛；大佛与海岸视进度。",
+      "parking": "车位、限高及费用待核实",
+      "backup": "取消灯光活动，提前回民宿",
       "activities": [
         {
-          "id": "spot-6-buddha",
-          "name": "镰仓大佛",
-          "nameJP": "高徳院 鎌倉大仏",
+          "id": "spot-6-1",
+          "name": "鹤冈八幡宫",
+          "nameJP": "鶴岡八幡宮",
           "type": "spot",
-          "period": "afternoon",
-          "startTime": "13:00",
-          "endTime": "14:00",
+          "period": "morning",
+          "startTime": null,
+          "endTime": null,
           "duration": 60,
-          "description": "参观大佛，假日排队视进度。",
-          "image": "images/restaurant-768.webp",
-          "latitude": null,
-          "longitude": null,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E5%BE%B3%E9%99%A2%20%E9%8E%8C%E5%80%89%E5%A4%A7%E4%BB%8F%20Japan",
-          "officialWebsite": "https://www.kotoku-in.jp/",
-          "ticketPrice": null,
-          "currency": "JPY",
-          "bookingStatus": null,
-          "appointmentId": null,
-          "parking": null,
-          "estimatedCost": null,
-          "notes": "",
-          "optional": false,
-          "completed": false,
-          "priority": "recommended"
-        },
-        {
-          "id": "spot-6-shonan",
-          "name": "湘南海岸",
-          "nameJP": "湘南海岸 鎌倉",
-          "type": "spot",
-          "period": "afternoon",
-          "startTime": "14:00",
-          "endTime": "15:00",
-          "duration": 60,
-          "description": "海边散步，依时间与天气。",
-          "image": "images/restaurant-768.webp",
-          "latitude": null,
-          "longitude": null,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B9%98%E5%8D%97%E6%B5%B7%E5%B2%B8%20%E9%8E%8C%E5%80%89%20Japan",
+          "description": "约08:00退房出发；镰仓停车后游览鹤冈八幡宫、小町通。",
+          "image": "images/kamakura-768.webp",
+          "latitude": 35.32472,
+          "longitude": 139.55583,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%B6%B4%E5%B2%A1%E5%85%AB%E5%B9%A1%E5%AE%AE",
           "officialWebsite": null,
           "ticketPrice": null,
           "currency": "JPY",
@@ -1710,19 +1078,19 @@
           "priority": "recommended"
         },
         {
-          "id": "anime-slam-crossing",
-          "name": "灌篮高手：镰仓高校前路口",
-          "nameJP": "鎌倉高校前駅 踏切",
+          "id": "spot-6-2",
+          "name": "长谷寺",
+          "nameJP": "鎌倉 長谷寺",
           "type": "spot",
           "period": "afternoon",
-          "startTime": "16:00",
-          "endTime": "17:00",
+          "startTime": null,
+          "endTime": null,
           "duration": 60,
-          "description": "从合法人行位置拍摄，遵守警示和当地管理；不可站在公路及铁道内。",
-          "image": "images/restaurant-768.webp",
-          "latitude": null,
-          "longitude": null,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%8E%8C%E5%80%89%E9%AB%98%E6%A0%A1%E5%89%8D%E9%A7%85%20%E8%B8%8F%E5%88%87%20Japan",
+          "description": "午餐后游长谷寺，镰仓大佛按时间加选，随后入住。",
+          "image": "images/kamakura-768.webp",
+          "latitude": 35.3125,
+          "longitude": 139.53306,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%8E%8C%E5%80%89%20%E9%95%B7%E8%B0%B7%E5%AF%BA",
           "officialWebsite": null,
           "ticketPrice": null,
           "currency": "JPY",
@@ -1733,7 +1101,7 @@
           "notes": "",
           "optional": false,
           "completed": false,
-          "priority": "must"
+          "priority": "recommended"
         },
         {
           "id": "spot-6-3",
@@ -1741,10 +1109,10 @@
           "nameJP": "江の島",
           "type": "spot",
           "period": "evening",
-          "startTime": "17:00",
-          "endTime": "19:00",
+          "startTime": null,
+          "endTime": null,
           "duration": 120,
-          "description": "江之岛及湘南之宝石灯光，开放与门票以当天为准。",
+          "description": "江之岛、晚餐；灯光活动是否举办待核实。",
           "image": "images/kamakura-768.webp",
           "latitude": 35.29972,
           "longitude": 139.48028,
@@ -1772,7 +1140,8 @@
           "longitude": null,
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B1%9F%E3%83%8E%E9%9B%BB%20%E9%95%B7%E8%B0%B7%E9%A7%85",
           "currency": "JPY",
-          "description": "江之电作为沿海段交通方式。"
+          "description": "建议安排，根据当天交通、营业及实际预约调整。",
+          "notes": "【顺路动漫】江之电沿线可看到《灌篮高手》相关场景；镰仓高校前原本安排在1月12日，不必1月11日再专程前往。"
         }
       ],
       "mealOptions": [],
@@ -1781,14 +1150,24 @@
       ],
       "timeline": [
         {
-          "time": "08:00–10:00",
-          "text": "早餐、收拾行李，东京10:00前退房",
-          "kind": "fixed"
+          "time": "07:00–08:00",
+          "text": "早餐、退房",
+          "kind": "buffer"
         },
         {
-          "time": "10:00–12:00",
-          "text": "自驾前往镰仓，假日可能延迟",
+          "time": "08:00–10:00",
+          "text": "自驾及停车缓冲（节假日）",
           "kind": "buffer"
+        },
+        {
+          "time": "10:00–11:00",
+          "text": "鹤冈八幡宫",
+          "kind": "must"
+        },
+        {
+          "time": "11:00–12:00",
+          "text": "小町通",
+          "kind": "recommended"
         },
         {
           "time": "12:00–13:00",
@@ -1797,32 +1176,37 @@
         },
         {
           "time": "13:00–14:00",
-          "text": "镰仓大佛",
+          "text": "长谷寺",
           "kind": "recommended"
         },
         {
           "time": "14:00–15:00",
-          "text": "湘南海岸",
+          "text": "江之电乘坐体验或镰仓大佛，视进度",
           "kind": "recommended"
         },
         {
           "time": "15:00–16:00",
-          "text": "民宿入住、确认停车",
-          "kind": "fixed"
+          "text": "入住并确认停车",
+          "kind": "buffer"
         },
         {
           "time": "16:00–17:00",
-          "text": "镰仓高校前，《灌篮高手》经典路口（优先日落前）",
+          "text": "江之岛及海边日落",
           "kind": "must"
         },
         {
-          "time": "17:00–19:00",
-          "text": "江之岛、湘南之宝石灯光（待核实）",
+          "time": "17:00–18:00",
+          "text": "灯光活动或先晚餐（按营业时间）",
           "kind": "recommended"
         },
         {
-          "time": "19:00–20:30",
-          "text": "晚餐，返回住宿",
+          "time": "18:00–19:30",
+          "text": "晚餐／灯光节，留出步行时间",
+          "kind": "buffer"
+        },
+        {
+          "time": "19:30以后",
+          "text": "返回住宿",
           "kind": "buffer"
         }
       ],
@@ -1848,12 +1232,12 @@
       },
       "routeLinks": [
         {
-          "label": "东京墨田 → 镰仓大佛（自驾）",
-          "url": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Sumida%20Tokyo%20Japan&destination=%E9%AB%98%E5%BE%B3%E9%99%A2%20%E9%8E%8C%E5%80%89"
+          "label": "东京墨田 → 镰仓（自驾）",
+          "url": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Sumida%20Tokyo%20Japan&destination=%E9%B6%B4%E5%B2%A1%E5%85%AB%E5%B9%A1%E5%AE%AE"
         },
         {
-          "label": "镰仓高校前 → 江之岛（公共交通）",
-          "url": "https://www.google.com/maps/dir/?api=1&travelmode=transit&origin=%E9%8E%8C%E5%80%89%E9%AB%98%E6%A0%A1%E5%89%8D%E9%A7%85&destination=%E6%B1%9F%E3%83%8E%E5%B3%B6%E9%A7%85"
+          "label": "长谷 → 江之岛（公共交通）",
+          "url": "https://www.google.com/maps/dir/?api=1&travelmode=transit&origin=%E9%95%B7%E8%B0%B7%E9%A7%85%20%E9%8E%8C%E5%80%89&destination=%E6%B1%9F%E3%83%8E%E5%B3%B6%E9%A7%85"
         }
       ]
     },
@@ -1925,10 +1309,10 @@
           "appointmentId": null,
           "parking": null,
           "estimatedCost": null,
-          "notes": "",
+          "notes": "【原计划动漫关联】《灌篮高手》经典路口。遵守现场管理，只从合法人行位置拍摄；不要踏入公路或铁道。",
           "optional": false,
           "completed": false,
-          "priority": "must"
+          "priority": "recommended"
         },
         {
           "id": "spot-7-3",
@@ -1974,8 +1358,8 @@
         },
         {
           "time": "09:00–10:00",
-          "text": "镰仓高校前圣地打卡",
-          "kind": "must"
+          "text": "镰仓高校前海岸拍照（《灌篮高手》关联，若不想打卡可直接离开）",
+          "kind": "recommended"
         },
         {
           "time": "10:00–11:00",
