@@ -16,7 +16,7 @@ import {animatePage,registerOffline} from './photos.js';
 const app=document.querySelector('#app');
 const files=['trip-2027','restaurants','stays-2027','cars','expenses','stays'];
 async function read(name){
-  const response=await fetch('data/'+name+'.json?rev=2027-04',{cache:'no-store'});
+  const response=await fetch('data/'+name+'.json?rev=2027-05',{cache:'no-store'});
   if(!response.ok)throw Error(name+' · '+response.status);
   return response.json();
 }
@@ -71,7 +71,7 @@ function upsert(key,record){
 function restore(value){
   const check=validateImport(value);
   if(!check.ok)throw Error(check.message);
-  if(!confirm(value.share?'合并分享版收藏和用餐计划，并采用分享的东京方案？':'导入会替换本机资料，并备份当前记录。旧版行程冲突将归档。继续？'))return;
+  if(!confirm(value.share?'合并分享版收藏和用餐计划？':'导入会替换本机资料，并备份当前记录。旧版行程冲突将归档。继续？'))return;
   const next=migrateState(value);
   const union=(a=[],b=[])=>[...new Set([...a,...b])];
   const result=value.share?{...state,plan:next.plan,osakaPlan:next.osakaPlan??state.osakaPlan,fujiOrder:next.fujiOrder??state.fujiOrder,mealPicks:{...state.mealPicks,...next.mealPicks},favourites:union(state.favourites,next.favourites),activityFavorites:union(state.activityFavorites,next.activityFavorites),meals:{...state.meals}}:next;
