@@ -61,7 +61,7 @@
       "stay": "东京 Harunoya",
       "morning": "08:25 成田机场T2抵达；09:00起可领 NINJA WiFi（T2 1F Jwifi），随后联系车行，到3F中央出口外指定接驳区，10:30预约取车。",
       "afternoon": "完成取车后前往东京午餐，视行李寄存与抵达时间先游雷门、仲见世、浅草寺，16:00后入住。",
-      "evening": "浅草寺、雷门外观、隅田川晴空塔夜景，晚餐后可选择观看成人脱衣舞秀；场地与场次待确认，疲劳者可先回民宿。",
+      "evening": "隅田川看晴空塔夜景，晚餐后可分组回民宿或看成人秀，演出待确认。",
       "transport": "东京取车，自驾计划",
       "drive": "机场取 WiFi 后上 T2 3F Central Exit，过马路至接驳等候区。接驳约15分钟；10:30取车预约，延误保留至11:30，延迟立即电话联系。",
       "weekday": "周三",
@@ -146,8 +146,8 @@
           "type": "spot",
           "period": "afternoon",
           "startTime": "15:00",
-          "endTime": "16:00",
-          "duration": 60,
+          "endTime": "15:40",
+          "duration": 40,
           "description": "优先日间参拜；如航班或取车延误，晚间只看外观。",
           "image": "images/restaurant-768.webp",
           "latitude": 35.71472,
@@ -245,12 +245,12 @@
         },
         {
           "time": "10:00–10:30",
-          "text": "联系租车接驳，T2 3F Central Exit 外接驳区",
+          "text": "联系车行，上 T2 三楼国际出发大厅，从中央出口出去，过马路到指定接驳区等候",
           "kind": "buffer"
         },
         {
           "time": "10:30–11:30",
-          "text": "预约取车，检查证件、雪胎、ETC及行李空间；延误立即联系",
+          "text": "10:30 预约取车，预计赶不上请提前联系。核对雪胎、ETC、车况和六人行李空间",
           "kind": "fixed"
         },
         {
@@ -269,19 +269,19 @@
           "kind": "must"
         },
         {
-          "time": "15:00–16:00",
-          "text": "浅草寺本堂及周边（若来不及，入住后看外观）",
-          "kind": "must"
-        },
-        {
-          "time": "16:00–17:00",
-          "text": "民宿入住、放置行李",
-          "kind": "fixed"
-        },
-        {
-          "time": "17:00–18:00",
-          "text": "浅草散步、雷门外观（如之前未游览）",
+          "time": "15:00–15:40",
+          "text": "浅草寺参拜。时间不足则移到 1 月 10 日弹性时段",
           "kind": "recommended"
+        },
+        {
+          "time": "15:40–16:30",
+          "text": "前往墨田区民宿，16:00 后办理入住",
+          "kind": "buffer"
+        },
+        {
+          "time": "16:30–18:00",
+          "text": "放行李、休息，再出发去隅田川。若下午未游浅草且体力允许，可先看雷门",
+          "kind": "buffer"
         },
         {
           "time": "18:00–19:00",
@@ -645,13 +645,8 @@
           "kind": "buffer"
         },
         {
-          "time": "16:00",
-          "text": "SHIBUYA SKY目标入场16:00–16:19（待确认购票）",
-          "kind": "recommended"
-        },
-        {
           "time": "16:00–17:30",
-          "text": "观景、日落与缓冲，按实际票时",
+          "text": "SHIBUYA SKY 目标 16:00–16:19 入场，待确认门票。未订到则改逛涩谷 PARCO，晚餐后可提前回程",
           "kind": "recommended"
         },
         {
@@ -1052,7 +1047,7 @@
       "title": "东京→镰仓→江之岛",
       "stay": "Tsukiasa Resort House",
       "morning": "约08:00退房出发；镰仓停车后游览鹤冈八幡宫、小町通。",
-      "afternoon": "午餐后游长谷寺，镰仓大佛按时间加选，随后入住。",
+      "afternoon": "江之电到长谷，长谷寺和大佛二选一。下午入住后去江之岛。",
       "evening": "江之岛、晚餐；灯光活动是否举办待核实。",
       "transport": "自驾计划",
       "drive": "日本假日，交通停车多留缓冲；灯光活动当日开放、门票及天气待复核。",
@@ -1187,34 +1182,29 @@
           "kind": "buffer"
         },
         {
-          "time": "13:00–14:00",
-          "text": "长谷寺",
-          "kind": "recommended"
-        },
-        {
-          "time": "14:00–15:00",
-          "text": "江之电乘坐体验或镰仓大佛，视进度",
-          "kind": "recommended"
-        },
-        {
-          "time": "15:00–16:00",
-          "text": "入住并确认停车",
+          "time": "13:00–13:45",
+          "text": "乘江之电前往长谷，预留等车和步行时间",
           "kind": "buffer"
         },
         {
-          "time": "16:00–17:00",
-          "text": "江之岛及海边日落",
-          "kind": "must"
-        },
-        {
-          "time": "17:00–18:00",
-          "text": "灯光活动或先晚餐（按营业时间）",
+          "time": "13:45–14:45",
+          "text": "长谷寺。若更想看镰仓大佛，二选一",
           "kind": "recommended"
         },
         {
-          "time": "18:00–19:30",
-          "text": "晚餐／灯光节，留出步行时间",
+          "time": "14:45–16:15",
+          "text": "取车、前往住宿，15:00 后入住并确认停车",
           "kind": "buffer"
+        },
+        {
+          "time": "16:15–17:30",
+          "text": "前往江之岛，海边散步。遇拥堵可跳过海边",
+          "kind": "recommended"
+        },
+        {
+          "time": "17:30–19:30",
+          "text": "岛上晚餐，若湘南之宝石开放且时间允许再看灯光",
+          "kind": "optional"
         },
         {
           "time": "19:30以后",
@@ -1262,7 +1252,7 @@
       "staySegment": "kawaguchi",
       "title": "镰仓海边→河口湖",
       "stay": "河口湖屋顶观景民宿",
-      "morning": "七里滨、镰仓高校前拍照，早餐后取行李。",
+      "morning": "先吃早餐，沿海散步。若顺路经过镰仓高校前可拍照，10:00 返回取行李，11:00 前退房。",
       "afternoon": "建议中午出发，抵达河口湖后以入住为主。",
       "evening": "ほうとう乡土料理、休息。",
       "transport": "自驾计划",
@@ -1309,7 +1299,7 @@
           "startTime": null,
           "endTime": null,
           "duration": 20,
-          "description": "七里滨、镰仓高校前拍照，早餐后取行李。",
+          "description": "仅顺路停留，赶时间直接回住宿退房。",
           "image": "images/fuji-768.webp",
           "latitude": 35.30667,
           "longitude": 139.50056,
@@ -1322,9 +1312,9 @@
           "parking": null,
           "estimatedCost": null,
           "notes": "【原计划动漫关联】《灌篮高手》经典路口。遵守现场管理，只从合法人行位置拍摄；不要踏入公路或铁道。",
-          "optional": false,
+          "optional": true,
           "completed": false,
-          "priority": "recommended"
+          "priority": "optional"
         },
         {
           "id": "spot-7-3",
@@ -1428,7 +1418,13 @@
           "r60",
           "r58"
         ]
-      }
+      },
+      "routeLinks": [
+        {
+          "label": "湘南海岸 → 河口湖",
+          "url": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=%E6%B1%9F%E3%83%8E%E5%B3%B6%20%E8%97%A4%E6%B2%A2&destination=%E6%B2%B3%E5%8F%A3%E6%B9%96%E9%A7%85"
+        }
+      ]
     },
     {
       "id": "v2-d08",
@@ -1604,7 +1600,19 @@
           "r53",
           "r58"
         ]
-      }
+      },
+      "routeLinks": [
+        {
+          "label": "大石公园 → 忠灵塔",
+          "url": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=%E5%A4%A7%E7%9F%B3%E5%85%AC%E5%9C%92%20%E6%B2%B3%E5%8F%A3%E6%B9%96&destination=%E6%96%B0%E5%80%89%E5%B1%B1%E6%B5%85%E9%96%93%E5%85%AC%E5%9C%92"
+        }
+      ],
+      "reverseLinks": [
+        {
+          "label": "忠灵塔 → 大石公园",
+          "url": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=%E6%96%B0%E5%80%89%E5%B1%B1%E6%B5%85%E9%96%93%E5%85%AC%E5%9C%92&destination=%E5%A4%A7%E7%9F%B3%E5%85%AC%E5%9C%92%20%E6%B2%B3%E5%8F%A3%E6%B9%96"
+        }
+      ]
     },
     {
       "id": "v2-d09",
@@ -1654,6 +1662,19 @@
           "priority": "recommended"
         },
         {
+          "id": "spot-9-3",
+          "name": "NEOPASA 浜松下行（路线备选）",
+          "nameJP": "NEOPASA 浜松 下り",
+          "type": "parking",
+          "period": "afternoon",
+          "priority": "optional",
+          "latitude": null,
+          "longitude": null,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=NEOPASA%20%E6%B5%9C%E6%9D%BE%20%E4%B8%8B%E3%82%8A",
+          "currency": "JPY",
+          "description": "建议安排，根据当天交通、营业及实际预约调整。"
+        },
+        {
           "id": "spot-9-2",
           "name": "大阪天下茶屋站周边",
           "nameJP": "天下茶屋駅",
@@ -1678,19 +1699,6 @@
           "optional": false,
           "completed": false,
           "priority": "recommended"
-        },
-        {
-          "id": "spot-9-3",
-          "name": "NEOPASA 浜松下行（路线备选）",
-          "nameJP": "NEOPASA 浜松 下り",
-          "type": "parking",
-          "period": "afternoon",
-          "priority": "optional",
-          "latitude": null,
-          "longitude": null,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=NEOPASA%20%E6%B5%9C%E6%9D%BE%20%E4%B8%8B%E3%82%8A",
-          "currency": "JPY",
-          "description": "建议安排，根据当天交通、营业及实际预约调整。"
         }
       ],
       "mealOptions": [],
@@ -1712,27 +1720,32 @@
           "kind": "buffer"
         },
         {
-          "time": "11:00–12:00",
-          "text": "服务区休息、换司机",
+          "time": "11:00–11:30",
+          "text": "沿途服务区休息，按需换司机",
           "kind": "buffer"
         },
         {
-          "time": "12:00–13:00",
-          "text": "服务区午餐",
+          "time": "11:30–13:00",
+          "text": "继续西行，按实际路线选服务区",
           "kind": "buffer"
         },
         {
-          "time": "13:00–15:00",
-          "text": "长途自驾第二段",
+          "time": "13:00–14:00",
+          "text": "午餐、加油，若走新东名可考虑浜松服务区",
           "kind": "buffer"
         },
         {
-          "time": "15:00–16:00",
-          "text": "服务区休息、补给",
+          "time": "14:00–16:00",
+          "text": "继续前往大阪",
           "kind": "buffer"
         },
         {
-          "time": "16:00–18:00",
+          "time": "16:00–16:30",
+          "text": "停车休息、确认入住方式",
+          "kind": "buffer"
+        },
+        {
+          "time": "16:30–18:00",
           "text": "继续前往大阪、交通缓冲；抵达时间待实际路况",
           "kind": "buffer"
         },
@@ -1759,7 +1772,13 @@
           "r71",
           "plan-b16"
         ]
-      }
+      },
+      "routeLinks": [
+        {
+          "label": "河口湖 → 大阪住宿区",
+          "url": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=%E6%B2%B3%E5%8F%A3%E6%B9%96%E9%A7%85&destination=%E5%A4%A9%E4%B8%8B%E8%8C%B6%E5%B1%8B%E9%A7%85%20%E5%A4%A7%E9%98%AA"
+        }
+      ]
     },
     {
       "id": "v2-d10",
@@ -1826,7 +1845,7 @@
         },
         {
           "time": "入园后",
-          "text": "查看实际入场／Express Pass／区域资格",
+          "text": "六人入园票已购。入园后先查区域入场资格和预约时段，再决定项目顺序",
           "kind": "buffer"
         },
         {
@@ -1884,7 +1903,13 @@
           "plan-p15",
           "plan-p16"
         ]
-      }
+      },
+      "routeLinks": [
+        {
+          "label": "天下茶屋 → USJ（公共交通）",
+          "url": "https://www.google.com/maps/dir/?api=1&travelmode=transit&origin=%E5%A4%A9%E4%B8%8B%E8%8C%B6%E5%B1%8B%E9%A7%85&destination=%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB%E3%82%B7%E3%83%86%E3%82%A3%E9%A7%85"
+        }
+      ]
     },
     {
       "id": "v2-d11",
@@ -2035,12 +2060,12 @@
           "kind": "buffer"
         },
         {
-          "time": "17:00–18:00",
+          "time": "17:00–18:30",
           "text": "返回大阪",
           "kind": "buffer"
         },
         {
-          "time": "18:00–19:30",
+          "time": "18:30–19:30",
           "text": "晚餐",
           "kind": "buffer"
         },
@@ -2070,7 +2095,17 @@
           "r71",
           "r63"
         ]
-      }
+      },
+      "routeLinks": [
+        {
+          "label": "大阪 → 奈良公园",
+          "url": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=%E5%A4%A9%E4%B8%8B%E8%8C%B6%E5%B1%8B%E9%A7%85&destination=%E5%A5%88%E8%89%AF%E5%85%AC%E5%9C%92"
+        },
+        {
+          "label": "东大寺 → 春日大社（步行）",
+          "url": "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=%E6%9D%B1%E5%A4%A7%E5%AF%BA&destination=%E6%98%A5%E6%97%A5%E5%A4%A7%E7%A4%BE"
+        }
+      ]
     },
     {
       "id": "v2-d12",
@@ -2164,13 +2199,13 @@
       "appointmentIds": [],
       "timeline": [
         {
-          "time": "07:00–08:00",
-          "text": "早餐及出发",
+          "time": "06:30–07:15",
+          "text": "早餐、集合",
           "kind": "buffer"
         },
         {
-          "time": "08:00–09:00",
-          "text": "前往京都，停车缓冲",
+          "time": "07:15–09:00",
+          "text": "大阪出发，预留周日市区拥堵、停车及步行上坡时间",
           "kind": "buffer"
         },
         {
@@ -2195,7 +2230,7 @@
         },
         {
           "time": "13:00–15:00",
-          "text": "八坂神社、祇园；或伏见稻荷大社（推荐替换）",
+          "text": "八坂神社、祇园。若改去伏见稻荷，则取消祇园和鸭川，预留往返时间",
           "kind": "recommended"
         },
         {
@@ -2236,7 +2271,13 @@
           "r81",
           "r82"
         ]
-      }
+      },
+      "routeLinks": [
+        {
+          "label": "清水寺 → 八坂神社（步行）",
+          "url": "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=%E6%B8%85%E6%B0%B4%E5%AF%BA%20%E4%BA%AC%E9%83%BD&destination=%E5%85%AB%E5%9D%82%E7%A5%9E%E7%A4%BE%20%E4%BA%AC%E9%83%BD"
+        }
+      ]
     },
     {
       "id": "v2-d13",
@@ -2530,7 +2571,13 @@
             "r98",
             "r99"
           ]
-        }
+        },
+        "routeLinks": [
+          {
+            "label": "南京町 → 美利坚公园（步行）",
+            "url": "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=%E5%8D%97%E4%BA%AC%E7%94%BA%20%E7%A5%9E%E6%88%B8&destination=%E3%83%A1%E3%83%AA%E3%82%B1%E3%83%B3%E3%83%91%E3%83%BC%E3%82%AF"
+          }
+        ]
       },
       "mealSuggestions": {
         "breakfast": [
@@ -2552,7 +2599,13 @@
           "r65",
           "r74"
         ]
-      }
+      },
+      "routeLinks": [
+        {
+          "label": "黑门市场 → 道顿堀（步行）",
+          "url": "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=%E9%BB%92%E9%96%80%E5%B8%82%E5%A0%B4&destination=%E9%81%93%E9%A0%93%E5%A0%80"
+        }
+      ]
     },
     {
       "id": "v2-d14",
@@ -2564,7 +2617,7 @@
       "title": "还车 · 关西机场返程",
       "stay": "无",
       "morning": "06:30–07:30早餐、整理行李退房；07:30–09:00前往泉佐野（规划窗口，按实时导航调整）；加油、验车，10:30关西机场门店还车。",
-      "afternoon": "还车后接驳至KIX T1，建议最迟13:45前到航站楼，优先值机、托运行李及安检。16:45 D7531起飞。",
+      "afternoon": "接驳到 T1，先到一楼国际到达大厅归还 NINJA WiFi，再值机托运、安检和出境。16:45 乘 D7531 返程。",
       "evening": "23:15 MYT抵达吉隆坡KUL T2。",
       "transport": "自驾还车计划",
       "drive": "10:30 门店还车，09:00开始正常营业；若航班需提前还车，先联系门店确认收费及安排。",
@@ -2573,8 +2626,21 @@
       "driveMinutes": null,
       "estimatedCost": null,
       "parking": "车位、限高及费用待核实",
-      "backup": "按航班调整退房与还车顺序",
+      "backup": "如接驳延误，立即联系门店确认到机场的替代交通，取消堂食。",
       "activities": [
+        {
+          "id": "spot-14-rental",
+          "name": "关西还车门店",
+          "nameJP": "Travel.Car 关西机场门店，4-chōme-1-15 Shimokawaraya, Izumisano, Osaka 598-0062, Japan",
+          "type": "rental",
+          "period": "morning",
+          "priority": "fixed",
+          "latitude": null,
+          "longitude": null,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Travel.Car%20%E5%85%B3%E8%A5%BF%E6%9C%BA%E5%9C%BA%E9%97%A8%E5%BA%97%EF%BC%8C4-ch%C5%8Dme-1-15%20Shimokawaraya%2C%20Izumisano%2C%20Osaka%20598-0062%2C%20Japan",
+          "currency": "JPY",
+          "description": "建议安排，根据当天交通、营业及实际预约调整。"
+        },
         {
           "id": "spot-14-1",
           "name": "关西国际机场",
@@ -2584,7 +2650,7 @@
           "startTime": null,
           "endTime": null,
           "duration": null,
-          "description": "大阪关西机场办理手续，返回吉隆坡，起飞时间待确认。",
+          "description": "关西机场 T1 一楼先归还随身 WiFi，再办理值机托运、安检和出境。",
           "image": "images/car-768.webp",
           "latitude": 34.43056,
           "longitude": 135.23028,
@@ -2600,19 +2666,6 @@
           "optional": false,
           "completed": false,
           "priority": "recommended"
-        },
-        {
-          "id": "spot-14-rental",
-          "name": "关西还车门店",
-          "nameJP": "Travel.Car 关西机场门店，4-chōme-1-15 Shimokawaraya, Izumisano, Osaka 598-0062, Japan",
-          "type": "rental",
-          "period": "morning",
-          "priority": "fixed",
-          "latitude": null,
-          "longitude": null,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Travel.Car%20%E5%85%B3%E8%A5%BF%E6%9C%BA%E5%9C%BA%E9%97%A8%E5%BA%97%EF%BC%8C4-ch%C5%8Dme-1-15%20Shimokawaraya%2C%20Izumisano%2C%20Osaka%20598-0062%2C%20Japan",
-          "currency": "JPY",
-          "description": "建议安排，根据当天交通、营业及实际预约调整。"
         }
       ],
       "mealOptions": [],
@@ -2636,23 +2689,28 @@
           "kind": "buffer"
         },
         {
+          "time": "10:00–10:30",
+          "text": "到店卸行李，确认车内无遗留物品",
+          "kind": "buffer"
+        },
+        {
           "time": "10:30 JST",
-          "text": "关西机场门店还车（已预约）",
+          "text": "预约还车，泉佐野 Travel.Car 门店验车、结算",
           "kind": "fixed"
         },
         {
           "time": "10:30–12:30",
-          "text": "验车、结算、接驳至KIX T1；按实际进度提前",
+          "text": "预留还车手续和接驳时间，前往关西机场 T1",
           "kind": "buffer"
         },
         {
-          "time": "12:30–13:45",
-          "text": "机场午餐（时间许可）及值机托运；目标最迟13:45到航站楼",
-          "kind": "buffer"
+          "time": "12:30–13:00",
+          "text": "T1 一楼国际到达大厅 Global WiFi × NINJA WiFi 柜台，归还设备和配件",
+          "kind": "must"
         },
         {
-          "time": "13:45–15:45",
-          "text": "托运行李、安检、出境及前往登机口；实际以航司为准",
+          "time": "13:00–15:45",
+          "text": "优先值机托运、安检、出境。时间充足再午餐，按登机牌提前到登机口",
           "kind": "buffer"
         },
         {
@@ -2683,7 +2741,17 @@
           "plan-a6",
           "plan-a7"
         ]
-      }
+      },
+      "routeLinks": [
+        {
+          "label": "大阪 → 泉佐野还车门店",
+          "url": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=%E5%A4%A9%E4%B8%8B%E8%8C%B6%E5%B1%8B%E9%A7%85&destination=4-1-15%20Shimokawaraya%2C%20Izumisano%2C%20Osaka%20Japan"
+        },
+        {
+          "label": "WiFi 归还柜台图",
+          "url": "https://ninjawifi.com/en/receive/airport/kansai"
+        }
+      ]
     }
   ],
   "historicalAppointments": [],
