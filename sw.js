@@ -1,4 +1,4 @@
-const CACHE='japan-winter-2027-v6';
+const CACHE='japan-winter-2027-v7';
 const core=['./','index.html','manifest.webmanifest',...['flights','style','scene','magazine','winter','itinerary','restaurants','costs'].map(x=>'css/'+x+'.css'),...['flight-centre','flight-vault','app','booking','budget','costs','driving','helpers','itinerary','magazine','photos','restaurants','route-map','split','stay-gallery','stay-plan','storage','tools','ui'].map(x=>'js/'+x+'.js'),...['trip-2027','restaurants','stays-2027','cars','expenses','stays'].map(x=>'data/'+x+'.json?rev=2027-05'),'js/app.js?rev=2027-05','data/flight-gate.json','images/sources.json','images/alphard-768.webp','images/icon-192.png','images/icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(core.map(url=>new Request(url,{cache:"reload"}))))));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('japan-winter-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
